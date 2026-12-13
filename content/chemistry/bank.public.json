@@ -9292,6 +9292,3065 @@
         "year": 2019,
         "stream": "ЖМБ"
       }
+    },
+    {
+      "id": "chem-bank-filtration-solid-liquid",
+      "familyId": "chem-filtration-solid-liquid",
+      "topic": "01",
+      "objective": "Ерімеген бөлшекті сұйықтан бөлу әдісін таңдау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Құм суспензиясынан суды өткізіп, қатты бөлшекті қағазда қалдыру әдісі қандай?",
+      "options": [
+        "Диссоциация",
+        "Балқыту",
+        "Гидролиз",
+        "Сүзу"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-7-2017-mektep",
+        "part": 1,
+        "chapter": "Химия пәніне кіріспе. Таза заттар және қоспалар",
+        "paragraph": "2",
+        "page": 12,
+        "endPage": 16,
+        "url": "https://books.okulyk.com/249/249.pdf#page=12",
+        "grade": 7,
+        "authors": "М. Оспанова, Т. Белоусова, Қ. Аухадиева",
+        "publisher": "Мектеп",
+        "year": 2017,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-closed-system-total-mass-constant",
+      "familyId": "chem-closed-system-total-mass-constant",
+      "topic": "01",
+      "objective": "Масса сақталу заңын тұйық жүйеге қолдану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Реакцияда газ түзілгенімен, жабық колбаның жалпы массасы неліктен сақталады?",
+      "options": [
+        "Газ атомдары да колбаның ішінде қалады",
+        "Оттек протондары жоғалады",
+        "Газдың массасы болмайды",
+        "Зат мөлшері әрқашан сақталады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың формулалары және химиялық реакция теңдеулері",
+        "paragraph": "7",
+        "page": 24,
+        "endPage": 25,
+        "url": "https://books.okulyk.com/315/315.pdf#page=24",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-balanced-water-oxygen-coefficient",
+      "familyId": "chem-balanced-water-oxygen-coefficient",
+      "topic": "01",
+      "objective": "Коэффициент пен индекс ережесін қолдану",
+      "type": "single",
+      "level": "A",
+      "prompt": "2H₂ + O₂ → 2H₂O теңдеуінде коэффициенті жазылмаған O₂ үшін коэффициент қандай?",
+      "options": [
+        "1",
+        "0",
+        "4",
+        "2"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың формулалары және химиялық реакция теңдеулері",
+        "paragraph": "6",
+        "page": 23,
+        "endPage": 24,
+        "url": "https://books.okulyk.com/315/315.pdf#page=23",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-unsaturated-solution-more-solute",
+      "familyId": "chem-unsaturated-solution-more-solute",
+      "topic": "01",
+      "objective": "Қанықпаған ерітіндіні бақылаудан тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Бірдей температурада ерітіндіге сол тұздың бірнеше кристалын қосқанда түгел еріді. Бастапқы ерітінді қандай болған?",
+      "options": [
+        "Барлық жағдайда қаныққан",
+        "Өте қаныққан",
+        "Қанықпаған",
+        "Электролит емес"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Ерітінділер және ерігіштік",
+        "paragraph": "38",
+        "page": 129,
+        "endPage": 131,
+        "url": "https://books.okulyk.com/315/315.pdf#page=129",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-subshell-s-orbital-capacity",
+      "familyId": "chem-subshell-s-orbital-capacity",
+      "topic": "01",
+      "objective": "s орбиталі сыйымдылығын анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Бір s орбиталіне ең көбі неше электрон орналасады?",
+      "options": [
+        "Бір",
+        "Үш",
+        "Алты",
+        "Екі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Атом құрылысы",
+        "paragraph": "5",
+        "page": 25,
+        "endPage": 29,
+        "url": "https://books.okulyk.com/506/506.pdf#page=25",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-ammonium-donor-pair-source",
+      "familyId": "chem-ammonium-donor-pair-source",
+      "topic": "01",
+      "objective": "Донор-акцепторлық жұптың көзін анықтау",
+      "type": "single",
+      "level": "B",
+      "prompt": "NH₃ + H⁺ → NH₄⁺ байланыс түзілуінде электрон жұбын қай бөлшек ұсынады?",
+      "options": [
+        "NH₃ молекуласындағы азот",
+        "H⁺ ионы",
+        "Қоршаған Na⁺ ионы",
+        "Аммонийдегі барлық сутек атомы бірдей береді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Химиялық байланыс",
+        "paragraph": "12",
+        "page": 63,
+        "endPage": 66,
+        "url": "https://books.okulyk.com/506/506.pdf#page=63",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-modern-table-blocks-rows",
+      "familyId": "chem-modern-table-blocks-rows",
+      "topic": "02",
+      "objective": "Кіші периодтарды ажырату",
+      "type": "single",
+      "level": "A",
+      "prompt": "Ең қысқа 1-периодта неше элемент бар?",
+      "options": [
+        "Екі",
+        "Он сегіз",
+        "Отыз екі",
+        "Сегіз"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-7-2017-mektep",
+        "part": 1,
+        "chapter": "Химиялық элементтердің периодтық кестесі",
+        "paragraph": "14",
+        "page": 79,
+        "endPage": 82,
+        "url": "https://books.okulyk.com/249/249.pdf#page=79",
+        "grade": 7,
+        "authors": "М. Оспанова, Т. Белоусова, Қ. Аухадиева",
+        "publisher": "Мектеп",
+        "year": 2017,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-highest-energy-level-from-group",
+      "familyId": "chem-highest-energy-level-from-group",
+      "topic": "02",
+      "objective": "Энергетикалық қабат пен топ белгілерін айыру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Негізгі күйдегі атомда төрт электрон қабаты бар. Қай параметр бірден анықталады?",
+      "options": [
+        "Нейтрон саны 4",
+        "Период нөмірі 4",
+        "Топ нөмірі 4",
+        "Атомдық нөмір 4"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Химиялық элементтердің периодтық жүйесі",
+        "paragraph": "30",
+        "page": 103,
+        "endPage": 105,
+        "url": "https://books.okulyk.com/315/315.pdf#page=103",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-electronegativity-largest-f",
+      "familyId": "chem-electronegativity-largest-f",
+      "topic": "02",
+      "objective": "Электртерістіліктің ең жоғары элементін тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "F, Li, Be және B ішіндегі электртерістілігі ең жоғары элемент қайсы?",
+      "options": [
+        "F",
+        "B",
+        "Be",
+        "Li"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Химиялық байланыс түрлері",
+        "paragraph": "34",
+        "page": 117,
+        "endPage": 119,
+        "url": "https://books.okulyk.com/315/315.pdf#page=117",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-same-main-group-e-config",
+      "familyId": "chem-same-main-group-e-config",
+      "topic": "02",
+      "objective": "Валенттік конфигурациядан табиғи топты тану",
+      "type": "single",
+      "level": "B",
+      "prompt": "Валенттік конфигурациясы ns²np¹ болатын негізгі топ элементі қай топқа жатады?",
+      "options": [
+        "2-топ",
+        "13-топ",
+        "1-топ",
+        "17-топ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Элементтер мен олардың қосылыстары қасиеттерінің өзгеру периодтылығы",
+        "paragraph": "7",
+        "page": 42,
+        "endPage": 46,
+        "url": "https://books.okulyk.com/506/506.pdf#page=42",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-fluoride-oxidation-state-exception",
+      "familyId": "chem-fluoride-oxidation-state-exception",
+      "topic": "03",
+      "objective": "Фтордың қосылыстағы тұрақты дәрежесін таңдау",
+      "type": "single",
+      "level": "A",
+      "prompt": "NaF тұзында Na тотығу дәрежесі +1. F қандай дәрежеде?",
+      "options": [
+        "0",
+        "+1",
+        "−2",
+        "−1"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Тотығу-тотықсыздану реакциялары",
+        "paragraph": "15",
+        "page": 73,
+        "endPage": 76,
+        "url": "https://books.okulyk.com/408/408.pdf#page=73",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-electrolytic-anode-polarity",
+      "familyId": "chem-electrolytic-anode-polarity",
+      "topic": "03",
+      "objective": "Электролизер анодының сыртқы полюсін тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Электролизердің аноды қуат көзінің қай полюсіне қосылады?",
+      "options": [
+        "Қай полюске де кездейсоқ",
+        "Бейтарап",
+        "Оң",
+        "Теріс"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тотығу-тотықсыздану реакциялары",
+        "paragraph": "51",
+        "page": 199,
+        "endPage": 204,
+        "url": "https://books.okulyk.com/506/506.pdf#page=199",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-galvanic-vs-electrolytic-cathode-sign",
+      "familyId": "chem-galvanic-vs-electrolytic-cathode-sign",
+      "topic": "03",
+      "objective": "Әртүрлі ұяшық катодының таңбасын салыстыру",
+      "type": "single",
+      "level": "B",
+      "prompt": "Гальваникалық элементте катодтың таңбасы электролизер катодымен салыстырғанда қандай?",
+      "options": [
+        "Екеуінде де оң",
+        "Гальваникалықта теріс, электролизерде оң",
+        "Екеуінде де теріс",
+        "Гальваникалықта оң, электролизерде теріс"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тотығу-тотықсыздану реакциялары",
+        "paragraph": "48",
+        "page": 189,
+        "endPage": 191,
+        "url": "https://books.okulyk.com/506/506.pdf#page=189",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-room-vs-fridge-speed",
+      "familyId": "chem-room-vs-fridge-speed",
+      "topic": "04",
+      "objective": "Салқындатудың реакцияға әсерін түсіндіру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Тез бұзылатын тағамды салқын сақтау өзгерістерді қалай баяулатады?",
+      "options": [
+        "Барлық реакция теңдеуі керіге жазылады",
+        "Тиімді соқтығысу жиілігі мен биохимиялық процестер жылдамдығы кемиді",
+        "Тамақтағы барлық атом массасын жоғалтады",
+        "Ерітіндінің реттік нөмірі кемиді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Химиялық реакция жылдамдығы",
+        "paragraph": "11",
+        "page": 56,
+        "endPage": 57,
+        "url": "https://books.okulyk.com/408/408.pdf#page=56",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-catalyst-recovery-model",
+      "familyId": "chem-catalyst-recovery-model",
+      "topic": "04",
+      "objective": "Өршіткі мөлшерін соңғы күйде түсіндіру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Өршіткі реагентпен аралық өнім түзіп, келесі сатыда қайта босады. Бұл өршіткі туралы нені көрсетеді?",
+      "options": [
+        "Жалпы теңдеуде ол таза мөлшерде жұмсалмайды",
+        "Ол міндетті түрде жеке негізгі өнім болады",
+        "Оның атомдық нөмірі әр сатыда өзгереді",
+        "Ол реакцияда ешқашан бөлшекпен түйіспейді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Химиялық реакция жылдамдығы",
+        "paragraph": "12",
+        "page": 58,
+        "endPage": 60,
+        "url": "https://books.okulyk.com/408/408.pdf#page=58",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-pressure-no-shift-equal-gas-coefficients",
+      "familyId": "chem-pressure-no-shift-equal-gas-coefficients",
+      "topic": "04",
+      "objective": "Тең газ коэффициенттері үшін қысым әсерін бағалау",
+      "type": "single",
+      "level": "B",
+      "prompt": "H₂(г) + I₂(г) ⇌ 2HI(г) жүйесінде температура тұрақты. Көлемді азайту идеал газ жуықтауында тепе-теңдік құрамын қалай өзгертеді?",
+      "options": [
+        "Барлық реагентті сұйылтады",
+        "Тек солға ығыстырады",
+        "Ығыстырмайды",
+        "Тек оңға ығыстырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Қайтымды реакциялар",
+        "paragraph": "14",
+        "page": 67,
+        "endPage": 70,
+        "url": "https://books.okulyk.com/408/408.pdf#page=67",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-ionic-conductor-distilled-water",
+      "familyId": "chem-ionic-conductor-distilled-water",
+      "topic": "05",
+      "objective": "Электрөткізгіштікті бос ион мөлшерімен түсіндіру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Неліктен тұзы бар су дистилденген судан токты жақсы өткізеді?",
+      "options": [
+        "Су молекулалары түгел металлға айналады",
+        "Онда зарядты тасымалдайтын қозғалмалы иондар көбірек",
+        "Тұздың болуы барлық молекуланың зарядын жояды",
+        "Тұз қосқанда электрондардың массасы артады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Электролиттік диссоциация",
+        "paragraph": "1",
+        "page": 10,
+        "endPage": 13,
+        "url": "https://books.okulyk.com/408/408.pdf#page=10",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-phenolphthalein-acid-form",
+      "familyId": "chem-phenolphthalein-acid-form",
+      "topic": "05",
+      "objective": "Индикатордың қышқыл ортадағы түсін анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Фенолфталеин сұйытылған қышқылға түскенде қандай болады?",
+      "options": [
+        "Таңқурай түсті",
+        "Түссіз",
+        "Жасыл",
+        "Қою көк"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-7-2017-mektep",
+        "part": 1,
+        "chapter": "Химиялық реакциялар",
+        "paragraph": "11",
+        "page": 64,
+        "endPage": 65,
+        "url": "https://books.okulyk.com/249/249.pdf#page=64",
+        "grade": 7,
+        "authors": "М. Оспанова, Т. Белоусова, Қ. Аухадиева",
+        "publisher": "Мектеп",
+        "year": 2017,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-carbonate-acid-net-ionic",
+      "familyId": "chem-carbonate-acid-net-ionic",
+      "topic": "05",
+      "objective": "Карбонатты сутек ионымен анықтау теңдеуін оқу",
+      "type": "single",
+      "level": "B",
+      "prompt": "Карбонат ионына артық қышқыл қосқанда қандай қысқартылған теңдеу жүреді?",
+      "options": [
+        "CO₃²⁻ + 2H⁺ → CO₂ + H₂O",
+        "CO₃²⁻ → C + O₂",
+        "CO₃²⁻ + H⁺ → CO₂ + OH⁻",
+        "CO₃²⁻ + 2OH⁻ → CO₂ + H₂O"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Бейорганикалық қосылыстардың сапалық талдауы",
+        "paragraph": "9",
+        "page": 43,
+        "endPage": 45,
+        "url": "https://books.okulyk.com/408/408.pdf#page=43",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-metal-reflection-property",
+      "familyId": "chem-metal-reflection-property",
+      "topic": "06",
+      "objective": "Металдық жылтырды қасиет ретінде жіктеу",
+      "type": "single",
+      "level": "A",
+      "prompt": "Жылтыратылған күміс бетінің жарықты жақсы шағылдыруы қандай қасиет?",
+      "options": [
+        "Ядролық",
+        "Физикалық",
+        "Электролиздік",
+        "Тотығу дәрежесі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Металдар мен құймалар",
+        "paragraph": "17",
+        "page": 83,
+        "endPage": 86,
+        "url": "https://books.okulyk.com/408/408.pdf#page=83",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-steel-iron-definition",
+      "familyId": "chem-steel-iron-definition",
+      "topic": "06",
+      "objective": "Болаттың негізгі элементін тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Төмен көміртекті болаттың массасы бойынша негізгі элементі қандай?",
+      "options": [
+        "Cu",
+        "Al",
+        "C",
+        "Fe"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Металдар мен құймалар",
+        "paragraph": "19",
+        "page": 93,
+        "endPage": 95,
+        "url": "https://books.okulyk.com/408/408.pdf#page=93",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-passivation-distinct-from-inertness",
+      "familyId": "chem-passivation-distinct-from-inertness",
+      "topic": "06",
+      "objective": "Қорғаныш қабық пен химиялық белсенділікті ажырату",
+      "type": "single",
+      "level": "B",
+      "prompt": "Таза Al ауада бірден көлем бойы тотықпайды. Бұл қай қорытындыны қолдайды?",
+      "options": [
+        "Беткі оксид қабығы ішкі металға оттек өтуін тежейді",
+        "Металл бетіне қышқыл тигенде тек балқиды",
+        "Алюминий атомының тотығу дәрежесі өзгермейді",
+        "Алюминий асыл металл және оттекпен ешқашан әрекеттеспейді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Металдар мен құймалар",
+        "paragraph": "18",
+        "page": 89,
+        "endPage": 92,
+        "url": "https://books.okulyk.com/408/408.pdf#page=89",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-potassium-valence-config",
+      "familyId": "chem-potassium-valence-config",
+      "topic": "07",
+      "objective": "K атомының валенттік электрон санын табу",
+      "type": "single",
+      "level": "A",
+      "prompt": "Қалыпты күйдегі K атомы 1-топта. Сыртқы қабатында неше электрон бар?",
+      "options": [
+        "Бір",
+        "Екі",
+        "Үш",
+        "Сегіз"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "1(I), 2(II) және 13(III) топ элементтері және олардың қосылыстары",
+        "paragraph": "21",
+        "page": 104,
+        "endPage": 108,
+        "url": "https://books.okulyk.com/408/408.pdf#page=104",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-magnesia-basic-oxide",
+      "familyId": "chem-magnesia-basic-oxide",
+      "topic": "07",
+      "objective": "Сілтілік-жер металы оксидін жіктеу",
+      "type": "single",
+      "level": "A",
+      "prompt": "MgO оксиді қышқылмен тұз берсе, ол қандай оксид?",
+      "options": [
+        "Көмірсутек",
+        "Негіздік",
+        "Қышқылдық",
+        "Бейтарап"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "1(I), 2(II) және 13(III) топ элементтері және олардың қосылыстары",
+        "paragraph": "22",
+        "page": 110,
+        "endPage": 113,
+        "url": "https://books.okulyk.com/408/408.pdf#page=110",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-aluminium-acid-neutralization",
+      "familyId": "chem-aluminium-acid-neutralization",
+      "topic": "07",
+      "objective": "Екідайлы гидроксидтің қышқылдағы өнімін болжау",
+      "type": "single",
+      "level": "B",
+      "prompt": "Al(OH)₃ тұнбасы артық HCl-де еріді. Ерітіндіге алюминий негізінен қандай бөлшек түрінде өтеді?",
+      "options": [
+        "Гидратталған Al³⁺",
+        "Al³⁻",
+        "AlCl₃ қатты кристалы",
+        "Al металы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "1(I), 2(II) және 13(III) топ элементтері және олардың қосылыстары",
+        "paragraph": "25",
+        "page": 124,
+        "endPage": 127,
+        "url": "https://books.okulyk.com/408/408.pdf#page=124",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-carbon-forms-filling-atomic-network",
+      "familyId": "chem-carbon-forms-filling-atomic-network",
+      "topic": "08",
+      "objective": "Көміртек құрылымының өлшемділігін салыстыру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Графиттің бір қабаты мен алмаз торын салыстырғанда, алмазға тән кеңістіктік байланысу қандай?",
+      "options": [
+        "Ковалентті желі бір жазықтықпен шектеледі",
+        "Үш бағытта тұтас ковалентті желі құрады",
+        "Тек жеке көміртек атомы болады",
+        "Тор түйіндерінде көмірқышқыл газы болады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көміртек және оның қосылыстары",
+        "paragraph": "51",
+        "page": 189,
+        "endPage": 190,
+        "url": "https://books.okulyk.com/315/315.pdf#page=189",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-silicon-dioxide-oxide-name",
+      "familyId": "chem-silicon-dioxide-oxide-name",
+      "topic": "08",
+      "objective": "SiO₂ атауындағы рим цифрының мағынасын анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "SiO₂ үшін «кремний(IV) оксиді» атауындағы IV нені көрсетеді?",
+      "options": [
+        "Оттектің +4 зарядын",
+        "Молекулада төрт Si атомы барын",
+        "Кремнийдің +4 тотығу дәрежесін",
+        "Кремнийдің 4-протонды изотопын"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "38",
+        "page": 192,
+        "endPage": 197,
+        "url": "https://books.okulyk.com/408/408.pdf#page=192",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-air-main-component",
+      "familyId": "chem-air-main-component",
+      "topic": "09",
+      "objective": "Азоттың табиғи таралуын ауаның құрамымен байланыстыру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Құрғақ ауаның көлемі бойынша ең көп газы қайсы?",
+      "options": [
+        "O₂",
+        "Ar",
+        "CO₂",
+        "N₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "32",
+        "page": 162,
+        "endPage": 164,
+        "url": "https://books.okulyk.com/408/408.pdf#page=162",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-phosphate-rock-mineral",
+      "familyId": "chem-phosphate-rock-mineral",
+      "topic": "09",
+      "objective": "Фосфордың табиғи кездесу түрін тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Фосфор табиғатта көбінесе қандай минералды қосылыстар түрінде кездеседі?",
+      "options": [
+        "Хлоридтер",
+        "Сульфаттар",
+        "Фосфаттар",
+        "Таза P₄ буы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "36",
+        "page": 180,
+        "endPage": 185,
+        "url": "https://books.okulyk.com/408/408.pdf#page=180",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-nitrate-vs-ammonium-nitrogen-state",
+      "familyId": "chem-nitrate-vs-ammonium-nitrogen-state",
+      "topic": "09",
+      "objective": "Азотты тыңайтқыштағы екі азот күйін түсіндіру",
+      "type": "single",
+      "level": "B",
+      "prompt": "NH₄NO₃ формуласындағы азот атомдарының дәрежелері неге әртүрлі?",
+      "options": [
+        "Атомдық нөмірлері әртүрлі",
+        "Біреуі NH₄⁺ құрамында, екіншісі NO₃⁻ құрамында",
+        "Біреуі әрқашан бос N₂ күйінде",
+        "Екеуінде де бір химиялық орта"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "35",
+        "page": 174,
+        "endPage": 178,
+        "url": "https://books.okulyk.com/408/408.pdf#page=174",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-sulfur-natural-metal-sulfide",
+      "familyId": "chem-sulfur-natural-metal-sulfide",
+      "topic": "10",
+      "objective": "Сульфид минералын құрамынан тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "FeS₂ минералында күкірт барын қай формула бөлігі көрсетеді?",
+      "options": [
+        "Формуладағы 2 санын ғана қарау",
+        "Fe таңбасы",
+        "S₂ индексі мен таңбасы",
+        "Fe-дің металдық жылтыры"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "29",
+        "page": 146,
+        "endPage": 149,
+        "url": "https://books.okulyk.com/408/408.pdf#page=146",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-ozone-upper-atmosphere-role",
+      "familyId": "chem-ozone-upper-atmosphere-role",
+      "topic": "10",
+      "objective": "Озонның атмосфералық қызметін анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Стратосферадағы озон қабаты Жер бетін не арқылы қорғайды?",
+      "options": [
+        "Ультракүлгін сәуленің бір бөлігін жұту арқылы",
+        "Ауаның барлық оттегін сутекке айналдыру арқылы",
+        "Жердің тартылысын өзгерту арқылы",
+        "Барлық көрінетін жарықты толық бөгеу арқылы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Сутек. Оттек және озон",
+        "paragraph": "27",
+        "page": 94,
+        "endPage": 95,
+        "url": "https://books.okulyk.com/315/315.pdf#page=94",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-sulfuric-contact-redox-step",
+      "familyId": "chem-sulfuric-contact-redox-step",
+      "topic": "10",
+      "objective": "Жанасу өндірісінде негізгі тотығу сатысын тану",
+      "type": "single",
+      "level": "B",
+      "prompt": "Күкірт қышқылының жанасу әдісінде SO₂-ден SO₃ түзілуі қандай типке жатады?",
+      "options": [
+        "Тұз гидролизі",
+        "Күкірттің +4-тен +6-ға тотығуы",
+        "Қышқыл-негіз индикаторының ауысуы",
+        "Күкірттің +6-дан +4-ке тотықсыздануы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "31",
+        "page": 153,
+        "endPage": 156,
+        "url": "https://books.okulyk.com/408/408.pdf#page=153",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-halide-ion-negative",
+      "familyId": "chem-halide-ion-negative",
+      "topic": "11",
+      "objective": "Галогенид ионының зарядын тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Бром атомы бір электрон қабылдаса қандай зарядты бөлшек болады?",
+      "options": [
+        "Br⁺",
+        "Br⁻",
+        "Br₂",
+        "Br²⁺"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "17(VIIA) топ элементтері",
+        "paragraph": "54",
+        "page": 13,
+        "endPage": 16,
+        "url": "https://books.okulyk.com/507/507.pdf#page=13",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-color-iodine-vapor",
+      "familyId": "chem-color-iodine-vapor",
+      "topic": "11",
+      "objective": "Галоген буының түсін ажырату",
+      "type": "single",
+      "level": "A",
+      "prompt": "Йод сублимацияланғанда оның буы әдетте қандай түсті?",
+      "options": [
+        "Ақ",
+        "Жарқын жасыл",
+        "Күлгін",
+        "Түссіз"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "17(VIIA) топ элементтері",
+        "paragraph": "54",
+        "page": 13,
+        "endPage": 16,
+        "url": "https://books.okulyk.com/507/507.pdf#page=13",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-chlorine-which-salt-common",
+      "familyId": "chem-chlorine-which-salt-common",
+      "topic": "11",
+      "objective": "Хлорид пен хлоратты формула арқылы салыстыру",
+      "type": "single",
+      "level": "B",
+      "prompt": "Ас тұзы құрамындағы анион қайсы?",
+      "options": [
+        "ClO₃⁻",
+        "NO₃⁻",
+        "ClO₄⁻",
+        "Cl⁻"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "27",
+        "page": 139,
+        "endPage": 141,
+        "url": "https://books.okulyk.com/408/408.pdf#page=139",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-transition-metal-iron-has-valences",
+      "familyId": "chem-transition-metal-iron-has-valences",
+      "topic": "12",
+      "objective": "Темір қосылысының атауындағы цифрды оқу",
+      "type": "single",
+      "level": "A",
+      "prompt": "«Темір(II) сульфаты» атауындағы II саны шамамен нені белгілейді?",
+      "options": [
+        "Сульфат саны міндетті түрде 2 екенін",
+        "Fe тотығу дәрежесін +2",
+        "Тұз екі фазадан тұратынын",
+        "Fe ядросында 2 протон барын"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Бейорганикалық қосылыстардың сапалық талдауы",
+        "paragraph": "8",
+        "page": 41,
+        "endPage": 42,
+        "url": "https://books.okulyk.com/408/408.pdf#page=41",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-copper-hydroxide-state-observed",
+      "familyId": "chem-copper-hydroxide-state-observed",
+      "topic": "12",
+      "objective": "Мыс гидроксидінің пайда болуын белгімен байланыстыру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Cu²⁺ ерітіндісіне жеткілікті OH⁻ қосылғанда көк түсті қатты зат пайда болды. Бұл қандай белгі?",
+      "options": [
+        "Тұнба түзілуі",
+        "Газ бөлінуі",
+        "Балқу",
+        "Металл булануы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Бейорганикалық қосылыстардың сапалық талдауы",
+        "paragraph": "8",
+        "page": 41,
+        "endPage": 42,
+        "url": "https://books.okulyk.com/408/408.pdf#page=41",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-qualitative-mixture-copper-iron",
+      "familyId": "chem-qualitative-mixture-copper-iron",
+      "topic": "12",
+      "objective": "Темір мен мыс гидроксидтері түсін салыстыру",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бір үлгіден көк, екіншісінен қызыл-қоңыр гидроксид тұнбасы алынды. Иондар берілген ретпен қайсы?",
+      "options": [
+        "Fe³⁺ және Cu²⁺",
+        "Cu²⁺ және Fe³⁺",
+        "Cl⁻ және SO₄²⁻",
+        "Na⁺ және K⁺"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Бейорганикалық қосылыстардың сапалық талдауы",
+        "paragraph": "8",
+        "page": 41,
+        "endPage": 42,
+        "url": "https://books.okulyk.com/408/408.pdf#page=41",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-methane-bond-count",
+      "familyId": "chem-methane-bond-count",
+      "topic": "13",
+      "objective": "Қаныққан көмірсутек молекуласындағы дара байланыстарды санау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Метандағы C–H дара байланыстары нешеу?",
+      "options": [
+        "Үшеу",
+        "Біреу",
+        "Төртеу",
+        "Екеу"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Органикалық химияға кіріспе",
+        "paragraph": "66",
+        "page": 64,
+        "endPage": 68,
+        "url": "https://books.okulyk.com/507/507.pdf#page=64",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-alkene-general-formula",
+      "familyId": "chem-alkene-general-formula",
+      "topic": "13",
+      "objective": "Алкендердің жалпы формуласын таңдау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Ашық тізбекті, бір қос байланысы бар көмірсутектердің жалпы формуласы қандай?",
+      "options": [
+        "CₙH₂ₙ₋₂",
+        "CₙHₙO",
+        "CₙH₂ₙ₊₂",
+        "CₙH₂ₙ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қанықпаған көмірсутектер",
+        "paragraph": "70",
+        "page": 80,
+        "endPage": 83,
+        "url": "https://books.okulyk.com/507/507.pdf#page=80",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-alkyne-one-hydrogen-step",
+      "familyId": "chem-alkyne-one-hydrogen-step",
+      "topic": "13",
+      "objective": "Алкинді жартылай гидрлеудің өнім класын тану",
+      "type": "single",
+      "level": "B",
+      "prompt": "Этинге бір молекула H₂ қосылып, гидрлеу осы сатыда тоқтады. Негізгі өнім қандай?",
+      "options": [
+        "Этан",
+        "Пропан",
+        "Этен",
+        "Метан"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қанықпаған көмірсутектер",
+        "paragraph": "76",
+        "page": 105,
+        "endPage": 108,
+        "url": "https://books.okulyk.com/507/507.pdf#page=105",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-isopropanol-function-position",
+      "familyId": "chem-isopropanol-function-position",
+      "topic": "14",
+      "objective": "Екіншілік спиртті құрылымынан тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "CH₃–CH(OH)–CH₃ қай спирт?",
+      "options": [
+        "Этанол",
+        "Пропан-1-ол",
+        "Пропан-2-ол",
+        "Метанол"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "52",
+        "page": 255,
+        "endPage": 259,
+        "url": "https://books.okulyk.com/408/408.pdf#page=255",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-acid-homolog-addition",
+      "familyId": "chem-acid-homolog-addition",
+      "topic": "14",
+      "objective": "Карбон қышқылының гомологын тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Метан және этан қышқылдарының формулалары бір-бірінен қандай құрылымдық буынға өзгеше?",
+      "options": [
+        "–OH",
+        "–NH₂",
+        "–COOH",
+        "–CH₂–"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "53",
+        "page": 261,
+        "endPage": 264,
+        "url": "https://books.okulyk.com/408/408.pdf#page=261",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-ester-hydrolysis-alcohol-fragment",
+      "familyId": "chem-ester-hydrolysis-alcohol-fragment",
+      "topic": "14",
+      "objective": "Күрделі эфирдің спирттік қалдығын анықтау",
+      "type": "single",
+      "level": "B",
+      "prompt": "HCOOCH₃ гидролизденгенде қандай спирт алынады?",
+      "options": [
+        "Глицерин",
+        "Метанол",
+        "Этанол",
+        "Пропан-1-ол"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "55",
+        "page": 268,
+        "endPage": 270,
+        "url": "https://books.okulyk.com/408/408.pdf#page=268",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-fructose-formula",
+      "familyId": "chem-fructose-formula",
+      "topic": "15",
+      "objective": "Фруктоза формуласын тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Фруктоза қай молекулалық формуламен өрнектеледі?",
+      "options": [
+        "C₂H₆O",
+        "C₆H₁₂O₆",
+        "(C₆H₁₀O₅)ₙ",
+        "C₁₂H₂₂O₁₁"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "56",
+        "page": 271,
+        "endPage": 272,
+        "url": "https://books.okulyk.com/408/408.pdf#page=271",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-cotton-polymer-constituent",
+      "familyId": "chem-cotton-polymer-constituent",
+      "topic": "15",
+      "objective": "Өсімдік талшығындағы полисахаридті анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Мақта талшығының негізгі полисахариді қандай?",
+      "options": [
+        "Сахароза",
+        "Целлюлоза",
+        "Фруктоза",
+        "Гликоген"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "56",
+        "page": 272,
+        "endPage": 275,
+        "url": "https://books.okulyk.com/408/408.pdf#page=272",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-starch-partial-hydrolysate",
+      "familyId": "chem-starch-partial-hydrolysate",
+      "topic": "15",
+      "objective": "Крахмал гидролизінің сатылы жүруін сипаттау",
+      "type": "single",
+      "level": "B",
+      "prompt": "Крахмалдың ішінара гидролизі туралы қай тұжырым дұрыс?",
+      "options": [
+        "Крахмалдың тізбегі гидролизде ұлғаяды",
+        "Кіші көмірсу үзінділері толық глюкозаға айналудан бұрын түзілуі мүмкін",
+        "Молекуладағы барлық көміртек бірден CO₂ болады",
+        "Крахмал бірден H₂ және O₂-ге ыдырайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "56",
+        "page": 272,
+        "endPage": 275,
+        "url": "https://books.okulyk.com/408/408.pdf#page=272",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-glycine-structure-identity",
+      "familyId": "chem-glycine-structure-identity",
+      "topic": "16",
+      "objective": "Ең қарапайым аминқышқылын формуладан тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "H₂N–CH₂–COOH қосылысының тұрмыстық атауы қандай?",
+      "options": [
+        "Фруктоза",
+        "Пропен",
+        "Метанол",
+        "Глицин"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "57",
+        "page": 276,
+        "endPage": 278,
+        "url": "https://books.okulyk.com/408/408.pdf#page=276",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-primary-structure-of-protein",
+      "familyId": "chem-primary-structure-of-protein",
+      "topic": "16",
+      "objective": "Нәруыздың бірінші реттік құрылымын анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Нәруыздың бірінші реттік құрылымын қандай сипаттама береді?",
+      "options": [
+        "Глюкоза қабаттарының реттілігі",
+        "Екінші тізбекпен тор қатуы",
+        "Тізбектегі аминқышқылдарының реті",
+        "Ерітінді түсінің қанықтығы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "57",
+        "page": 278,
+        "endPage": 282,
+        "url": "https://books.okulyk.com/408/408.pdf#page=278",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-aminoamphoteric-cause",
+      "familyId": "chem-aminoamphoteric-cause",
+      "topic": "16",
+      "objective": "Аминқышқылының қышқылдық және негіздік учаскелерін түсіндіру",
+      "type": "single",
+      "level": "B",
+      "prompt": "Аминқышқылының екідайлы қасиетін қандай құрылымдық жұп түсіндіреді?",
+      "options": [
+        "Төрт бірдей металл катионы",
+        "Протон бере алатын –COOH және қабылдай алатын –NH₂",
+        "Екі π байланыс",
+        "Екі қаныққан көмірсутек радикалы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "57",
+        "page": 276,
+        "endPage": 278,
+        "url": "https://books.okulyk.com/408/408.pdf#page=276",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-crude-heavy-residue",
+      "familyId": "chem-crude-heavy-residue",
+      "topic": "17",
+      "objective": "Мұнайды айдауда жеңіл және ауыр өнімді ажырату",
+      "type": "single",
+      "level": "A",
+      "prompt": "Қайнауы жоғары мұнай өнімдері айдау мұнарасында төменірек конденсацияланады. Қайсысы ауыр қалдыққа жатады?",
+      "options": [
+        "Пропан",
+        "Метан",
+        "Бензиннің жеңіл фракциясы",
+        "Мазут"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қанықпаған көмірсутектер",
+        "paragraph": "79",
+        "page": 120,
+        "endPage": 125,
+        "url": "https://books.okulyk.com/507/507.pdf#page=120",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-natural-rubber-monomer",
+      "familyId": "chem-natural-rubber-monomer",
+      "topic": "17",
+      "objective": "Табиғи көксағыздың мономерін анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Табиғи көксағыздың негізгі полимеріне қай мономер сәйкес келеді?",
+      "options": [
+        "Сахароза",
+        "Изопрен",
+        "Глицин",
+        "Этан"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қанықпаған көмірсутектер",
+        "paragraph": "75",
+        "page": 101,
+        "endPage": 104,
+        "url": "https://books.okulyk.com/507/507.pdf#page=101",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-reforming-versus-cracking",
+      "familyId": "chem-reforming-versus-cracking",
+      "topic": "17",
+      "objective": "Риформингтің мақсатын өндірістік нәтижеден тану",
+      "type": "single",
+      "level": "B",
+      "prompt": "Риформинг мұнай фракциясының қандай қасиетін жақсартуға бағытталады?",
+      "options": [
+        "Бензиннің детонацияға төзімділігін",
+        "Тұздың сулы ерітіндінің рН-ын",
+        "Құрамдағы судың мұзға айналуын",
+        "Көміртек атомының массасын"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қанықпаған көмірсутектер",
+        "paragraph": "80",
+        "page": 126,
+        "endPage": 130,
+        "url": "https://books.okulyk.com/507/507.pdf#page=126",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-electron-spin-complement",
+      "familyId": "chem-electron-spin-complement",
+      "topic": "01",
+      "objective": "Паули ұстанымын бір орбитальға қолдану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Екі электрон бір орбитальға орналасты. Олардың спині қалай бағытталған?",
+      "options": [
+        "Қарама-қарсы",
+        "Екеуінде де спин жоқ",
+        "Бағытты екеуі де үш мәнмен алады",
+        "Екеуі де бірдей"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Атом құрылысы",
+        "paragraph": "5",
+        "page": 25,
+        "endPage": 29,
+        "url": "https://books.okulyk.com/506/506.pdf#page=25",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-fixed-composition-meaning",
+      "familyId": "chem-fixed-composition-meaning",
+      "topic": "01",
+      "objective": "Құрам тұрақтылық заңын түсіндіру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Таза CO₂ үлгісі әртүрлі жолмен алынған. C пен O массаларының қатынасы қалай өзгереді?",
+      "options": [
+        "Кездейсоқ өзгереді",
+        "Үнемі екі есе азаяды",
+        "Тек көміртек массасы нөл болады",
+        "Бірдей қалады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың формулалары және химиялық реакция теңдеулері",
+        "paragraph": "8",
+        "page": 26,
+        "endPage": 29,
+        "url": "https://books.okulyk.com/315/315.pdf#page=26",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-d-block-position",
+      "familyId": "chem-d-block-position",
+      "topic": "02",
+      "objective": "Периодтық кестедегі d-блок орнын тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "d-блок элементтері периодтық кестенің қай бөлігінде орналасқан?",
+      "options": [
+        "Негізгі топтардың арасындағы ортаңғы бөлігінде",
+        "Тек 1-топтың сол шетінде",
+        "Тек 18-топта",
+        "Тек 1-периодта"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Элементтер мен олардың қосылыстары қасиеттерінің өзгеру периодтылығы",
+        "paragraph": "7",
+        "page": 42,
+        "endPage": 46,
+        "url": "https://books.okulyk.com/506/506.pdf#page=42",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-qualitative-electrometallurgy-meaning",
+      "familyId": "chem-qualitative-electrometallurgy-meaning",
+      "topic": "06",
+      "objective": "Электрометаллургияның негізгі әдісін тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Электрометаллургияда металл иондарын тотықсыздандырудың негізгі құралы қандай?",
+      "options": [
+        "Қағаз сүзгісі",
+        "Магнит тілшесі",
+        "Таза суды қайта айдау",
+        "Электр тогы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Металдар мен құймалар",
+        "paragraph": "20",
+        "page": 96,
+        "endPage": 98,
+        "url": "https://books.okulyk.com/408/408.pdf#page=96",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-aluminium-ore-raw-material",
+      "familyId": "chem-aluminium-ore-raw-material",
+      "topic": "07",
+      "objective": "Алюминий өндірісінің кен шикізатын тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Алюминий өндірісінің негізгі кен шикізатына жататын минералдар қоспасы қалай аталады?",
+      "options": [
+        "Боксит",
+        "Магнетит",
+        "Тас тұзы",
+        "Кварц құмы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "1(I), 2(II) және 13(III) топ элементтері және олардың қосылыстары",
+        "paragraph": "24",
+        "page": 120,
+        "endPage": 123,
+        "url": "https://books.okulyk.com/408/408.pdf#page=120",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-glass-amorphous-vs-quartz",
+      "familyId": "chem-glass-amorphous-vs-quartz",
+      "topic": "08",
+      "objective": "Шыны мен кристаллдың ұзақ ретін ажырату",
+      "type": "single",
+      "level": "A",
+      "prompt": "Кәдімгі силикат шынысы кварц кристалымен салыстырғанда қандай құрылымды?",
+      "options": [
+        "Тек иондық сулы ерітінді",
+        "Толық металдық тор",
+        "Аморфты",
+        "Тетраэдрлік жеке газ молекулалары"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "38",
+        "page": 192,
+        "endPage": 197,
+        "url": "https://books.okulyk.com/408/408.pdf#page=192",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-ozone-vs-oxygen-chemical-reaction",
+      "familyId": "chem-ozone-vs-oxygen-chemical-reaction",
+      "topic": "10",
+      "objective": "Оттек аллотроптарының тотықтырғыш қабілетін салыстыру",
+      "type": "single",
+      "level": "A",
+      "prompt": "О₂ мен O₃-тің қайсысы мектептік салыстыруда күштірек тотықтырғыш?",
+      "options": [
+        "O₃",
+        "Екеуінің белсенділігі міндетті түрде бірдей",
+        "Екеуі де тотықтырғыш бола алмайды",
+        "O₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Сутек. Оттек және озон",
+        "paragraph": "27",
+        "page": 94,
+        "endPage": 95,
+        "url": "https://books.okulyk.com/315/315.pdf#page=94",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-complex-ligand-donation",
+      "familyId": "chem-complex-ligand-donation",
+      "topic": "12",
+      "objective": "Лигандтың электрондық рөлін атау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Координациялық байланыс моделінде орталық атомға байланыс үшін электрон жұбын беретін бөлшек қалай аталады?",
+      "options": [
+        "Лиганд",
+        "Анод",
+        "Бақылаушы ион",
+        "Изотоп"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Химиялық байланыс",
+        "paragraph": "15",
+        "page": 73,
+        "endPage": 76,
+        "url": "https://books.okulyk.com/506/506.pdf#page=73",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-coordination-number-model",
+      "familyId": "chem-coordination-number-model",
+      "topic": "12",
+      "objective": "Координация санын байланысқан донор атомдарынан анықтау",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бір орталық металл атомына төрт біртісті лиганд жалғанған. Металдың координациялық саны қандай?",
+      "options": [
+        "8",
+        "2",
+        "1",
+        "4"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Химиялық байланыс",
+        "paragraph": "15",
+        "page": 73,
+        "endPage": 76,
+        "url": "https://books.okulyk.com/506/506.pdf#page=73",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-complex-charge-formal-oxidation",
+      "familyId": "chem-complex-charge-formal-oxidation",
+      "topic": "12",
+      "objective": "Кешеннің жалпы зарядынан металл дәрежесін табу",
+      "type": "single",
+      "level": "C",
+      "prompt": "[Fe(CN)₆]⁴⁻ оқу моделінде әр CN⁻ лигандының заряды −1. Fe тотығу дәрежесі қандай?",
+      "options": [
+        "−2",
+        "+2",
+        "+3",
+        "−4"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тотығу-тотықсыздану реакциялары",
+        "paragraph": "44",
+        "page": 175,
+        "endPage": 176,
+        "url": "https://books.okulyk.com/506/506.pdf#page=175",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-protein-amino-acids-n-elements",
+      "familyId": "chem-protein-amino-acids-n-elements",
+      "topic": "16",
+      "objective": "Аминқышқылында азот болатын топты тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Аминқышқылындағы азот қай функционалдық топқа кіреді?",
+      "options": [
+        "Метил тобына",
+        "Карбоксил тобына",
+        "Гидроксил тобының оттегіне",
+        "Амин тобына"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "57",
+        "page": 276,
+        "endPage": 278,
+        "url": "https://books.okulyk.com/408/408.pdf#page=276",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-crude-oil-pretreatment-component",
+      "familyId": "chem-crude-oil-pretreatment-component",
+      "topic": "17",
+      "objective": "Шикі мұнайды дайындау кезеңіндегі қоспаларды тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Шикі мұнайды тасымалдау мен өңдеуге дайындағанда қандай бөгде құрамтастарды азайтады?",
+      "options": [
+        "Мұнайдағы барлық сутек атомын",
+        "Молекулалардың ядролық зарядын",
+        "Барлық көмірсутек атомдарын",
+        "Су мен тұз тәрізді қоспаларды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қанықпаған көмірсутектер",
+        "paragraph": "79",
+        "page": 120,
+        "endPage": 125,
+        "url": "https://books.okulyk.com/507/507.pdf#page=120",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-neutron-total-for-ion-set",
+      "familyId": "chem-neutron-total-for-ion-set",
+      "topic": "01",
+      "objective": "Ион зарядын нейтрон санына араластырмай ядроларды салыстыру",
+      "type": "single",
+      "level": "C",
+      "prompt": "Үш ³⁵Cl⁻ пен екі ⁴⁰Ca²⁺ ионында барлығы неше нейтрон бар? Z(Cl)=17, Z(Ca)=20.",
+      "options": [
+        "85",
+        "40",
+        "94",
+        "54"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-7-2017-mektep",
+        "part": 1,
+        "chapter": "Атомдар. Молекулалар. Жай және күрделі заттар",
+        "paragraph": "7",
+        "page": 47,
+        "endPage": 50,
+        "url": "https://books.okulyk.com/249/249.pdf#page=47",
+        "grade": 7,
+        "authors": "М. Оспанова, Т. Белоусова, Қ. Аухадиева",
+        "publisher": "Мектеп",
+        "year": 2017,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-saturated-solute-from-solution-mass",
+      "familyId": "chem-saturated-solute-from-solution-mass",
+      "topic": "01",
+      "objective": "Қаныққан ерітіндінің жалпы массасынан еріген тұзды табу",
+      "type": "single",
+      "level": "C",
+      "prompt": "Ерігіштік 100 г суға 25,0 г тұз. Осы температурада 250,0 г қаныққан ерітіндідегі тұз массасын 0,1 г-ға дейін табыңыз.",
+      "options": [
+        "50,0 г",
+        "25,0 г",
+        "62,5 г",
+        "200,0 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Ерітінділер және ерігіштік",
+        "paragraph": "39",
+        "page": 132,
+        "endPage": 134,
+        "url": "https://books.okulyk.com/315/315.pdf#page=132",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-charge-from-deposited-metal",
+      "familyId": "chem-charge-from-deposited-metal",
+      "topic": "03",
+      "objective": "Электролиз тұнбасынан өткен зарядты есептеу",
+      "type": "single",
+      "level": "C",
+      "prompt": "Ag⁺ ерітіндісінен катодқа 2,16 г Ag қонды. M(Ag)=108 г/моль, F=96 500 Кл/моль электрон. Жүрген зарядты бүтін кулонға дейін табыңыз.",
+      "options": [
+        "1930 Кл",
+        "965 Кл",
+        "4320 Кл",
+        "3860 Кл"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тотығу-тотықсыздану реакциялары",
+        "paragraph": "51",
+        "page": 199,
+        "endPage": 204,
+        "url": "https://books.okulyk.com/506/506.pdf#page=199",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-average-rate-concentration-backsolve",
+      "familyId": "chem-average-rate-concentration-backsolve",
+      "topic": "04",
+      "objective": "Жұмсалу жылдамдығынан белгісіз уақытты табу",
+      "type": "single",
+      "level": "C",
+      "prompt": "Тұрақты көлемде c(A) 0,90-нан 0,54 моль/л-ге түсті. Орташа жұмсалу жылдамдығы 0,012 моль/(л·с). Уақытты бүтін секундпен табыңыз.",
+      "options": [
+        "15 с",
+        "30 с",
+        "75 с",
+        "45 с"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Химиялық реакция жылдамдығы",
+        "paragraph": "10",
+        "page": 53,
+        "endPage": 55,
+        "url": "https://books.okulyk.com/408/408.pdf#page=53",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-metal-plate-net-mass-change",
+      "familyId": "chem-metal-plate-net-mass-change",
+      "topic": "06",
+      "objective": "Орынбасу реакциясындағы пластинка массасының таза өзгерісін есептеу",
+      "type": "single",
+      "level": "C",
+      "prompt": "Zn пластинкасы Cu²⁺ ерітіндісінде тұрғанда 0,0200 моль Zn еріп, Cu түгел пластинкада қалды. M(Zn)=65,0, M(Cu)=63,5 г/моль. Массаның таңбалы өзгерісін 0,01 г-ға дейін есептеңіз.",
+      "options": [
+        "+0,03 г",
+        "−1,30 г",
+        "+1,27 г",
+        "−0,03 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Металдардың химиялық белсенділігі",
+        "paragraph": "13",
+        "page": 44,
+        "url": "https://books.okulyk.com/315/315.pdf#page=44",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-lime-hydration-mass-gain",
+      "familyId": "chem-lime-hydration-mass-gain",
+      "topic": "07",
+      "objective": "Әктің сөнуі кезіндегі масса өзгерісін есептеу",
+      "type": "single",
+      "level": "C",
+      "prompt": "28,00 г CaO толық Ca(OH)₂-ге айналады. M(CaO)=56,0, M(Ca(OH)₂)=74,0 г/моль. Басқа шығын жоқ. Қатты өнім массасы неше граммға артады? 0,01 г дәлдікпен.",
+      "options": [
+        "9,00 г",
+        "18,00 г",
+        "37,00 г",
+        "4,50 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "1(I), 2(II) және 13(III) топ элементтері және олардың қосылыстары",
+        "paragraph": "23",
+        "page": 114,
+        "endPage": 117,
+        "url": "https://books.okulyk.com/408/408.pdf#page=114",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-nitrate-nitrogen-atom-count",
+      "familyId": "chem-nitrate-nitrogen-atom-count",
+      "topic": "09",
+      "objective": "Тұздағы азот атомдарының мөлшеріне кері есеп шығару",
+      "type": "single",
+      "level": "C",
+      "prompt": "Al(NO₃)₃ үлгісінде 0,300 моль азот атомы бар. M(Al(NO₃)₃)=213 г/моль. Үлгі массасын 0,1 г-ға дейін табыңыз.",
+      "options": [
+        "21,3 г",
+        "71,0 г",
+        "63,9 г",
+        "7,1 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "35",
+        "page": 174,
+        "endPage": 178,
+        "url": "https://books.okulyk.com/408/408.pdf#page=174",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-dilution-acid-mass-fraction-with-water",
+      "familyId": "chem-dilution-acid-mass-fraction-with-water",
+      "topic": "10",
+      "objective": "Қышқылды есептік сұйылтқанда су массасын табу",
+      "type": "single",
+      "level": "C",
+      "prompt": "Есептік бастапқы ерітінді 80,0 г, H₂SO₄ үлесі 25,0%. H₂SO₄ үлесі 10,0% болатын ерітінді үшін су массасы қаншаға артуы керек? Жауапты 0,1 г-ға дейін жазыңыз.",
+      "options": [
+        "120,0 г",
+        "200,0 г",
+        "20,0 г",
+        "80,0 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "31",
+        "page": 153,
+        "endPage": 156,
+        "url": "https://books.okulyk.com/408/408.pdf#page=153",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-precipitated-iron-in-two-valence-samples",
+      "familyId": "chem-precipitated-iron-in-two-valence-samples",
+      "topic": "12",
+      "objective": "Темір гидроксидтері қоспасынан қосынды масса табу",
+      "type": "single",
+      "level": "C",
+      "prompt": "0,0200 моль Fe²⁺ пен 0,0100 моль Fe³⁺ жеке толық тұндырылды. M(Fe(OH)₂)=90,0, M(Fe(OH)₃)=107,0 г/моль. Тұнбалардың жалпы массасын 0,01 г-ға дейін табыңыз.",
+      "options": [
+        "2,87 г",
+        "3,21 г",
+        "1,80 г",
+        "1,07 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Бейорганикалық қосылыстардың сапалық талдауы",
+        "paragraph": "8",
+        "page": 41,
+        "endPage": 42,
+        "url": "https://books.okulyk.com/408/408.pdf#page=41",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-temperature-coefficient-extrapolation",
+      "familyId": "chem-temperature-coefficient-extrapolation",
+      "topic": "18",
+      "objective": "Температура коэффициенті арқылы жылдамдықты болжау",
+      "type": "single",
+      "level": "C",
+      "prompt": "Модельде әр 10 °C жоғарылаған сайын жылдамдық 2 есе артады. 20 °C-та v=0,00300 моль/(л·с). 50 °C-та v қандай? 0,001 моль/(л·с) дәлдікпен.",
+      "options": [
+        "0,009 моль/(л·с)",
+        "0,006 моль/(л·с)",
+        "0,012 моль/(л·с)",
+        "0,024 моль/(л·с)"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Кинетика",
+        "paragraph": "35",
+        "page": 143,
+        "endPage": 146,
+        "url": "https://books.okulyk.com/506/506.pdf#page=143",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-excess-reagent-left-after-reaction",
+      "familyId": "chem-excess-reagent-left-after-reaction",
+      "topic": "18",
+      "objective": "Артық реагенттің қалдығын есептеу",
+      "type": "single",
+      "level": "C",
+      "prompt": "2Mg + O₂ → 2MgO реакциясына 0,300 моль Mg және 0,250 моль O₂ берілген. Реакция соңында қанша O₂ қалады? 0,001 мольге дейін.",
+      "options": [
+        "0,100 моль",
+        "0,250 моль",
+        "0,050 моль",
+        "0,150 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Стехиометрия",
+        "paragraph": "27",
+        "page": 108,
+        "endPage": 110,
+        "url": "https://books.okulyk.com/506/506.pdf#page=108",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-parallel-oxidation-product-selectivity",
+      "familyId": "chem-parallel-oxidation-product-selectivity",
+      "topic": "19",
+      "objective": "Параллель реакциядағы көміртектің таралу үлесін табу",
+      "type": "single",
+      "level": "C",
+      "prompt": "Көміртек екі параллель бағытпен CO және CO₂ ғана түзді. Соңында 0,300 моль CO мен 0,700 моль CO₂ бар. Көміртек атомдарының толық тотыққан бөлігін 0,1%-ға дейін табыңыз.",
+      "options": [
+        "70,0%",
+        "100,0%",
+        "30,0%",
+        "42,9%"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Органикалық химияға кіріспе",
+        "paragraph": "69",
+        "page": 77,
+        "endPage": 78,
+        "url": "https://books.okulyk.com/507/507.pdf#page=77",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-oxygen-requirement-mixed-co-and-methane",
+      "familyId": "chem-oxygen-requirement-mixed-co-and-methane",
+      "topic": "19",
+      "objective": "Қатар жанатын екі газдың ортақ оттек шығынын есептеу",
+      "type": "single",
+      "level": "C",
+      "prompt": "Қоспада 0,200 моль CO және 0,100 моль CH₄ бар. Екеуі де толық жанады. Оттектің жалпы мөлшерін 0,001 мольге дейін есептеңіз.",
+      "options": [
+        "0,400 моль",
+        "0,100 моль",
+        "0,200 моль",
+        "0,300 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Органикалық химияға кіріспе",
+        "paragraph": "69",
+        "page": 77,
+        "endPage": 78,
+        "url": "https://books.okulyk.com/507/507.pdf#page=77",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-yield-mass-uncaptured-product",
+      "familyId": "chem-yield-mass-uncaptured-product",
+      "topic": "19",
+      "objective": "Жинау шығымынан жоғалған массаны табу",
+      "type": "single",
+      "level": "C",
+      "prompt": "Теориялық өнім массасы 32,0 г. Талдау бойынша өнім түгел түзілген, бірақ жинау кезінде 87,5% алынды. Жоғалған өнім массасын 0,1 г-ға дейін есептеңіз.",
+      "options": [
+        "6,0 г",
+        "4,0 г",
+        "12,5 г",
+        "28,0 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Стехиометрия",
+        "paragraph": "25",
+        "page": 102,
+        "endPage": 104,
+        "url": "https://books.okulyk.com/506/506.pdf#page=102",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-single-or-compound-symbols",
+      "familyId": "chem-single-or-compound-symbols",
+      "topic": "01",
+      "objective": "Бөлшектерді элемент санына қарай ажырату",
+      "type": "match",
+      "level": "A",
+      "prompt": "Затқа сәйкес жіктеуді таңдаңыз.",
+      "options": [
+        "Құйма",
+        "Күрделі зат",
+        "Жай зат",
+        "Механикалық қоспа"
+      ],
+      "rows": [
+        "N₂",
+        "NH₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-7-2017-mektep",
+        "part": 1,
+        "chapter": "Атомдар. Молекулалар. Жай және күрделі заттар",
+        "paragraph": "5",
+        "page": 40,
+        "endPage": 43,
+        "url": "https://books.okulyk.com/249/249.pdf#page=40",
+        "grade": 7,
+        "authors": "М. Оспанова, Т. Белоусова, Қ. Аухадиева",
+        "publisher": "Мектеп",
+        "year": 2017,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-oxide-index-cation-valence",
+      "familyId": "chem-oxide-index-cation-valence",
+      "topic": "01",
+      "objective": "Оксид формуласын металл зарядымен байланыстыру",
+      "type": "match",
+      "level": "A",
+      "prompt": "Оттектің тотығу дәрежесі −2. Металл дәрежесін таңдаңыз.",
+      "options": [
+        "+1",
+        "+2",
+        "+3",
+        "−1"
+      ],
+      "rows": [
+        "K₂O",
+        "CaO"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Атомдағы электрондардың қозғалысы",
+        "paragraph": "4",
+        "page": 15,
+        "endPage": 18,
+        "url": "https://books.okulyk.com/315/315.pdf#page=15",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-halogen-and-noble-group-label",
+      "familyId": "chem-halogen-and-noble-group-label",
+      "topic": "02",
+      "objective": "Табиғи топтарды периодтық жүйемен сәйкестендіру",
+      "type": "match",
+      "level": "A",
+      "prompt": "Жұпқа ортақ топ атауын таңдаңыз.",
+      "options": [
+        "Сілтілік металдар",
+        "Галогендер",
+        "Халькогендер",
+        "Инертті газдар"
+      ],
+      "rows": [
+        "F және Cl",
+        "He және Ne"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Химиялық элементтердің периодтық жүйесі",
+        "paragraph": "32",
+        "page": 110,
+        "endPage": 112,
+        "url": "https://books.okulyk.com/315/315.pdf#page=110",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-battery-electrolyzer-energy",
+      "familyId": "chem-battery-electrolyzer-energy",
+      "topic": "03",
+      "objective": "Энергия өзгерісіне қарап электрохимиялық ұяшықты ажырату",
+      "type": "match",
+      "level": "B",
+      "prompt": "Құрылғыны негізгі түрленуімен сәйкестендіріңіз.",
+      "options": [
+        "Электр энергиясынан химиялық түрленуге",
+        "Химиялық энергиядан электр энергиясына",
+        "Дифракциядан молекулалық массаға",
+        "Жарықтан гравитацияға"
+      ],
+      "rows": [
+        "Гальваникалық элемент",
+        "Электролизер"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тотығу-тотықсыздану реакциялары",
+        "paragraph": "48",
+        "page": 189,
+        "endPage": 191,
+        "url": "https://books.okulyk.com/506/506.pdf#page=189",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-conducting-samples-water-solutions",
+      "familyId": "chem-conducting-samples-water-solutions",
+      "topic": "05",
+      "objective": "Ерітінділерді өткізгіштікпен жіктеу",
+      "type": "match",
+      "level": "A",
+      "prompt": "Ерітіндінің ток өткізу қабілетін таңдаңыз.",
+      "options": [
+        "Тек металл пластинаға айналады",
+        "Ион түзілмейтіндіктен нашар өткізеді",
+        "Иондар есебінен жақсырақ өткізеді",
+        "Тек жарыққа айналдырады"
+      ],
+      "rows": [
+        "Сұйылтылған KCl",
+        "Сулы сахароза"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Электролиттік диссоциация",
+        "paragraph": "1",
+        "page": 10,
+        "endPage": 13,
+        "url": "https://books.okulyk.com/408/408.pdf#page=10",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-amphoteric-salt-acid-base",
+      "familyId": "chem-amphoteric-salt-acid-base",
+      "topic": "07",
+      "objective": "Кей гидроксидтердің бейтараптану сипатын ажырату",
+      "type": "match",
+      "level": "A",
+      "prompt": "Гидроксидке тән негізгі жіктеуді таңдаңыз.",
+      "options": [
+        "Күшті негіз",
+        "Екідайлы гидроксид",
+        "Күшті қышқыл",
+        "Суда инертті газ"
+      ],
+      "rows": [
+        "NaOH",
+        "Al(OH)₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "1(I), 2(II) және 13(III) топ элементтері және олардың қосылыстары",
+        "paragraph": "25",
+        "page": 124,
+        "endPage": 127,
+        "url": "https://books.okulyk.com/408/408.pdf#page=124",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-oxygen-allotrope-atomicity-pair",
+      "familyId": "chem-oxygen-allotrope-atomicity-pair",
+      "topic": "10",
+      "objective": "Оттек аллотроптарын молекуладағы атом санымен байланыстыру",
+      "type": "match",
+      "level": "B",
+      "prompt": "Әр аллотроп үшін атомдар санын таңдаңыз.",
+      "options": [
+        "Екі",
+        "Төрт",
+        "Үш",
+        "Бір"
+      ],
+      "rows": [
+        "Оттек газы",
+        "Озон"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Сутек. Оттек және озон",
+        "paragraph": "27",
+        "page": 94,
+        "endPage": 95,
+        "url": "https://books.okulyk.com/315/315.pdf#page=94",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-precipitation-color-iron-pair",
+      "familyId": "chem-precipitation-color-iron-pair",
+      "topic": "12",
+      "objective": "Темір гидроксидтерінің сапалық белгілерін тану",
+      "type": "match",
+      "level": "A",
+      "prompt": "Жаңадан түзілген тұнбаны түсімен сәйкестендіріңіз.",
+      "options": [
+        "Көк",
+        "Күлгін",
+        "Қызыл-қоңыр",
+        "Жасылдау"
+      ],
+      "rows": [
+        "Fe(OH)₂",
+        "Fe(OH)₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Бейорганикалық қосылыстардың сапалық талдауы",
+        "paragraph": "8",
+        "page": 41,
+        "endPage": 42,
+        "url": "https://books.okulyk.com/408/408.pdf#page=41",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-carboxylic-acid-common-names",
+      "familyId": "chem-carboxylic-acid-common-names",
+      "topic": "14",
+      "objective": "Қарапайым қышқылдардың тұрмыстық атауларын тану",
+      "type": "match",
+      "level": "A",
+      "prompt": "Формулаға сәйкес атауды таңдаңыз.",
+      "options": [
+        "Көмір қышқылы",
+        "Пропион қышқылы",
+        "Сірке қышқылы",
+        "Құмырсқа қышқылы"
+      ],
+      "rows": [
+        "CH₃COOH",
+        "CH₃CH₂COOH"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "53",
+        "page": 261,
+        "endPage": 264,
+        "url": "https://books.okulyk.com/408/408.pdf#page=261",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-limiting-reagent-from-model-mixtures",
+      "familyId": "chem-limiting-reagent-from-model-mixtures",
+      "topic": "18",
+      "objective": "Шектеуші реагентті екі бастапқы қоспада ажырату",
+      "type": "match",
+      "level": "C",
+      "prompt": "2H₂ + O₂ → 2H₂O моделінде шектеуші реагентті таңдаңыз.",
+      "options": [
+        "O₂",
+        "H₂O",
+        "Екеуі де стехиометриялық тең",
+        "H₂"
+      ],
+      "rows": [
+        "1 моль H₂ және 1 моль O₂",
+        "4 моль H₂ және 1 моль O₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Стехиометрия",
+        "paragraph": "27",
+        "page": 108,
+        "endPage": 110,
+        "url": "https://books.okulyk.com/506/506.pdf#page=108",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-positive-and-negative-ions-select",
+      "familyId": "chem-positive-and-negative-ions-select",
+      "topic": "01",
+      "objective": "Аниондарды жазудағы заряд арқылы тану",
+      "type": "multi",
+      "level": "A",
+      "prompt": "Көрсетілген бөлшектердің ішінен аниондарды таңдаңыз.",
+      "options": [
+        "H₂O",
+        "Mg²⁺",
+        "NH₄⁺",
+        "O²⁻",
+        "SO₄²⁻",
+        "NO₃⁻"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Химиялық байланыс түрлері",
+        "paragraph": "36",
+        "page": 124,
+        "endPage": 125,
+        "url": "https://books.okulyk.com/315/315.pdf#page=124",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-period-three-elements-select",
+      "familyId": "chem-period-three-elements-select",
+      "topic": "02",
+      "objective": "3-период элементтерін тану",
+      "type": "multi",
+      "level": "A",
+      "prompt": "3-периодта орналасқан элементтерді таңдаңыз.",
+      "options": [
+        "Li",
+        "B",
+        "Al",
+        "Br",
+        "Na",
+        "Cl"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Химиялық элементтердің периодтық жүйесі",
+        "paragraph": "28",
+        "page": 98,
+        "endPage": 99,
+        "url": "https://books.okulyk.com/315/315.pdf#page=98",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-reduction-of-cation-options",
+      "familyId": "chem-reduction-of-cation-options",
+      "topic": "03",
+      "objective": "Электрон қабылдайтын жартылай процестерді ажырату",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Катион электрон қабылдайтын жартылай теңдеулерді таңдаңыз.",
+      "options": [
+        "Fe³⁺ + e⁻ → Fe²⁺",
+        "Cu²⁺ + 2e⁻ → Cu",
+        "Na → Na⁺ + e⁻",
+        "H₂O → H⁺ + OH⁻",
+        "2Cl⁻ → Cl₂ + 2e⁻",
+        "Zn → Zn²⁺ + 2e⁻"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Тотығу-тотықсыздану реакциялары",
+        "paragraph": "16",
+        "page": 77,
+        "endPage": 80,
+        "url": "https://books.okulyk.com/408/408.pdf#page=77",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-ionic-species-examples-select",
+      "familyId": "chem-ionic-species-examples-select",
+      "topic": "05",
+      "objective": "Күні бұрын еріген тұздар түзетін иондарды іріктеу",
+      "type": "multi",
+      "level": "A",
+      "prompt": "NaCl және KBr толық диссоциацияланған ерітіндіде көрсетілген қай бөлшектер бар?",
+      "options": [
+        "K⁺",
+        "Na⁻",
+        "Br⁺",
+        "Br⁻",
+        "Na⁺",
+        "K²⁺"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Электролиттік диссоциация",
+        "paragraph": "3",
+        "page": 18,
+        "endPage": 20,
+        "url": "https://books.okulyk.com/408/408.pdf#page=18",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-reacting-with-acid-displacement-select",
+      "familyId": "chem-reacting-with-acid-displacement-select",
+      "topic": "06",
+      "objective": "Сутекті ығыстыра алатын металдарды іріктеу",
+      "type": "multi",
+      "level": "A",
+      "prompt": "Сұйытылған тұз қышқылынан сутекті ығыстыратын металдарды таңдаңыз.",
+      "options": [
+        "Cu",
+        "Ag",
+        "Mg",
+        "Fe",
+        "Zn",
+        "Au"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-8-2018-atamura",
+        "part": 1,
+        "chapter": "Металдардың химиялық белсенділігі",
+        "paragraph": "12",
+        "page": 41,
+        "endPage": 42,
+        "url": "https://books.okulyk.com/315/315.pdf#page=41",
+        "grade": 8,
+        "authors": "М. Усманова, Қ. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2018,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-p-vs-n-compounds-selection",
+      "familyId": "chem-p-vs-n-compounds-selection",
+      "topic": "09",
+      "objective": "Фосфоры бар қосылыстарды іріктеу",
+      "type": "multi",
+      "level": "A",
+      "prompt": "Құрамында фосфор бар қосылыстарды таңдаңыз.",
+      "options": [
+        "HNO₃",
+        "H₃PO₄",
+        "NH₃",
+        "P₄O₁₀",
+        "SO₃",
+        "PH₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "36",
+        "page": 180,
+        "endPage": 185,
+        "url": "https://books.okulyk.com/408/408.pdf#page=180",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-sulfur-simple-vs-compound-facts",
+      "familyId": "chem-sulfur-simple-vs-compound-facts",
+      "topic": "10",
+      "objective": "Күкірт жай затының белгілерін іріктеу",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Ромбылық күкірт туралы дұрыс тұжырымдарды таңдаңыз.",
+      "options": [
+        "Ол жай зат",
+        "Құрамында оттек міндетті",
+        "Молярлық массасы жай газ O₂-мен тең",
+        "Жай затта тотығу дәрежесі 0",
+        "Иондық тұз",
+        "Молекулаларында S₈ құрамы кездеседі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "17(VII), 16(VI), 15(V), 14(IV) топ элементтері және олардың қосылыстары",
+        "paragraph": "29",
+        "page": 146,
+        "endPage": 149,
+        "url": "https://books.okulyk.com/408/408.pdf#page=146",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-transition-variable-state-evidence",
+      "familyId": "chem-transition-variable-state-evidence",
+      "topic": "12",
+      "objective": "Ауыспалы металдың өзгермелі тотығу дәрежесіне мысалдар табу",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Темірдің қосылыста тотығу дәрежесі кемінде екі түрлі болатынын қай жұптар көрсетеді?",
+      "options": [
+        "FeO және Fe₂O₃",
+        "FeO және FeCl₂",
+        "NaCl және KCl",
+        "FeCl₂ және FeCl₃",
+        "Fe₂O₃ және FeCl₃",
+        "FeCl₂ және Fe(OH)₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тотығу-тотықсыздану реакциялары",
+        "paragraph": "44",
+        "page": 175,
+        "endPage": 176,
+        "url": "https://books.okulyk.com/506/506.pdf#page=175",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-bank-carboxylic-compounds-select",
+      "familyId": "chem-carboxylic-compounds-select",
+      "topic": "14",
+      "objective": "Карбон қышқылдарын басқа заттардан ажырату",
+      "type": "multi",
+      "level": "A",
+      "prompt": "Карбон қышқылдарын таңдаңыз.",
+      "options": [
+        "HCOOH",
+        "CH₃CHO",
+        "CH₃COOH",
+        "CH₃CH₂COOH",
+        "CH₃COOCH₃",
+        "CH₃OH"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-9-2019-atamura",
+        "part": 1,
+        "chapter": "Оттекті және азотты органикалық заттар",
+        "paragraph": "53",
+        "page": 261,
+        "endPage": 264,
+        "url": "https://books.okulyk.com/408/408.pdf#page=261",
+        "grade": 9,
+        "authors": "М. Усманова, К. Сақариянова, Б. Сахариева",
+        "publisher": "Атамұра",
+        "year": 2019,
+        "stream": ""
+      }
+    },
+    {
+      "id": "chem-bank-cracking-result-allows-unsaturation",
+      "familyId": "chem-cracking-result-allows-unsaturation",
+      "topic": "17",
+      "objective": "Крекингтің өнімдері мен жіктеуін таңдау",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Мұнайды крекингілеу туралы дұрыс тұжырымдарды таңдаңыз.",
+      "options": [
+        "Көміртек тізбектері қысқаруы мүмкін",
+        "Бұл химиялық түрлену",
+        "Алкендер түзілуі мүмкін",
+        "Негізгі өнімдер тек NaCl және H₂O",
+        "Барлық көміртек сусыз жағдайда металлға айналады",
+        "Тек қайнау температурасымен физикалық бөлу"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қанықпаған көмірсутектер",
+        "paragraph": "80",
+        "page": 126,
+        "endPage": 130,
+        "url": "https://books.okulyk.com/507/507.pdf#page=126",
+        "grade": 10,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2019,
+        "stream": "ЖМБ"
+      }
     }
   ],
   "contexts": [
