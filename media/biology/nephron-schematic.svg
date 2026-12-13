@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="440" viewBox="0 0 900 440" role="img" aria-labelledby="title desc">
+<title id="title">Нефрондағы сұйықтық қозғалысының сызбасы</title><desc id="desc">Шартты сызбада шумақты қоршаған капсула 1, иірім өзекше 2, өзекше маңындағы қылтамырлар 3, жинағыш түтікше 4 деп белгіленген. Көк бағыттар сүзінді жолын, қызыл бағыт кері сіңуді көрсетеді.</desc>
+<rect width="900" height="440" fill="white"/><text x="30" y="43" font-family="sans-serif" font-size="24">Нефрондағы сұйықтық жолы (шартты сызба)</text>
+<circle cx="140" cy="170" r="72" fill="#eff8fc" stroke="#126c96" stroke-width="5"/><path d="M95 170 C105 125 125 210 140 160 S175 130 184 174 M95 180 C115 220 145 135 180 185" fill="none" stroke="#b44242" stroke-width="6"/>
+<path d="M212 170 H255 C280 170 275 235 300 235 S325 130 350 130 S375 235 400 235 S425 130 450 130 S475 235 500 235 H570" fill="none" stroke="#126c96" stroke-width="10"/>
+<path d="M270 280 C320 345 420 325 500 280" fill="none" stroke="#b44242" stroke-width="5" stroke-dasharray="10 6"/><path d="M390 240 V290 M380 280 L390 290 L400 280" fill="none" stroke="#b44242" stroke-width="4"/>
+<path d="M570 120 V340" stroke="#126c96" stroke-width="18"/><path d="M570 350 l-10 -16 h20 z" fill="#126c96"/>
+<g font-family="sans-serif" font-size="27" font-weight="bold" fill="#172f3a"><text x="125" y="90">1</text><text x="375" y="105">2</text><text x="375" y="365">3</text><text x="590" y="130">4</text></g>
+<g font-family="sans-serif" font-size="18" fill="#172f3a"><text x="625" y="190">Көк: сүзінді жолы</text><text x="625" y="222">Қызыл: қанға кері өту</text><text x="30" y="405">Сызба масштабталмаған; 1–4 нөмірлері осы сызбаға ғана тән.</text></g></svg>

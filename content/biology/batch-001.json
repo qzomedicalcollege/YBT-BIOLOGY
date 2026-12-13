@@ -1,0 +1,669 @@
+{
+  "version": 1,
+  "subject": "biology",
+  "contexts": [
+    {
+      "id": "bio-001-context",
+      "text": "Сау адамның нефронында қан плазмасының бір бөлігі шумақтан капсулаға сүзіледі. Сүзінді өзекшемен жүргенде су мен қажетті заттардың бір бөлігі қанға қайта сіңеді; қалған сұйықтық жинағыш түтікшеге өтеді."
+    }
+  ],
+  "media": [
+    {
+      "id": "bio-001-schematic",
+      "alt": "Нефрондағы сұйықтық жолының төрт нөмірмен белгіленген ықшам сызбасы.",
+      "url": "https://okulyk.kz/biologija/311/",
+      "author": "Codex, осы жоба үшін түпнұсқа сызба",
+      "license": "CC0-1.0 (осы авторлық сызба)",
+      "rights": "cleared",
+      "path": "media/biology/nephron-schematic.svg",
+      "description": "Оқулықтағы 65-суреттің көшірмесі емес; шартты, масштабсыз сызба."
+    },
+    {
+      "id": "bio-001-figure-65",
+      "alt": "Оқулықтағы нефрон құрылысының сызбасы.",
+      "url": "https://books.okulyk.com/311/311.pdf#page=119",
+      "author": "А. Соловьева, Б. Ибраимова; сурет авторы көрсетілмеген",
+      "license": "Қайта пайдалануға рұқсат анықталмаған",
+      "rights": "pending",
+      "figure": "65",
+      "labels": {
+        "1": "капиллярлар шумағының қаптамасы",
+        "2": "бірінші капиллярлар шумағы",
+        "3": "нефрон өзекшесі",
+        "4": "екінші капиллярлар шумағы",
+        "5": "жинағыш түтікше",
+        "6": "артерия",
+        "7": "вена"
+      }
+    }
+  ],
+  "terms": [
+    {
+      "id": "bio-001-term-01",
+      "name": "Нефрон",
+      "definition": "Бүйректің құрылымдық және қызметтік бірлігі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 119,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "relatedQuestionIds": [
+        "bio-001-01",
+        "bio-001-02",
+        "bio-001-03"
+      ]
+    },
+    {
+      "id": "bio-001-term-02",
+      "name": "Сүзілу",
+      "definition": "Шумақ қанынан сұйықтықтың капсулаға өту үдерісі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "relatedQuestionIds": [
+        "bio-001-11",
+        "bio-001-13"
+      ]
+    },
+    {
+      "id": "bio-001-term-03",
+      "name": "Реабсорбция",
+      "definition": "Сүзіндіден су мен заттардың қанға қайта сіңірілуі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "relatedQuestionIds": [
+        "bio-001-03",
+        "bio-001-12",
+        "bio-001-15"
+      ]
+    },
+    {
+      "id": "bio-001-term-04",
+      "name": "Гликоген",
+      "definition": "Адам мен жануарларда қор ретінде жиналатын полисахарид.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "4",
+        "page": 18,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "relatedQuestionIds": [
+        "bio-001-06",
+        "bio-001-16",
+        "bio-001-19"
+      ]
+    },
+    {
+      "id": "bio-001-term-05",
+      "name": "Фосфолипид",
+      "definition": "Жасуша мембранасының липидтік негізін құрайтын күрделі липид.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "4",
+        "page": 19,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "relatedQuestionIds": [
+        "bio-001-08"
+      ]
+    },
+    {
+      "id": "bio-001-term-06",
+      "name": "Митоз",
+      "definition": "Хромосома саны сақталатын екі жас жасуша түзілуімен аяқталатын бөліну.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "45",
+        "page": 181,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "relatedQuestionIds": [
+        "bio-001-09",
+        "bio-001-17",
+        "bio-001-20"
+      ]
+    },
+    {
+      "id": "bio-001-term-07",
+      "name": "Мейоз",
+      "definition": "Диплоидты жасушадан хромосома жиынтығы азайған төрт жасуша түзілуіне әкелетін бөліну.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "45",
+        "page": 181,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "relatedQuestionIds": [
+        "bio-001-10",
+        "bio-001-17"
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "bio-001-01",
+      "familyId": "bio-001-family-01",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Нефронның бөлігін тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Сызбадағы 1 нөмірлі құрылым қалай аталады?",
+      "options": [
+        "Нефрон капсуласы",
+        "Жинағыш түтікше",
+        "Несепағар",
+        "Қуық"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 119,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "mediaId": "bio-001-schematic"
+    },
+    {
+      "id": "bio-001-02",
+      "familyId": "bio-001-family-02",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Сүзілу орнын анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Сызбадағы қай нөмірмен белгіленген құрылымға шумақтан бастапқы сүзінді өтеді?",
+      "options": [
+        "2",
+        "3",
+        "1",
+        "4"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "mediaId": "bio-001-schematic"
+    },
+    {
+      "id": "bio-001-03",
+      "familyId": "bio-001-family-03",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Қайта сіңірілу салдарын болжау",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сызбадағы 2 құрылымында судың қанға қайта сіңірілуі азайса, қалған жағдайлар бірдей болғанда не болады?",
+      "options": [
+        "Соңғы зәр көлемі артады",
+        "Соңғы зәр көлемі азаяды",
+        "Сүзілген су түгел қанға қайтады",
+        "Сүзілу міндетті түрде тоқтайды"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "mediaId": "bio-001-schematic"
+    },
+    {
+      "id": "bio-001-04",
+      "familyId": "bio-001-family-04",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Зәр шығару мүшелерін ажырату",
+      "type": "single",
+      "level": "A",
+      "prompt": "Зәрді бүйректен қуыққа тасымалдайтын мүше қайсы?",
+      "options": [
+        "Зәр шығару түтігі",
+        "Несепағар",
+        "Қолқа",
+        "Бүйрек венасы"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-05",
+      "familyId": "bio-001-family-05",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Бүйрек қабаттарын тану",
+      "type": "single",
+      "level": "A",
+      "prompt": "Нефрон капсуласы бүйректің қай қабатында орналасады?",
+      "options": [
+        "Қыртысты қабатында",
+        "Қуық қабырғасында",
+        "Сірлі қабықта",
+        "Несепағарда"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 119,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-06",
+      "familyId": "bio-001-family-06",
+      "status": "draft",
+      "topic": "11",
+      "objective": "Көмірсу қорларын салыстыру",
+      "type": "single",
+      "level": "A",
+      "prompt": "Адам бауыры мен бұлшық етінде қор ретінде жиналатын көмірсу қайсы?",
+      "options": [
+        "Целлюлоза",
+        "Гликоген",
+        "Хитин",
+        "Сахароза"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "4",
+        "page": 18,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-07",
+      "familyId": "bio-001-family-07",
+      "status": "draft",
+      "topic": "11",
+      "objective": "Өсімдік көмірсуларының қызметін анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Өсімдік жасуша қабырғасының негізгі құрылымдық көмірсуы қайсы?",
+      "options": [
+        "Гликоген",
+        "Лактоза",
+        "Целлюлоза",
+        "Глюкоза"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "4",
+        "page": 18,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-08",
+      "familyId": "bio-001-family-08",
+      "status": "draft",
+      "topic": "11",
+      "objective": "Мембрана құрамын анықтау",
+      "type": "single",
+      "level": "A",
+      "prompt": "Жасуша мембранасының негізін түзетін заттар тобы қайсы?",
+      "options": [
+        "Фосфолипидтер",
+        "Крахмалдар",
+        "Гликогендер",
+        "Нуклеин қышқылдары"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "4",
+        "page": 19,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-09",
+      "familyId": "bio-001-family-09",
+      "status": "draft",
+      "topic": "09",
+      "objective": "Митоз нәтижесін болжау",
+      "type": "single",
+      "level": "B",
+      "prompt": "Хромосома саны 16 болатын жасуша қалыпты митозбен бөлінсе, әр жас жасушада қанша хромосома болады?",
+      "options": [
+        "8",
+        "16",
+        "32",
+        "4"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "45",
+        "page": 181,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-10",
+      "familyId": "bio-001-family-10",
+      "status": "draft",
+      "topic": "09",
+      "objective": "Мейоз нәтижесін болжау",
+      "type": "single",
+      "level": "B",
+      "prompt": "Диплоидты жасушада 2n = 20 болса, қалыпты мейоз соңындағы әр жасушада қанша хромосома болады?",
+      "options": [
+        "5",
+        "20",
+        "10",
+        "40"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "45",
+        "page": 181,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-11",
+      "familyId": "bio-001-family-11",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Зәр түзілу кезеңін анықтау",
+      "type": "context",
+      "level": "A",
+      "prompt": "Шумақтан капсулаға сұйықтықтың өтуі қалай аталады?",
+      "options": [
+        "Сүзілу",
+        "Ұрықтану",
+        "Фотосинтез",
+        "Тыныс шығару"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "contextId": "bio-001-context"
+    },
+    {
+      "id": "bio-001-12",
+      "familyId": "bio-001-family-12",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Қайта сіңіру бағытын анықтау",
+      "type": "context",
+      "level": "A",
+      "prompt": "Қайта сіңіру кезінде су қай бағытта қозғалады?",
+      "options": [
+        "Қаннан қуыққа",
+        "Өзекшеден қанға",
+        "Қуықтан несепағарға",
+        "Қаннан капсулаға"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "contextId": "bio-001-context"
+    },
+    {
+      "id": "bio-001-13",
+      "familyId": "bio-001-family-13",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Сүзінді құрамын болжау",
+      "type": "context",
+      "level": "B",
+      "prompt": "Қалыпты сүзгі ірі плазма нәруыздарын өткізбесе, капсуладағы сүзіндіде қайсысы өте аз болады?",
+      "options": [
+        "Су",
+        "Глюкоза",
+        "Альбумин",
+        "Минералды иондар"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "contextId": "bio-001-context"
+    },
+    {
+      "id": "bio-001-14",
+      "familyId": "bio-001-family-14",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Зәр жолын анықтау",
+      "type": "context",
+      "level": "A",
+      "prompt": "Жинағыш түтікшеден кейін зәр қуыққа жетпей қай мүшемен өтеді?",
+      "options": [
+        "Кеңірдек",
+        "Несепағар",
+        "Өңеш",
+        "Қанқа бұлшық еті"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "contextId": "bio-001-context"
+    },
+    {
+      "id": "bio-001-15",
+      "familyId": "bio-001-family-15",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Қайта сіңірудің маңызын түсіндіру",
+      "type": "context",
+      "level": "B",
+      "prompt": "Су мүлде қайта сіңбейтіндей бұзылса, тікелей қандай қауіп күшейеді?",
+      "options": [
+        "Сусыздану",
+        "Оттектің фотосинтезбен түзілуі",
+        "Хромосома санының екі есе артуы",
+        "Сүйектің бірден ұзаруы"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "contextId": "bio-001-context"
+    },
+    {
+      "id": "bio-001-16",
+      "familyId": "bio-001-family-16",
+      "status": "draft",
+      "topic": "11",
+      "objective": "Көмірсу мен қызметін сәйкестендіру",
+      "type": "match",
+      "level": "A",
+      "prompt": "Көмірсуды оның негізгі қызметімен сәйкестендіріңіз.",
+      "options": [
+        "Өсімдіктегі қор",
+        "Жануардағы қор",
+        "Өсімдік жасуша қабырғасының құрылымы",
+        "Оттекті тасымалдау"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "4",
+        "page": 18,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "rows": [
+        "Крахмал",
+        "Гликоген"
+      ]
+    },
+    {
+      "id": "bio-001-17",
+      "familyId": "bio-001-family-17",
+      "status": "draft",
+      "topic": "09",
+      "objective": "Бөліну түрлерін салыстыру",
+      "type": "match",
+      "level": "A",
+      "prompt": "Бөліну түрін қалыпты нәтижесімен сәйкестендіріңіз.",
+      "options": [
+        "Екі жасуша, хромосома саны сақталады",
+        "Төрт жасуша, хромосома саны екі есе азаяды",
+        "Бір жасуша, хромосома саны екі есе артады",
+        "Екі жасуша, хромосома саны екі есе азаяды"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "45",
+        "page": 181,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "rows": [
+        "Митоз",
+        "Мейоз"
+      ]
+    },
+    {
+      "id": "bio-001-18",
+      "familyId": "bio-001-family-18",
+      "status": "draft",
+      "topic": "05",
+      "objective": "Зәр шығару жүйесі мүшелерін ажырату",
+      "type": "multi",
+      "level": "A",
+      "prompt": "Зәр шығару жүйесіне жататын мүшелерді таңдаңыз.",
+      "options": [
+        "Бүйрек",
+        "Несепағар",
+        "Қуық",
+        "Кеңірдек",
+        "Асқазан",
+        "Бауыр"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 119,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-19",
+      "familyId": "bio-001-family-19",
+      "status": "draft",
+      "topic": "11",
+      "objective": "Полисахаридтерді тану",
+      "type": "multi",
+      "level": "A",
+      "prompt": "Тізімнен полисахаридтерді таңдаңыз.",
+      "options": [
+        "Крахмал",
+        "Гликоген",
+        "Целлюлоза",
+        "Глюкоза",
+        "Лактоза",
+        "Сахароза"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "4",
+        "page": 18,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-001-20",
+      "familyId": "bio-001-family-20",
+      "status": "draft",
+      "topic": "09",
+      "objective": "Митоздың рөлін түсіндіру",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Митоздың ағзадағы рөліне жататындарды таңдаңыз.",
+      "options": [
+        "Өсуге жасушалар беру",
+        "Ұлпаның қалпына келуіне қатысу",
+        "Хромосома санын әр бөлінгенде екі есе азайту",
+        "Жыныссыз көбеюге қатысу",
+        "Гаметалар қосылғанда зигота түзу",
+        "Диплоидты жасушадан міндетті түрде төрт гаплоидты жасуша түзу"
+      ],
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "45",
+        "page": 181,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    }
+  ],
+  "distribution": "keyless-public"
+}
