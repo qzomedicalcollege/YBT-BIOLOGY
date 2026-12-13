@@ -1,0 +1,28 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+credentials*.json
+
+# Private source material, answer banks, work in progress and student records
+private/
+raw-books/
+local-data/
+*.sqlite
+*.sqlite3
+*.db
+*.log
+
+# Dependencies, caches and build output
+node_modules/
+dist/
+build/
+.next/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+coverage/
+.DS_Store
