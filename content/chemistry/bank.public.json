@@ -24218,6 +24218,2953 @@
         "year": 2020,
         "stream": "ЖМБ"
       }
+    },
+    {
+      "id": "chem-11-ph-from-two-power",
+      "familyId": "chem-11-ph-from-two-power",
+      "topic": "05",
+      "objective": "Ортаның рН көрсеткішіне байланысты есептеу үлгілері. сандық есеп.",
+      "type": "single",
+      "level": "A",
+      "prompt": "[H₃O⁺]=10⁻² моль/л болса, ерітіндінің pH мәні қандай?",
+      "options": [
+        "12",
+        "7",
+        "2",
+        "−2"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "51",
+        "page": 54,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ph-from-hydroxide-strong-solution",
+      "familyId": "chem-11-ph-from-hydroxide-strong-solution",
+      "topic": "05",
+      "objective": "Ортаның рН көрсеткішіне байланысты есептеу үлгілері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "25 °C-та [OH⁻]=10⁻³ моль/л. pH қанша?",
+      "options": [
+        "11",
+        "13",
+        "3",
+        "7"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "51",
+        "page": 54,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ph-tenfold-dilution-acid-ideal",
+      "familyId": "chem-11-ph-tenfold-dilution-acid-ideal",
+      "topic": "05",
+      "objective": "Ортаның рН көрсеткішіне байланысты есептеу үлгілері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Судың автопротолизін елемейік. pH=2 күшті бір негізді қышқыл көлем бойынша он есе сұйылтылды. Жаңа pH?",
+      "options": [
+        "12",
+        "1",
+        "2",
+        "3"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "51",
+        "page": 54,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ph-mixing-equal-strong-acids",
+      "familyId": "chem-11-ph-mixing-equal-strong-acids",
+      "topic": "05",
+      "objective": "Ортаның рН көрсеткішіне байланысты есептеу үлгілері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Көлемдері тең, pH мәндері 1 және 3 болатын бір негізді күшті қышқылдар араласты. Олардың араласқан pH-ы қай аралықта болады?",
+      "options": [
+        "1 мен 2 арасында",
+        "Дәл 2",
+        "2 мен 3 арасында",
+        "3-тен жоғары"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "51",
+        "page": 54,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ph-find-h-plus-numeric-amount",
+      "familyId": "chem-11-ph-find-h-plus-numeric-amount",
+      "topic": "05",
+      "objective": "Ортаның рН көрсеткішіне байланысты есептеу үлгілері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "pH=3 күшті қышқылдың 2,00 л ерітіндісінде H₃O⁺ зат мөлшері қанша? Автопротолиз ескерілмейді.",
+      "options": [
+        "0,020 моль",
+        "0,003 моль",
+        "0,002 моль",
+        "0,001 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "51",
+        "page": 54,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ph-two-orders-scale-assessment",
+      "familyId": "chem-11-ph-two-orders-scale-assessment",
+      "topic": "05",
+      "objective": "Ортаның рН көрсеткішіне байланысты есептеу үлгілері. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Бір ерітіндінің pH-ы 2, екіншісі 4. Бірінші ерітіндідегі [H₃O⁺] неше есе үлкен?",
+      "options": [
+        "10 есе",
+        "100 есе",
+        "2 есе",
+        "4 есе"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "51",
+        "page": 54,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-buffer-acetic-pair",
+      "familyId": "chem-11-buffer-acetic-pair",
+      "topic": "05",
+      "objective": "Буферлі ерітінділер. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Қай жұп қышқылдық буфер түзе алады?",
+      "options": [
+        "NaCl және KCl",
+        "HCl және NaCl",
+        "NaOH және KOH",
+        "CH₃COOH және CH₃COONa"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "52",
+        "page": 55,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-buffer-acid-consumes-acetate",
+      "familyId": "chem-11-buffer-acid-consumes-acetate",
+      "topic": "05",
+      "objective": "Буферлі ерітінділер. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Ацетат буферіне аз H⁺ қосылғанда қай құрамтас оны байланыстырады?",
+      "options": [
+        "H₂ газын",
+        "CH₃COO⁻",
+        "Na⁺",
+        "Тек еріткіштің барлық суы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "52",
+        "page": 56,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-buffer-base-consumed-by-weak-acid",
+      "familyId": "chem-11-buffer-base-consumed-by-weak-acid",
+      "topic": "05",
+      "objective": "Буферлі ерітінділер. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Ацетат буферіне қосылған аз OH⁻ иондарын қай зат бейтараптайды?",
+      "options": [
+        "CH₃COOH",
+        "O₂",
+        "CH₃COO⁻ тек өзі",
+        "Na⁺"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "52",
+        "page": 56,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-buffer-diagram-flat-response",
+      "familyId": "chem-11-buffer-diagram-flat-response",
+      "topic": "05",
+      "objective": "Буферлі ерітінділер. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "53-суреттегі буфер ұғымына сай, буфер мен таза суға бірдей аз қышқыл қосылса, қайсысында pH азырақ өзгереді?",
+      "options": [
+        "Ешбірінде pH болмайды",
+        "Таза суда",
+        "Буферде",
+        "Екеуінде міндетті түрде бірдей"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "52",
+        "page": 57,
+        "url": "https://mektep.kz/af30",
+        "figure": "53-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-buffer-equal-ratio-ph-pka",
+      "familyId": "chem-11-buffer-equal-ratio-ph-pka",
+      "topic": "05",
+      "objective": "Буферлі ерітінділер. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Ацетат буферінде [CH₃COOH]=[CH₃COO⁻], pKₐ=4,76. Жуық pH қандай?",
+      "options": [
+        "0,00",
+        "9,52",
+        "7,00",
+        "4,76"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "52",
+        "page": 56,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-buffer-capacity-concentration-comparison",
+      "familyId": "chem-11-buffer-capacity-concentration-comparison",
+      "topic": "05",
+      "objective": "Буферлі ерітінділер. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Бірдей көлемдегі екі ацетат буферінде қышқыл/негіз қатынасы тең. Екіншісінің екі компоненті де екі есе концентрлі. Қай қорытынды дұрыс?",
+      "options": [
+        "Сыйымдылық екеуінде нөл",
+        "Бастапқы pH ұқсас, екіншісінің сыйымдылығы жоғары",
+        "Біріншісінің қышқыл қоры көп",
+        "Екіншісінің pH-ы бәрібір екі есе артады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "52",
+        "page": 57,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-titration-purpose-concentration",
+      "familyId": "chem-11-titration-purpose-concentration",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Титрлеу тәжірибесінің есептік мақсаты қандай?",
+      "options": [
+        "Ерітіндідегі атомдық нөмірді өлшеу",
+        "Ерітіндінің түсін мақсатсыз өзгерту",
+        "Белгісіз концентрацияны белгілі ерітіндімен стехиометрия арқылы анықтау",
+        "Қайнау температурасын анықтау ғана"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "53",
+        "page": 58,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-burette-picture-role",
+      "familyId": "chem-11-burette-picture-role",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "54-суреттегі бюретканың қызметін таңдаңыз.",
+      "options": [
+        "Ерітіндіні толық буландыру",
+        "Титрант көлемін дәл беріп, өлшеу",
+        "Колбаны жалынмен қыздыру",
+        "Индикаторды автоматты синтездеу"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "53",
+        "page": 59,
+        "url": "https://mektep.kz/af30",
+        "figure": "54-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-aliquot-figure-pipette-role",
+      "familyId": "chem-11-aliquot-figure-pipette-role",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "54-суреттегі пипетка титрлеуде қандай деректі қамтамасыз етеді?",
+      "options": [
+        "Бастапқы үлгінің дәл өлшенген көлемін",
+        "Қосылған титранттың белгісіз концентрациясын тікелей",
+        "Қышқылдың pKₐ мәнін бірден",
+        "Ерітіндінің массасын шкаласыз"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "53",
+        "page": 59,
+        "url": "https://mektep.kz/af30",
+        "figure": "54-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-burette-difference-delivered-volume",
+      "familyId": "chem-11-burette-difference-delivered-volume",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бюретка бастапқыда 1,30 мл, соңында 18,85 мл көрсетті. Қанша титрант қосылды?",
+      "options": [
+        "17,55 мл",
+        "20,15 мл",
+        "16,55 мл",
+        "18,85 мл"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "53",
+        "page": 59,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-end-vs-equivalence-distinction",
+      "familyId": "chem-11-end-vs-equivalence-distinction",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Индикатор түсінің ауысуы неліктен эквиваленттік нүктемен міндетті түрде дәл қабыспайды?",
+      "options": [
+        "Индикатор барлық жағдайда pH-ты 7-де бекітеді",
+        "Екі нүкте әрқашан еш байланыссыз",
+        "Эквиваленттік нүктеде реакция жүрмейді",
+        "Индикатор түсі pH аралығында өзгереді, ал эквиваленттік нүкте мольдік қатынаспен анықталады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "53",
+        "page": 58,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-titrant-direct-mole-amount",
+      "familyId": "chem-11-titrant-direct-mole-amount",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,100 моль/л титранттың 18,0 мл көлемі жұмсалды. Оның зат мөлшері?",
+      "options": [
+        "0,1800 моль",
+        "0,0180 моль",
+        "1,8000 моль",
+        "0,0018 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "53",
+        "page": 58,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-titration-curve-axis-figure",
+      "familyId": "chem-11-titration-curve-axis-figure",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "55-суреттегі горизонталь ось қандай шаманы көрсетеді?",
+      "options": [
+        "Таза судың тығыздығын",
+        "Индикатордың жарық спектрін",
+        "Қышқылдың бастапқы молярлық массасын",
+        "Қосылған титранттың көлемін"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "54",
+        "page": 64,
+        "url": "https://mektep.kz/af30",
+        "figure": "55-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-titration-curve-inflection",
+      "familyId": "chem-11-titration-curve-inflection",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "55-суреттегі pH күрт өзгеретін аймақ қай оқиғаны білдіреді?",
+      "options": [
+        "Тек температура өзгерісін",
+        "Еріткіштің түгел булануын",
+        "Ешқандай реакция болмағанын",
+        "Эквиваленттік нүкте маңын"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "54",
+        "page": 64,
+        "url": "https://mektep.kz/af30",
+        "figure": "55-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-indicator-choice-weak-acid-strong-base",
+      "familyId": "chem-11-indicator-choice-weak-acid-strong-base",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сірке қышқылын күшті негізбен титрлеуде эквиваленттік орта сілтілік. Қай индикатор орынды?",
+      "options": [
+        "Фенолфталеин",
+        "Метилоранждың тек қышқыл шегі",
+        "Натрий хлориді",
+        "Суда ерімейтін көмір"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "54",
+        "page": 60,
+        "url": "https://mektep.kz/af30",
+        "figure": "27-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-diprotic-titration-unknown-correct-ratio",
+      "familyId": "chem-11-diprotic-titration-unknown-correct-ratio",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "20,0 мл H₂SO₄-ті толық бейтараптандыруға 16,0 мл 0,250 моль/л NaOH қажет болды. Қышқыл концентрациясы?",
+      "options": [
+        "0,100 моль/л",
+        "0,200 моль/л",
+        "0,400 моль/л",
+        "0,050 моль/л"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "54",
+        "page": 63,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-titration-unknown-volume-after-excess",
+      "familyId": "chem-11-titration-unknown-volume-after-excess",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "20,0 мл 0,100 М HCl-ге 30,0 мл 0,100 М NaOH қосылды. Артық OH⁻ концентрациясы қанша? Көлемдер қосылады.",
+      "options": [
+        "0,020 моль/л",
+        "0,050 моль/л",
+        "0,100 моль/л",
+        "0,002 моль/л"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "54",
+        "page": 65,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-equivalence-neutral-only-strong-pair",
+      "familyId": "chem-11-equivalence-neutral-only-strong-pair",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік титрлеу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Неліктен 55-суреттегі эквиваленттік нүкте 25 °C-та pH≈7, бірақ әлсіз қышқылды титрлегенде бұл міндетті емес?",
+      "options": [
+        "Күшті қышқыл мен күшті негіз тұзы елеулі гидролизденбейді, әлсіз қышқыл тұзы гидролиздене алады",
+        "Тек индикатор pH-ты 7-ге мәжбүрлейді",
+        "Әлсіз қышқыл мүлдем реакцияға түспейді",
+        "Кез келген титрлеуде pH дәл 7"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "54",
+        "page": 64,
+        "url": "https://mektep.kz/af30",
+        "figure": "55-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-metallurgy-ore-treatment-purpose",
+      "familyId": "chem-11-metallurgy-ore-treatment-purpose",
+      "topic": "06",
+      "objective": "Металдарды өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Кенді байыту неліктен металл өндірудің алдындағы қадам?",
+      "options": [
+        "Пайдалы минералдың үлесін арттырады",
+        "Кендегі су ғана алтынға ауысады",
+        "Металды бірден газға айналдырады",
+        "Атомның ядросын өзгертеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "55",
+        "page": 69,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-metallurgy-route-method-matching",
+      "familyId": "chem-11-metallurgy-route-method-matching",
+      "topic": "06",
+      "objective": "Металдарды өндіру. салыстыру.",
+      "type": "match",
+      "level": "A",
+      "prompt": "Металлургиялық әдісті пайдаланатын ортамен сәйкестендіріңіз.",
+      "options": [
+        "Тек вакуумдық оптика",
+        "Тек ферментативтік ас қорыту",
+        "Жоғары температуралы орта",
+        "Ерітінділік орта"
+      ],
+      "rows": [
+        "Пирометаллургия",
+        "Гидрометаллургия"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "55",
+        "page": 70,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-active-metal-extraction-why-electrolysis",
+      "familyId": "chem-11-active-metal-extraction-why-electrolysis",
+      "topic": "06",
+      "objective": "Металдарды өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Алюминий үшін көміртекпен жай тотықсыздандырудың орнына электролиз қолданылуы немен түсіндіріледі?",
+      "options": [
+        "Al оксиді тұрақты және Al химиялық белсенді",
+        "Al оксидінің құрамы тек екі оттектен тұрады",
+        "Электролизге ток керек емес",
+        "Al қайнатқанда бірден затсыз қалады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "55",
+        "page": 71,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-metal-solid-reduction-oxide-meaning",
+      "familyId": "chem-11-metal-solid-reduction-oxide-meaning",
+      "topic": "06",
+      "objective": "Металдарды өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "CuO-дан Cu алғанда мыс ионына қандай өзгеріс жүреді?",
+      "options": [
+        "Протон жоғалтып Fe болады",
+        "Тек тұнбадағы бөлшек пішінін өзгертеді",
+        "Электрон қабылдап, Cu⁰-ге дейін тотықсызданады",
+        "Электрон беріп Cu⁴⁺ болады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "55",
+        "page": 70,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-metal-recovery-ore-grade-quick",
+      "familyId": "chem-11-metal-recovery-ore-grade-quick",
+      "topic": "06",
+      "objective": "Металдарды өндіру. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Кен массасы 400 кг, таза металл эквивалентінің массалық үлесі 25%. Алу шығымы 80% болса, нақты металл массасы?",
+      "options": [
+        "100 кг",
+        "125 кг",
+        "200 кг",
+        "80 кг"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "55",
+        "page": 71,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-refined-vs-ore-output",
+      "familyId": "chem-11-refined-vs-ore-output",
+      "topic": "06",
+      "objective": "Металдарды өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Неліктен бастапқы алынған металды кейін тазарту қажет болуы мүмкін?",
+      "options": [
+        "Барлық кеннен бірден абсолют таза металл алынады",
+        "Қоспалар әр жағдайда материал сапасын арттырады",
+        "Қалаусыз элементтер электрлік немесе механикалық қасиеттерді өзгерте алады",
+        "Металл тазартпаса химиялық элементтен жоғалады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "55",
+        "page": 72,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alloy-why-add-component",
+      "familyId": "chem-11-alloy-why-add-component",
+      "topic": "06",
+      "objective": "Құймаларды алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Неліктен металға басқа элемент қосып қорытпа алады?",
+      "options": [
+        "Металды әрқашан газ күйіне айналдыру үшін",
+        "Металл атомдарының ядросын өзгерту үшін",
+        "Қажетті қаттылық, беріктік немесе төзімділік алу үшін",
+        "Оның барлық физикалық қасиетін жоғалту үшін"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "56",
+        "page": 73,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-brass-bronze-components-table",
+      "familyId": "chem-11-brass-bronze-components-table",
+      "topic": "06",
+      "objective": "Құймаларды алу. көрнекілікті талдау.",
+      "type": "match",
+      "level": "A",
+      "prompt": "29-кестедегі екі қорытпаны негізгі құрамымен сәйкестендіріңіз.",
+      "options": [
+        "Мыс пен қалайы",
+        "Мыс пен мырыш",
+        "Алюминий мен оттек",
+        "Темір мен көміртек"
+      ],
+      "rows": [
+        "Жез",
+        "Қола"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "56",
+        "page": 74,
+        "url": "https://mektep.kz/af30",
+        "figure": "29-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alloy-solute-obstacle-strength",
+      "familyId": "chem-11-alloy-solute-obstacle-strength",
+      "topic": "06",
+      "objective": "Құймаларды алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қатты ерітіндіде мөлшері өзгеше бөгде атомдар қаттылықты неге арттыра алады?",
+      "options": [
+        "Тор сырғуына кедергі жасайды",
+        "Электрондарды түгел жояды",
+        "Барлық атомды бір молекулаға шоғырландырады",
+        "Торды сұйық суға айналдырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "56",
+        "page": 74,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alloy-copper-weight-from-percentage",
+      "familyId": "chem-11-alloy-copper-weight-from-percentage",
+      "topic": "06",
+      "objective": "Құймаларды алу. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "250 г жезде Cu массалық үлесі 72%. Мыс массасы қанша?",
+      "options": [
+        "172 г",
+        "180 г",
+        "347 г",
+        "72 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "56",
+        "page": 75,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alloy-blend-zinc-final-fraction",
+      "familyId": "chem-11-alloy-blend-zinc-final-fraction",
+      "topic": "06",
+      "objective": "Құймаларды алу. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "100 г таза Cu және 100 г Cu–Zn қорытпасы баланста біріктірілді. Бастапқы қорытпада 20% Zn. Соңғы Zn үлесі?",
+      "options": [
+        "5 %",
+        "40 %",
+        "20 %",
+        "10 %"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "56",
+        "page": 74,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alloy-table-properties-shared",
+      "familyId": "chem-11-alloy-table-properties-shared",
+      "topic": "06",
+      "objective": "Құймаларды алу. көрнекілікті талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "29-кестедегі қорытпаларды салыстыруда қоспаны таңдау үшін маңызды екі дәлелді таңдаңыз.",
+      "options": [
+        "Қолданылатын бұйымның қызметі",
+        "Әр қорытпаның түсі міндетті түрде қара",
+        "Барлық қорытпа бірдей ортада бірдей төзеді",
+        "Бір булану температурасының болуы",
+        "Қорытпаның нақты механикалық қасиеті",
+        "Тек бірінші әріптің ұқсастығы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "56",
+        "page": 75,
+        "url": "https://mektep.kz/af30",
+        "figure": "29-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-blast-ore-hematite-formula",
+      "familyId": "chem-11-blast-ore-hematite-formula",
+      "topic": "06",
+      "objective": "Шойын өндіру. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "56-суреттегі гематиттің формуласы қайсы?",
+      "options": [
+        "Fe₂O₃",
+        "FeCl₃",
+        "FeS₂",
+        "CaCO₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "57",
+        "page": 77,
+        "url": "https://mektep.kz/af30",
+        "figure": "56-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-blast-carbon-monoxide-role",
+      "familyId": "chem-11-blast-carbon-monoxide-role",
+      "topic": "06",
+      "objective": "Шойын өндіру. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "57-суреттегі домна сызбасында CO неге қажет?",
+      "options": [
+        "Қожға ауа беруді тоқтатады",
+        "Тек өнімді салқындатады",
+        "Темірді тотықтырып ғана оксид жасайды",
+        "Темір оксидтерін тотықсыздандырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "57",
+        "page": 77,
+        "url": "https://mektep.kz/af30",
+        "figure": "57-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-blast-flux-limestone-function",
+      "familyId": "chem-11-blast-flux-limestone-function",
+      "topic": "06",
+      "objective": "Шойын өндіру. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "58-суреттегі әктас домнада қандай қызмет атқарады?",
+      "options": [
+        "Таза металл катоды",
+        "Дайын болат құрамының жалғыз бөлігі",
+        "Негізгі темір кені",
+        "Бос жыныспен қож түзетін флюс"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "57",
+        "page": 78,
+        "url": "https://mektep.kz/af30",
+        "figure": "58-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-blast-slag-silicate-formula",
+      "familyId": "chem-11-blast-slag-silicate-formula",
+      "topic": "06",
+      "objective": "Шойын өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "CaO кремний диоксидімен әрекеттескенде қож құрамында қай тұз пайда болады?",
+      "options": [
+        "CaH₂",
+        "FeS",
+        "CaCl₂",
+        "CaSiO₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "57",
+        "page": 78,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-blast-iron-oxide-yield-calc",
+      "familyId": "chem-11-blast-iron-oxide-yield-calc",
+      "topic": "06",
+      "objective": "Шойын өндіру. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "0,30 моль Fe₂O₃ толық тотықсызданды. Есептік темір шығымы 90%, M(Fe)=56 г/моль. Нақты масса?",
+      "options": [
+        "30,24 г",
+        "33,60 г",
+        "56,00 г",
+        "15,12 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "57",
+        "page": 77,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-blast-slag-floats-interpret",
+      "familyId": "chem-11-blast-slag-floats-interpret",
+      "topic": "06",
+      "objective": "Шойын өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Домнада қож темір балқымасының үстіне жиналады. Қай қасиет қабаттарды бөлуге көмектеседі?",
+      "options": [
+        "Қождың тығыздығы төмен",
+        "Темір қождан жеңіл болғандықтан үстіне шығады",
+        "Екі балқыманың тығыздығы әрдайым тең",
+        "Қождың молярлық массасы анықталмайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "57",
+        "page": 79,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-steel-versus-cast-iron-carbon-level",
+      "familyId": "chem-11-steel-versus-cast-iron-carbon-level",
+      "topic": "06",
+      "objective": "Болат өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Шойынды болатқа айналдырғанда көміртектің үлесі әдетте қалай өзгереді?",
+      "options": [
+        "Төмендейді",
+        "Артады",
+        "Екі материалда көміртек мүлдем жоқ",
+        "Міндетті түрде 50%-ға жетеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "58",
+        "page": 80,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-steel-converter-oxygen-figure",
+      "familyId": "chem-11-steel-converter-oxygen-figure",
+      "topic": "06",
+      "objective": "Болат өндіру. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "59-суреттегі конвертерде оттек беру нені жеделдетеді?",
+      "options": [
+        "Барлық темірдің фосфатқа толық ауысуын",
+        "Көміртек пен басқа қоспалардың тотығуын",
+        "Шойынға қосымша көміртек қосуды",
+        "Қоспаларды иондық күшпен ғана бөлу"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "58",
+        "page": 81,
+        "url": "https://mektep.kz/af30",
+        "figure": "59-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-steel-equipment-energy-pair",
+      "familyId": "chem-11-steel-equipment-energy-pair",
+      "topic": "06",
+      "objective": "Болат өндіру. көрнекілікті талдау.",
+      "type": "match",
+      "level": "B",
+      "prompt": "Болат өндіретін жабдықты негізгі ерекшелігімен сәйкестендіріңіз.",
+      "options": [
+        "Балқымаға оттек беріледі",
+        "Тек сүзу қағазы қажет",
+        "Тек сұйықты центрифугалайды",
+        "Электр энергиясымен қыздырылады"
+      ],
+      "rows": [
+        "Оттекті конвертер",
+        "Электрпеш"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "58",
+        "page": 82,
+        "url": "https://mektep.kz/af30",
+        "figure": "59 және 61-суреттер",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-steel-carbon-loss-mass-account",
+      "familyId": "chem-11-steel-carbon-loss-mass-account",
+      "topic": "06",
+      "objective": "Болат өндіру. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Есептік 500 кг балқымадағы көміртек массасы 20 кг-нан 5 кг-ға түсті. Қанша көміртек шығарылды?",
+      "options": [
+        "20 кг",
+        "15 кг",
+        "5 кг",
+        "25 кг"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "58",
+        "page": 80,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-steel-alloying-purpose-change",
+      "familyId": "chem-11-steel-alloying-purpose-change",
+      "topic": "06",
+      "objective": "Болат өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Болатқа хром сияқты элемент қосу көміртекті азайтудан несімен бөлек?",
+      "options": [
+        "Арнайы қасиет алу үшін құрамды әдейі өзгертеді",
+        "Тек қождың көлемін өлшейді",
+        "Мақсаты тек суды буландыру",
+        "Барлық темір атомын хромға айналдырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "58",
+        "page": 82,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-steel-scrap-process-benefit",
+      "familyId": "chem-11-steel-scrap-process-benefit",
+      "topic": "06",
+      "objective": "Болат өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Электрпеште болат сынығын қайта балқыту қандай ресурсты үнемдеуі мүмкін?",
+      "options": [
+        "Өнім құрамын мүлдем өлшеу қажет емес етеді",
+        "Жаңа кенді және бастапқы металл өндіру қажеттілігін",
+        "Оттектің атомдық нөмірін",
+        "Сынықтағы барлық Fe ядросының массасын"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "58",
+        "page": 83,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-bauxite-alumina-figure-link",
+      "familyId": "chem-11-bauxite-alumina-figure-link",
+      "topic": "03",
+      "objective": "Электролизді өнеркәсіпте қолдану. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "62-суретте боксит пен глинозем салыстырылған. Электролизге берілетін тазартылған Al₂O₃ қайсысы?",
+      "options": [
+        "Бокситтің өңделмеген бүкіл жынысы",
+        "Кокс",
+        "Галит",
+        "Глинозем"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "59",
+        "page": 84,
+        "url": "https://mektep.kz/af30",
+        "figure": "62-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cryolite-diagram-role",
+      "familyId": "chem-11-cryolite-diagram-role",
+      "topic": "03",
+      "objective": "Электролизді өнеркәсіпте қолдану. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "63-суреттегі криолит алюминий электролизінде не үшін пайдаланылады?",
+      "options": [
+        "Таза алюминийдің жалғыз көзі",
+        "Алюминий иондарын ауадан ұстайды",
+        "Бүкіл электродты ерітіндіден алып тастайды",
+        "Al₂O₃ ерітетін балқыма ортасын береді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "59",
+        "page": 85,
+        "url": "https://mektep.kz/af30",
+        "figure": "63-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-hall-cell-cathode-reduction-choice",
+      "familyId": "chem-11-hall-cell-cathode-reduction-choice",
+      "topic": "03",
+      "objective": "Электролизді өнеркәсіпте қолдану. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "64-суреттегі алюминий электролизерінде катодта алюминий қалай түзіледі?",
+      "options": [
+        "Al³⁺ электрон қабылдайды",
+        "Al⁰ электрон жоғалтып Al³⁺ түзеді",
+        "Қоршаған ауадан Al₂ газ бөлінеді",
+        "Оксид ионы ғана металлға айналады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "59",
+        "page": 86,
+        "url": "https://mektep.kz/af30",
+        "figure": "64-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-al-electrolysis-charge-per-mass",
+      "familyId": "chem-11-al-electrolysis-charge-per-mass",
+      "topic": "03",
+      "objective": "Электролизді өнеркәсіпте қолдану. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "0,20 моль Al³⁺ толық Al-ға дейін тотықсызданды. Электрон мөлшері қанша?",
+      "options": [
+        "0,60 моль",
+        "0,20 моль",
+        "0,067 моль",
+        "0,40 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "59",
+        "page": 86,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sodium-molten-why-not-aqueous",
+      "familyId": "chem-11-sodium-molten-why-not-aqueous",
+      "topic": "03",
+      "objective": "Электролизді өнеркәсіпте қолдану. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "66-суреттегі Na өндіру үшін хлорид балқымасын қолдану себебі қандай?",
+      "options": [
+        "Балқымада иондар қозғала алмайды",
+        "Электролизде электр тогы қажет емес",
+        "Сулы ерітіндіде катодта Na орнына су оңайырақ тотықсызданады",
+        "Су Na⁺-ті металлға тікелей айналдырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "59",
+        "page": 87,
+        "url": "https://mektep.kz/af30",
+        "figure": "66-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alumina-ideal-mass-recovery",
+      "familyId": "chem-11-alumina-ideal-mass-recovery",
+      "topic": "03",
+      "objective": "Электролизді өнеркәсіпте қолдану. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Теориялық 0,50 моль Al₂O₃-тен M(Al)=27 г/моль болғанда қанша Al алынады?",
+      "options": [
+        "54 г",
+        "27 г",
+        "40,5 г",
+        "13,5 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "59",
+        "page": 86,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-electroplating-object-polarity",
+      "familyId": "chem-11-electroplating-object-polarity",
+      "topic": "03",
+      "objective": "Гальваностегия және гальванопластика. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Металл қабаты жабылатын бұйым электролизде қай электрод рөлін атқарады?",
+      "options": [
+        "Анод",
+        "Тұз көпірі",
+        "Катод",
+        "Өршіткі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "60",
+        "page": 88,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-zinc-coating-car-figure-aim",
+      "familyId": "chem-11-zinc-coating-car-figure-aim",
+      "topic": "03",
+      "objective": "Гальваностегия және гальванопластика. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "67-суретте автокөлік корпусын Zn-мен қаптау көрсетілген. Негізгі мақсат қандай?",
+      "options": [
+        "Болаттың коррозиясын баяулату",
+        "Машинаның жалпы массасын міндетті түрде екі есе арттыру",
+        "Болатты ерігіш тұзға айналдыру",
+        "Болаттағы темірді ядролық түрде алмастыру"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "60",
+        "page": 89,
+        "url": "https://mektep.kz/af30",
+        "figure": "67-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-electroplating-copper-anode-replenishes",
+      "familyId": "chem-11-electroplating-copper-anode-replenishes",
+      "topic": "03",
+      "objective": "Гальваностегия және гальванопластика. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "69-суреттегі мыс астауында еритін мыс анодының қызметі қандай?",
+      "options": [
+        "Cu²⁺ иондарын ерітіндіде толықтыру",
+        "Барлық металл иондарын газға айналдыру",
+        "Электролиттегі суды түгел шығару",
+        "Бұйымға Cu²⁺-ті электронсыз бірден жағу"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "60",
+        "page": 90,
+        "url": "https://mektep.kz/af30",
+        "figure": "69-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-electroforming-electroplating-distinction",
+      "familyId": "chem-11-electroforming-electroplating-distinction",
+      "topic": "03",
+      "objective": "Гальваностегия және гальванопластика. көрнекілікті талдау.",
+      "type": "match",
+      "level": "B",
+      "prompt": "Әдісті негізгі өнім мақсатына сәйкестендіріңіз.",
+      "options": [
+        "Дайын бұйымды жұқа қабатпен қаптау",
+        "Бөлшекті суда ерітіп тастау",
+        "Қалып бойынша дербес металл көшірме алу",
+        "Металды кеннен тек пеште алу"
+      ],
+      "rows": [
+        "Гальваностегия",
+        "Гальванопластика"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "60",
+        "page": 90,
+        "url": "https://mektep.kz/af30",
+        "figure": "68–69-суреттер",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-electroplate-model-coating-area",
+      "familyId": "chem-11-electroplate-model-coating-area",
+      "topic": "03",
+      "objective": "Гальваностегия және гальванопластика. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Ауданы 200 см² бұйымға есептік түрде 0,012 г/см² металл шөкті. Жалпы масса қанша?",
+      "options": [
+        "0,24 г",
+        "2,4 г",
+        "12,0 г",
+        "24,0 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "60",
+        "page": 89,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-copper-electroplate-electron-moles",
+      "familyId": "chem-11-copper-electroplate-electron-moles",
+      "topic": "03",
+      "objective": "Гальваностегия және гальванопластика. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,070 моль Cu²⁺ жабынға толық айналды. n(e⁻) қанша?",
+      "options": [
+        "0,070 моль",
+        "0,035 моль",
+        "0,140 моль",
+        "0,210 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "60",
+        "page": 90,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-industry-science-surface-contact",
+      "familyId": "chem-11-industry-science-surface-contact",
+      "topic": "06",
+      "objective": "Химиялық өндірістің ғылыми принциптері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Газ бен сұйықтың жанасу бетін ұлғайтудың себебі қандай?",
+      "options": [
+        "Фазалар арасындағы зат алмасуды арттыру",
+        "Газдың химиялық таңбасын өзгерту",
+        "Жанасуды толық тоқтату",
+        "Сұйықтықты электр тогына айналдыру"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "61",
+        "page": 91,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-countercurrent-concentration-logic",
+      "familyId": "chem-11-countercurrent-concentration-logic",
+      "topic": "06",
+      "objective": "Химиялық өндірістің ғылыми принциптері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қарама-қарсы ағын массалық алмасуды неліктен қолдайды?",
+      "options": [
+        "Кез келген нүктеде фазалар құрамы міндетті теңеседі",
+        "Жанасу жолында концентрация айырмасы сақталады",
+        "Реагенттердің массалық үлесі нөл болады",
+        "Екі заттың температуралары әрдайым тең"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "61",
+        "page": 92,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-industrial-recycle-principle",
+      "familyId": "chem-11-industrial-recycle-principle",
+      "topic": "06",
+      "objective": "Химиялық өндірістің ғылыми принциптері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Реакцияға кірмеген шикізатты кері айналымға беру қай ресурсты үнемдейді?",
+      "options": [
+        "Өнімнің техникалық атауын",
+        "Әр молекула массасын",
+        "Жаңа шикізат шығынын",
+        "Көміртектің атомдық нөмірін"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "61",
+        "page": 93,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-heat-recovery-energy-balance",
+      "familyId": "chem-11-heat-recovery-energy-balance",
+      "topic": "06",
+      "objective": "Химиялық өндірістің ғылыми принциптері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Салқындату сатысынан 180 кДж жылу бөлінді, оның 60%-ын бастапқы ағынға қайтарды. Қалпына келген жылу?",
+      "options": [
+        "72 кДж",
+        "288 кДж",
+        "60 кДж",
+        "108 кДж"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "61",
+        "page": 93,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-industrial-optimization-vs-yield",
+      "familyId": "chem-11-industrial-optimization-vs-yield",
+      "topic": "06",
+      "objective": "Химиялық өндірістің ғылыми принциптері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Жоғары шығым беретін екі нұсқаның біреуі әлдеқайда көп энергия қажет етеді. Өндірістік таңдауда нені салыстыру керек?",
+      "options": [
+        "Бірдей өнім мөлшеріне энергия мен шикізат шығынын, қауіп пен қалдықты",
+        "Тек қала аумағын",
+        "Тек шығым санын, басқа көрсеткіш керек емес",
+        "Тек реактор түсін"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "61",
+        "page": 94,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-industrial-stream-branch-mass-balance",
+      "familyId": "chem-11-industrial-stream-branch-mass-balance",
+      "topic": "06",
+      "objective": "Химиялық өндірістің ғылыми принциптері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "120 кг ағынның 35 кг-ы өнім, 70 кг-ы айналымға кеткен. Сақталған масса бойынша қалған қалдық?",
+      "options": [
+        "15 кг",
+        "85 кг",
+        "50 кг",
+        "35 кг"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "61",
+        "page": 92,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-reusable-vs-secondary-feedstock",
+      "familyId": "chem-11-reusable-vs-secondary-feedstock",
+      "topic": "17",
+      "objective": "Қайта өңделетін материалдар. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Қайта өңдеуге түскен алюминий қалбыры қандай шикізатқа жатады?",
+      "options": [
+        "Табиғи газға",
+        "Екінші реттік",
+        "Тек бастапқы кенге",
+        "Өршіткіге"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "62",
+        "page": 95,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-why-sort-metals-recycling",
+      "familyId": "chem-11-why-sort-metals-recycling",
+      "topic": "17",
+      "objective": "Қайта өңделетін материалдар. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Болат пен алюминий сынығын бөлек жинау не үшін пайдалы?",
+      "options": [
+        "Балқу және құрамы бөлек, таза материалдық ағын алынады",
+        "Екі металдың атомдық нөмірі бірдей",
+        "Сұрыптау жаңа кенді тікелей жасайды",
+        "Массасы міндетті түрде қосылмайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "62",
+        "page": 95,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-material-cycle-loss-contact",
+      "familyId": "chem-11-material-cycle-loss-contact",
+      "topic": "17",
+      "objective": "Қайта өңделетін материалдар. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қағазды бірнеше рет қайта өңдегенде талшық қысқарса, не өзгереді?",
+      "options": [
+        "Масса өлшем бірлігі жоқ болады",
+        "Беріктік төмендеуі мүмкін",
+        "Барлық молекула шексіз қалпына келеді",
+        "Қағаз алюминийге айналады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "62",
+        "page": 95,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-recycling-purity-sorted-mass",
+      "familyId": "chem-11-recycling-purity-sorted-mass",
+      "topic": "17",
+      "objective": "Қайта өңделетін материалдар. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "80 кг жинақтың 12 кг-ы бөгде қалдық ретінде шығарылды. Таза ағын массасы қанша?",
+      "options": [
+        "92 кг",
+        "12 кг",
+        "68 кг",
+        "70 кг"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "62",
+        "page": 95,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-recovery-rate-vs-purity-distinction",
+      "familyId": "chem-11-recovery-rate-vs-purity-distinction",
+      "topic": "17",
+      "objective": "Қайта өңделетін материалдар. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Қайта өңдеуде 98% таза өнім алынды деген мәлімет қандай көрсеткішті тікелей бермейді?",
+      "options": [
+        "Өнім құрамындағы пайдалы зат үлесін",
+        "Өнім құрамындағы қоспа барын",
+        "Бастапқы пайдалы материалдың қанша бөлігі қалпына келгенін",
+        "Тазалықтың пайыз түрінде берілуін"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "62",
+        "page": 95,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-recycling-material-selection-logic",
+      "familyId": "chem-11-recycling-material-selection-logic",
+      "topic": "17",
+      "objective": "Қайта өңделетін материалдар. бірнеше белгіні талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Қайта өңдеуді қолдайтын әрекеттерді таңдаңыз.",
+      "options": [
+        "Материал таңбасын және құрамын тіркеу",
+        "Қауіпті қоспаны бөлек шығару",
+        "Құрамды тек түсіне қарап анықтау",
+        "Барлық қалдықты бірдей реакцияға жіберу",
+        "Ластанған ағынды әдейі таза ағынға қосу",
+        "Шикізатты шыққан жерде сұрыптау"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "62",
+        "page": 95,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-metallurgy-dust-source-control",
+      "familyId": "chem-11-metallurgy-dust-source-control",
+      "topic": "06",
+      "objective": "Металл өндірісі кезіндегі қоршаған ортаны қорғау проблемалары. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Металлургиядағы қатты шаңды шығатын газдан ұстауға қай амал сәйкес?",
+      "options": [
+        "Ағынға шаң қосу",
+        "Тек шикізат атауын ауыстыру",
+        "Шаңұстағыш немесе сүзгі",
+        "Түсі өзгергенше күту"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "63",
+        "page": 96,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-smelter-sulfur-capture-environment",
+      "familyId": "chem-11-smelter-sulfur-capture-environment",
+      "topic": "06",
+      "objective": "Металл өндірісі кезіндегі қоршаған ортаны қорғау проблемалары. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сульфид кенін өңдегенде шыққан SO₂-ні ұстап қалудың пайдасы қандай?",
+      "options": [
+        "Жауын-шашынның енуін толық тоқтатады",
+        "Тропосферадағы оттекті түгел алып тастайды",
+        "Атмосферадағы қышқылдық шөгуді азайтуға көмектеседі",
+        "Металл кенін ядролық жолмен көбейтеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "63",
+        "page": 97,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-slurry-water-reuse-site",
+      "familyId": "chem-11-slurry-water-reuse-site",
+      "topic": "06",
+      "objective": "Металл өндірісі кезіндегі қоршаған ортаны қорғау проблемалары. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Жабық айналымдық су жүйесі қандай артықшылық береді?",
+      "options": [
+        "Судағы барлық тұз автоматты жоғалады",
+        "Жаңа су алу мен өндірістік төгінді мөлшерін азайта алады",
+        "Әр айналымда су металға айналады",
+        "Айналымда сапаны бақылау қажет болмайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "63",
+        "page": 98,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-dust-capture-number",
+      "familyId": "chem-11-dust-capture-number",
+      "topic": "06",
+      "objective": "Металл өндірісі кезіндегі қоршаған ортаны қорғау проблемалары. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Газда 25 кг шаң болған. Сүзгі оның 96%-ын ұстады. Шығысқа қанша шаң өтті?",
+      "options": [
+        "1 кг",
+        "24 кг",
+        "4 кг",
+        "25 кг"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "63",
+        "page": 99,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-emission-concentration-vs-mass",
+      "familyId": "chem-11-emission-concentration-vs-mass",
+      "topic": "06",
+      "objective": "Металл өндірісі кезіндегі қоршаған ортаны қорғау проблемалары. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Екі газ ағынының шаң концентрациясы бірдей. Біріншісінің сағаттық көлемі екіншісінен екі есе көп. Сағаттық шаң массасы қалай салысады?",
+      "options": [
+        "Концентрация берілсе, көлем ешқашан әсер етпейді",
+        "Біріншісінде екі есе көп",
+        "Екеуінде міндетті түрде бірдей",
+        "Біріншісінде екі есе аз"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "63",
+        "page": 99,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-tailings-storage-barrier-select",
+      "familyId": "chem-11-tailings-storage-barrier-select",
+      "topic": "06",
+      "objective": "Металл өндірісі кезіндегі қоршаған ортаны қорғау проблемалары. бірнеше белгіні талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Кен қалдығының суға таралуын азайтатын шараларды таңдаңыз.",
+      "options": [
+        "Сүзінді суды жинап тазарту",
+        "Қалдықты бақылаусыз өзенге жіберу",
+        "Қоймаға су кірісін мүлде есептемеу",
+        "Жауын-шашын дерегін әдейі жасыру",
+        "Қалдық қоймасы мен жер асты суын бақылау",
+        "Қорғаныш қабатын алып тастау"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "63",
+        "page": 96,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-transition-table-block-position",
+      "familyId": "chem-11-transition-table-block-position",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың жалпы сипаттамасы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "30-кестедегі бірінші ауыспалы қатардың элементтері периодтық жүйенің қай бөлігінде?",
+      "options": [
+        "s пен p блоктарының арасында",
+        "1-топтың үстінде ғана",
+        "18-топтың оң шетінде ғана",
+        "Тек 2-периодта"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "64",
+        "page": 102,
+        "url": "https://mektep.kz/af30",
+        "figure": "30-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-transition-chromium-ground-state-table",
+      "familyId": "chem-11-transition-chromium-ground-state-table",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың жалпы сипаттамасы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "30-кестеден хромның негізгі күйіндегі валенттік конфигурацияны таңдаңыз.",
+      "options": [
+        "3d⁶4s²",
+        "3d⁴4s²",
+        "3d⁵4s¹",
+        "3d¹⁰4s¹"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "64",
+        "page": 103,
+        "url": "https://mektep.kz/af30",
+        "figure": "30-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-transition-cu-outer-shell-one",
+      "familyId": "chem-11-transition-cu-outer-shell-one",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың жалпы сипаттамасы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Оқулық кестесінде Cu атомының 4s-деңгейшесінде неше электрон бар?",
+      "options": [
+        "2",
+        "10",
+        "1",
+        "3"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "64",
+        "page": 103,
+        "url": "https://mektep.kz/af30",
+        "figure": "30-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-transition-oxide-acidity-trend",
+      "familyId": "chem-11-transition-oxide-acidity-trend",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың жалпы сипаттамасы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "32-кесте бойынша металдың тотығу дәрежесі көтерілгенде оксидінің қышқылдық сипаты әдетте қалай өзгереді?",
+      "options": [
+        "Міндетті түрде негіздікке айналады",
+        "Артады",
+        "Әрқашан өзгермейді",
+        "Тұтас жоғалады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "64",
+        "page": 104,
+        "url": "https://mektep.kz/af30",
+        "figure": "32-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-transition-manganese-oxidation-count-difference",
+      "familyId": "chem-11-transition-manganese-oxidation-count-difference",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың жалпы сипаттамасы. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Mn²⁺-тен Mn⁷⁺ дәрежесіне шартты көтерілгенде бір атом неше электрон жоғалтады?",
+      "options": [
+        "5",
+        "7",
+        "2",
+        "9"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "64",
+        "page": 103,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-transition-unpaired-electron-valence-choice",
+      "familyId": "chem-11-transition-unpaired-electron-valence-choice",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың жалпы сипаттамасы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "d-элементтердегі айнымалы тотығу дәрежелерінің себебі қайсы?",
+      "options": [
+        "Барлық d-деңгейшелер бос болғандықтан",
+        "Олар тек бір ғана s электрон береді",
+        "Байланысқа энергиялары жақын ns және (n−1)d электрондары қатыса алады",
+        "Олардың ядросындағы протон саны реакцияда ауысып отырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "64",
+        "page": 104,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-copper-dilute-hcl-mechanistic",
+      "familyId": "chem-11-copper-dilute-hcl-mechanistic",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың физикалық және химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Мыс сұйытылған HCl ерітіндісінен H₂ бөлмейді. Кернеу қатары бойынша себебі?",
+      "options": [
+        "Мыс сутектен кейін тұр",
+        "Мыс натрийден белсенді",
+        "Сутек HCl-де болмайды",
+        "Cu тек бейметалл"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "65",
+        "page": 106,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-copper-heated-air-product",
+      "familyId": "chem-11-copper-heated-air-product",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың физикалық және химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Мыс оттекпен толық әрекеттескенде мектептік теңдеудегі қара түсті өнім?",
+      "options": [
+        "Fe₂O₃",
+        "Na₂O",
+        "CuO",
+        "CuCl₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "65",
+        "page": 106,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-copper-ion-hydroxide-identity",
+      "familyId": "chem-11-copper-ion-hydroxide-identity",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың физикалық және химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Cu²⁺ ерітіндісіне OH⁻ қосқанда қандай тән тұнба түзіледі?",
+      "options": [
+        "Қызыл Fe(OH)₃",
+        "Көк Cu(OH)₂",
+        "Ақ NaOH",
+        "Түссіз KCl"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "65",
+        "page": 107,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-zinc-chromium-amphoteric-example",
+      "familyId": "chem-11-zinc-chromium-amphoteric-example",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың физикалық және химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Zn(OH)₂-нің қышқылмен де, артық негізбен де әрекеттесуі қандай қасиет?",
+      "options": [
+        "Екідайлық",
+        "Таза тотықтырғыштық",
+        "Тек металдық",
+        "Изотоптық"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "65",
+        "page": 108,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-copper-oxidation-stoich-oxygen",
+      "familyId": "chem-11-copper-oxidation-stoich-oxygen",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың физикалық және химиялық қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "2Cu + O₂ → 2CuO теңдеуінде 0,30 моль Cu-ға қанша O₂ керек?",
+      "options": [
+        "0,30 моль",
+        "1,00 моль",
+        "0,60 моль",
+        "0,15 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "65",
+        "page": 106,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-iron-rust-oxidation-states-change",
+      "familyId": "chem-11-iron-rust-oxidation-states-change",
+      "topic": "12",
+      "objective": "Ауыспалы металдардың физикалық және химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Темір тотында Fe(III) қосылысы болса, оның металдық Fe-ден түзілуіндегі электрон өзгерісі қандай?",
+      "options": [
+        "Әр Fe атомы формалды үш электрон жоғалтады",
+        "Екі электронды міндетті қабылдайды",
+        "Тотығу дәрежесі 0-ден өзгермейді",
+        "Үш электрон қабылдайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "65",
+        "page": 110,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plate-mass-sign-definition",
+      "familyId": "chem-11-plate-mass-sign-definition",
+      "topic": "18",
+      "objective": "Орынбасу реакция теңдеулері бойынша есептеулер. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Металдың бір бөлігі еріп, басқа металл шөксе, пластинка массасының өзгерісі қалай есептеледі?",
+      "options": [
+        "Шөккен масса плюс еріген масса",
+        "Тек ерітінді массасының қосындысы",
+        "Еріген масса минус бастапқы толық масса",
+        "Шөккен масса минус еріген масса"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "66",
+        "page": 111,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plate-fe-cu-which-roles",
+      "familyId": "chem-11-plate-fe-cu-which-roles",
+      "topic": "18",
+      "objective": "Орынбасу реакция теңдеулері бойынша есептеулер. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Fe + Cu²⁺ → Fe²⁺ + Cu реакциясында пластинкаға не шөгеді?",
+      "options": [
+        "Fe атомдарының тек өзі",
+        "Cu",
+        "SO₄²⁻ тұтасы",
+        "Fe²⁺ иондары"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "66",
+        "page": 111,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plate-fe-cu-positive-change",
+      "familyId": "chem-11-plate-fe-cu-positive-change",
+      "topic": "18",
+      "objective": "Орынбасу реакция теңдеулері бойынша есептеулер. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "0,10 моль Fe еріп, дәл сонша Cu шөкті. M(Fe)=56, M(Cu)=64. Пластинка қанша ауырлады?",
+      "options": [
+        "0,8 г",
+        "5,6 г",
+        "12,0 г",
+        "6,4 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "66",
+        "page": 111,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plate-backsolve-cu-deposit",
+      "familyId": "chem-11-plate-backsolve-cu-deposit",
+      "topic": "18",
+      "objective": "Орынбасу реакция теңдеулері бойынша есептеулер. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Fe/Cu²⁺ пластинкасы 1,6 г-ға ауырлады. Реакция 1:1, M(Fe)=56, M(Cu)=64. Қанша моль Cu шөккен?",
+      "options": [
+        "0,10 моль",
+        "1,60 моль",
+        "0,40 моль",
+        "0,20 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "66",
+        "page": 111,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plate-zinc-copper-net-decrease",
+      "familyId": "chem-11-plate-zinc-copper-net-decrease",
+      "topic": "18",
+      "objective": "Орынбасу реакция теңдеулері бойынша есептеулер. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "0,20 моль Zn еріп, сонша Cu шөкті. M(Zn)=65, M(Cu)=64. Пластинканың таңбалы өзгерісі?",
+      "options": [
+        "−0,2 г",
+        "0,2 г",
+        "−13,0 г",
+        "0,0 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "66",
+        "page": 111,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plate-copper-silver-two-to-one",
+      "familyId": "chem-11-plate-copper-silver-two-to-one",
+      "topic": "18",
+      "objective": "Орынбасу реакция теңдеулері бойынша есептеулер. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Cu + 2Ag⁺ → Cu²⁺ + 2Ag реакциясында 0,050 моль Cu еріді. Ag шөгіндісінің зат мөлшері?",
+      "options": [
+        "0,050 моль",
+        "0,150 моль",
+        "0,100 моль",
+        "0,025 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "66",
+        "page": 111,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammine-complex-center",
+      "familyId": "chem-11-ammine-complex-center",
+      "topic": "12",
+      "objective": "Кешенді қосылыстар. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "[Cu(NH₃)₄]²⁺ формуласындағы орталық атом қандай?",
+      "options": [
+        "H",
+        "Cu",
+        "O",
+        "N"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "67",
+        "page": 112,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-aqua-complex-coordination-count",
+      "familyId": "chem-11-aqua-complex-coordination-count",
+      "topic": "12",
+      "objective": "Кешенді қосылыстар. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "[Co(H₂O)₆]²⁺ кешеніндегі әр су молекуласы бір донор атомымен байланысқан. Координациялық саны?",
+      "options": [
+        "6",
+        "4",
+        "2",
+        "12"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "67",
+        "page": 113,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-complex-internal-external-ion",
+      "familyId": "chem-11-complex-internal-external-ion",
+      "topic": "12",
+      "objective": "Кешенді қосылыстар. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "[Ag(NH₃)₂]Cl кешен тұзында сыртқы сфераның қарсы ионы қайсы?",
+      "options": [
+        "[Ag(NH₃)₂]⁺ өзі",
+        "NH₃",
+        "Cl⁻",
+        "Ag⁺"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "67",
+        "page": 113,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cobalt-complex-charge-mixed-ligands",
+      "familyId": "chem-11-cobalt-complex-charge-mixed-ligands",
+      "topic": "12",
+      "objective": "Кешенді қосылыстар. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "[Co(NH₃)₄Cl₂]⁺ кешенінде NH₃ бейтарап, әр Cl заряды −1. Co тотығу дәрежесі?",
+      "options": [
+        "+1",
+        "−1",
+        "+2",
+        "+3"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "67",
+        "page": 113,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
     }
   ],
   "contexts": [
@@ -27062,6 +30009,312 @@
         "chapter": "Қышқыл және негіз ерітінділері",
         "paragraph": "50",
         "page": 49,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-poh",
+      "name": "Гидроксидтік көрсеткіш pOH",
+      "definition": "OH⁻ иондарының концентрациясының теріс ондық логарифмі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "51",
+        "page": 54,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-buffer-capacity",
+      "name": "Буфер сыйымдылығы",
+      "definition": "pH елеулі өзгермей тұрып буфер байланыстыра алатын қосымша қышқыл немесе негіз мөлшері.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "52",
+        "page": 55,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-titrant",
+      "name": "Титрант",
+      "definition": "Концентрациясы белгілі және титрлеу үшін өлшеніп қосылатын ерітінді.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "53",
+        "page": 58,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-titration-curve",
+      "name": "Титрлеу қисығы",
+      "definition": "Қосылған титрант көлемі өзгергенде ерітінді pH-ының қалай өзгеретінін көрсететін график.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "54",
+        "page": 64,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-extractive-metallurgy",
+      "name": "Экстрактивті металлургия",
+      "definition": "Кен не екінші шикізаттан металды бөліп алу және тазарту әдістерінің жиынтығы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "55",
+        "page": 69,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-solid-solution-alloy",
+      "name": "Қорытпадағы қатты ерітінді",
+      "definition": "Бір компонент атомдары басқа металдың кристалдық торына таралып түзетін бір фазалы қатты жүйе.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "56",
+        "page": 73,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-blast-furnace-slag",
+      "name": "Домна қожы",
+      "definition": "Кендегі бөгде минералдар флюспен әрекеттескенде түзілетін металдан бөлек балқыма.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "57",
+        "page": 77,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-steelmaking-decarburization",
+      "name": "Болатты көміртексіздендіру",
+      "definition": "Шойындағы көміртектің бір бөлігін газ тәрізді оксидтерге тотықтырып, үлесін төмендету.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "58",
+        "page": 80,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-cryolite-electrolyte",
+      "name": "Криолит",
+      "definition": "Алюминий оксидін ерітетін, балқыманың жұмыс температурасын төмендетуге көмектесетін фторидті орта.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "59",
+        "page": 84,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-electroplating",
+      "name": "Гальваностегия",
+      "definition": "Электролиз арқылы бұйым бетіне жұқа металл қабатын түсіру.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "60",
+        "page": 88,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-countercurrent-process",
+      "name": "Қарама-қарсы ағын қағидасы",
+      "definition": "Реагенттер не тасымалдаушы фазалар қарама-қарсы бағытта жүріп, жанасу бойындағы қозғаушы айырманы сақтайтын ұйымдастыру.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "61",
+        "page": 91,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-secondary-feedstock",
+      "name": "Екінші реттік шикізат",
+      "definition": "Бұрын пайдаланылған материалды жинап, өңдеп қайта өндіріске енгізуге жарайтын ресурс.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "62",
+        "page": 95,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-industrial-emission-control",
+      "name": "Өндірістік эмиссияны бақылау",
+      "definition": "Шығарындыларды өлшеу, таралуын шектеу және көзінде азайту шаралары.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Металдар өндірісі",
+        "paragraph": "63",
+        "page": 96,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-d-block-valence",
+      "name": "d-элементтің валенттік электрондары",
+      "definition": "Байланысқа сыртқы ns және ішкері (n−1)d деңгейшелерінен қатыса алатын электрондар.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "64",
+        "page": 102,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-copper-passive-environment",
+      "name": "Мыстың әдеттегі ортадағы салыстырмалы тұрақтылығы",
+      "definition": "Мыстың бөлме температурасында құрғақ ауада баяу тотығуы және тотықтырмайтын сұйытылған қышқылдармен сутекті ығыстырмауы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "65",
+        "page": 106,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-plate-mass-difference",
+      "name": "Пластинка массасының өзгерісі",
+      "definition": "Ерітіндіге өткен бастапқы металл массасы мен пластинкаға шөккен жаңа металл массасының таңбалы айырмасы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "66",
+        "page": 111,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-coordination-sphere",
+      "name": "Кешеннің ішкі сферасы",
+      "definition": "Орталық бөлшекке тікелей байланысқан лигандтар және орталық бөлшектің өзі, формулада жақша ішіне жазылады.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Ауыспалы металдар",
+        "paragraph": "67",
+        "page": 112,
         "url": "https://mektep.kz/af30",
         "grade": 11,
         "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
