@@ -1,37 +1,37 @@
 {
-  "questions": 600,
+  "questions": 700,
   "terms": 238,
   "levels": {
-    "A": 169,
-    "B": 239,
-    "C": 192
+    "A": 234,
+    "B": 272,
+    "C": 194
   },
   "types": {
-    "single": 491,
-    "context": 40,
-    "match": 37,
-    "multi": 32
+    "single": 537,
+    "context": 60,
+    "match": 57,
+    "multi": 46
   },
   "statuses": {
-    "ready": 598,
+    "ready": 698,
     "review": 2
   },
   "topics": {
-    "01": 63,
-    "02": 57,
-    "03": 70,
-    "04": 40,
-    "05": 50,
-    "06": 54,
-    "07": 53,
-    "08": 43,
+    "01": 77,
+    "02": 66,
+    "03": 83,
+    "04": 44,
+    "05": 57,
+    "06": 66,
+    "07": 57,
+    "08": 44,
     "09": 54,
-    "10": 44,
-    "11": 39,
-    "12": 33
+    "10": 56,
+    "11": 54,
+    "12": 42
   },
-  "imageQuestions": 33,
+  "imageQuestions": 43,
   "clearedMedia": 9,
-  "forms": 3,
-  "distinctExamQuestions": 120
+  "forms": 7,
+  "distinctExamQuestions": 280
 }
