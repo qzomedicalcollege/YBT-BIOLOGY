@@ -9,6 +9,10 @@
     {
       "id": "bio-vent",
       "text": "Оқу тәжірибесіндегі минуттық өлшемдер: тыныштықта — минутына 12 рет, әр демнің көлемі 0,50 л. Жеңіл жүктемеде — минутына 18 рет, 0,75 л. Қалпына келу кезінде — минутына 15 рет, 0,60 л. Көрсетілген көлемдер бір демге қатысты."
+    },
+    {
+      "id": "bio-dial",
+      "text": "Оқу моделінде екі иілгіш камераны жартылай өткізгіш мембрана бөледі. Ол тек X және Z ұсақ еріген заттарын өткізеді, Y ірі молекуласын өткізбейді. Бастапқы концентрациялар шартты бірлікпен: I камерада X=8, Y=6, Z=3, II камерада X=2, Y=0, Z=3. Температура бірдей."
     }
   ],
   "media": [
@@ -2113,6 +2117,630 @@
         "paragraph": "40",
         "page": 167,
         "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-158",
+      "name": "Миоглобин",
+      "definition": "Бұлшық етте оттекті байланыстырып, қысқа мерзімге сақтауға қатысатын нәруыз.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "32",
+        "page": 143,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-159",
+      "name": "Диссоциация",
+      "definition": "Оттек пен оны байланыстыратын нәруыз кешенінің ажырауы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "33",
+        "page": 145,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-160",
+      "name": "Мембраналық арна",
+      "definition": "Мембрананың бойымен белгілі бөлшектер өтетін нәруыз жолы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "38",
+        "page": 159,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-161",
+      "name": "Гликолиз",
+      "definition": "Цитоплазмада глюкозаның пируватқа дейін ферменттік ыдырауы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "41",
+        "page": 169,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-162",
+      "name": "Пируват",
+      "definition": "Гликолиз соңында түзілетін үш көміртекті өнім.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "41",
+        "page": 170,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-163",
+      "name": "Метаболизм",
+      "definition": "Ағзада жүретін химиялық реакциялар жиынтығы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "43",
+        "page": 176,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-164",
+      "name": "Анаболизм",
+      "definition": "Қарапайым заттардан күрделі молекулалар түзілетін реакциялар.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "43",
+        "page": 177,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-165",
+      "name": "Катаболизм",
+      "definition": "Күрделі заттардың қарапайым өнімдерге ыдырау реакциялары.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "43",
+        "page": 177,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-166",
+      "name": "Матрикс",
+      "definition": "Митохондрияның ішкі мембранасымен шектелген ішкі ортасы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "45",
+        "page": 183,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-167",
+      "name": "Электрон тасымалдаушы тізбек",
+      "definition": "Электрондарды кезекпен қабылдап, беретін мембраналық кешендер жүйесі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "48",
+        "page": 190,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-168",
+      "name": "Подоцит",
+      "definition": "Бүйрек шумағы қылтамырларын орап, сүзгі тосқауылына қатысатын жасуша.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "50",
+        "page": 198,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-169",
+      "name": "Өзекшелік секреция",
+      "definition": "Кей заттардың қаннан нефрон өзекшесінің қуысына өтуі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "50",
+        "page": 197,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-170",
+      "name": "Антидиуретикалық гормон",
+      "definition": "Бүйрек жинағыш түтікшелерінде судың қайта сіңуін арттыратын гормон.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "51",
+        "page": 202,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-171",
+      "name": "Су теңгерімі",
+      "definition": "Ағзаға кіретін және одан шығатын су мөлшерінің арақатынасы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "51",
+        "page": 201,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-172",
+      "name": "Диализ",
+      "definition": "Таңдамалы мембрана арқылы кей еріген заттарды диффузиямен бөлу.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "56",
+        "page": 215,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-173",
+      "name": "Диализат",
+      "definition": "Диализде мембрананың екінші жағындағы алмасуға қатысатын ерітінді.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "56",
+        "page": 215,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-174",
+      "name": "Гемодиализ",
+      "definition": "Қанның ағзадан тыс диализатор мембранасы арқылы өңделуі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "57",
+        "page": 218,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-175",
+      "name": "Перитонеалдық диализ",
+      "definition": "Алмасу мембранасы ретінде ішперде пайдаланылатын диализ түрі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "57",
+        "page": 218,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-176",
+      "name": "Ферменттік катализ",
+      "definition": "Фермент арқылы химиялық реакцияның жылдамдауы.",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "39",
+        "page": 82,
+        "url": "https://okulyk.kz/biologija/814/"
+      }
+    },
+    {
+      "id": "bio-term-177",
+      "name": "Биоинформатика",
+      "definition": "Биологиялық деректерді зерттеу үшін есептеу, математика және статистика әдістерін қолдану.",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 96,
+        "url": "https://okulyk.kz/biologija/814/"
+      }
+    },
+    {
+      "id": "bio-term-178",
+      "name": "Реттілікті туралау",
+      "definition": "Екі не бірнеше биологиялық тізбектің сәйкес аймақтарын салыстырып орналастыру.",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 97,
+        "url": "https://okulyk.kz/biologija/814/"
+      }
+    },
+    {
+      "id": "bio-term-179",
+      "name": "Бионика",
+      "definition": "Тірі жүйелердегі құрылым және қызмет қағидаларын техникада қолдануды зерттейтін сала.",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 97,
+        "url": "https://okulyk.kz/biologija/814/"
+      }
+    },
+    {
+      "id": "bio-term-180",
+      "name": "Дендрит",
+      "definition": "Нейронға кіріс сигналдарын қабылдауға қатысатын тармақталған өсінді.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "100",
+        "page": 147,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-181",
+      "name": "Аксон",
+      "definition": "Сигналды нейрон денесінен басқа жасушаларға өткізетін өсінді.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "100",
+        "page": 147,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-182",
+      "name": "Миелин",
+      "definition": "Кей аксондарды қаптайтын және сигнал өткізуін жылдамдататын оқшаулағыш қабат.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "100",
+        "page": 148,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-183",
+      "name": "Деполяризация",
+      "definition": "Мембрана потенциалы айырмасының азаюы және кейде таңбасының өзгеруі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "101",
+        "page": 153,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-184",
+      "name": "Реполяризация",
+      "definition": "Қозудан кейін мембрана потенциалының тыныштық мәніне қайта беттеуі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "101",
+        "page": 153,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-185",
+      "name": "Ранвье түйіні",
+      "definition": "Миелин қабығы аралығындағы, қозу қайта жаңаратын ашық аксон бөлігі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "104",
+        "page": 164,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-186",
+      "name": "Саркомер",
+      "definition": "Екі Z сызығы арасындағы жиырылатын миофибрилла бірлігі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "111",
+        "page": 192,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-187",
+      "name": "Миофибрилла",
+      "definition": "Қайталанатын саркомерлерден тұратын бұлшық ет талшығы ішіндегі жіпше.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "111",
+        "page": 192,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-188",
+      "name": "Миозин",
+      "definition": "Жуан филаменттің негізгі жиырылғыш нәруызы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "111",
+        "page": 193,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-189",
+      "name": "Тропонин",
+      "definition": "Кальций байланысуына жауап беріп, актиндегі байланысу орындарының ашылуын реттейтін нәруыз кешені.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "112",
+        "page": 197,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-190",
+      "name": "Саркоплазмалық ретикулум",
+      "definition": "Бұлшық ет жасушасында кальцийді жинайтын және босататын мембраналық тор.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "112",
+        "page": 191,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-191",
+      "name": "Синоатриалдық түйін",
+      "definition": "Қалыпты жүрек ырғағын бастайтын оң жүрекшедегі түйін.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "118",
+        "page": 218,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-192",
+      "name": "Атриовентрикулярлық түйін",
+      "definition": "Жүрекшеден қарыншаға өткізілетін қозуды кідіртетін түйін.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "118",
+        "page": 218,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-193",
+      "name": "Электрокардиограмма",
+      "definition": "Дене бетінен тіркелген жүректің электрлік белсенділігінің уақыттық графигі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "119",
+        "page": 221,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-194",
+      "name": "Жыныспен тіркес тұқымқуалау",
+      "definition": "Белгіні анықтайтын ген жыныстық хромосомада орналасқан тұқымқуалау.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "71",
+        "page": 45,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-195",
+      "name": "Кодоминанттылық",
+      "definition": "Гетерозиготада екі аллельдің фенотипте қатар көрінуі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "72",
+        "page": 48,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-196",
+      "name": "Кроссинговер",
+      "definition": "Мейозда гомологты хромосомалардың сестралық емес хроматидаларының сәйкес бөліктерімен алмасуы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "74",
+        "page": 54,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-197",
+      "name": "Нүктелік мутация",
+      "definition": "ДНҚ тізбегіндегі бір нуклеотид жұбы деңгейіндегі өзгеріс.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "78",
+        "page": 67,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-198",
+      "name": "Кариограмма",
+      "definition": "Хромосомалардың өлшемі мен құрылымы бойынша реттелген кескіні.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "79",
+        "page": 71,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-199",
+      "name": "Гендер дрейфі",
+      "definition": "Популяцияда аллель жиіліктерінің кездейсоқ өзгеруі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "85",
+        "page": 94,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-200",
+      "name": "Негізін қалаушы әсері",
+      "definition": "Шағын топ жаңа популяция түзгенде оның бастапқы аллель жиілігі ауытқуы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "85",
+        "page": 95,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-201",
+      "name": "Кладограмма",
+      "definition": "Топтардың ортақ ата-тек арқылы тармақталу ретін көрсететін сызба.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "89",
+        "page": 112,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-202",
+      "name": "Репродуктивті оқшаулану",
+      "definition": "Топтар арасында ұрпақ беру мен ген алмасуды шектейтін тосқауыл.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "95",
+        "page": 125,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-203",
+      "name": "Толқын ұзындығы",
+      "definition": "Толқынның бірдей фазадағы көршілес екі нүктесінің арасы.",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "40–41",
+        "page": 89,
+        "url": "https://okulyk.kz/biologija/814/"
+      }
+    },
+    {
+      "id": "bio-term-204",
+      "name": "Ультрадыбыс",
+      "definition": "Жиілігі адам еститін диапазоннан жоғары механикалық толқын.",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "40–41",
+        "page": 92,
+        "url": "https://okulyk.kz/biologija/814/"
+      }
+    },
+    {
+      "id": "bio-term-205",
+      "name": "Ашық қанайналым",
+      "definition": "Айналым сұйықтығы тамырдан шығып, дене қуыстарындағы ұлпаларды шайып өтетін жүйе.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "22",
+        "page": 95,
+        "url": "https://okulyk.kz/biologija/311/"
       }
     }
   ],
