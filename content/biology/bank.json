@@ -79,6 +79,11 @@
     {
       "id": "bio-growth",
       "text": "Қорегі шектеулі қоршаудағы қоян даралары әр көктемде саналды. 1-жыл — 30, 2-жыл — 50, 3-жыл — 74, 4-жыл — 79, 5-жыл — 80. Қоршаудан көшу болмаған деп есептеңіз."
+    },
+    {
+      "id": "bio-membrane-map",
+      "text": "Mariana Ruiz сызбасында мембрананың жоғарғы жағында «Extracellular fluid» — жасуша сыртындағы сұйықтық, төмен жағында цитоплазма көрсетілген. Жасыл тармақтар мембрана бетіндегі көмірсу тізбектерінің мысалдары, көк пішіндердің бір бөлігі — мембраналық нәруыздар.",
+      "mediaId": "bio-membrane-ruiz"
     }
   ],
   "media": [
@@ -27472,7 +27477,7 @@
       "id": "bio-843",
       "familyId": "bio-843",
       "topic": "03",
-      "objective": "Жүрек пен тамырда қысымға сай бағытты оқу: Ритм мен циклді байланыстыру",
+      "objective": "Жүрек пен тамырда қысымға сай бағытты оқу: Циклдің уақыт үлесі",
       "source": {
         "bookId": "bio-8-2018-atamura",
         "part": 1,
@@ -27483,12 +27488,12 @@
       },
       "type": "single",
       "level": "A",
-      "prompt": "Жүрек циклі 0,8 секундқа созылса, минутта қанша цикл өтеді?",
+      "prompt": "Жүрек циклінің ұзақтығы 0,8 с, жүрекшелер мен қарыншалардың ортақ босаңсуы 0,4 с. Ортақ босаңсу циклдің қандай үлесін алады?",
       "options": [
-        "60",
-        "80",
-        "75",
-        "48"
+        "40%",
+        "80%",
+        "50%",
+        "25%"
       ],
       "status": "ready",
       "validation": {
@@ -29101,6 +29106,2853 @@
         "Жаңа түрдің түзілуі",
         "Бүкіл биосфераның жоғалуы",
         "Жергілікті жоғалу"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-901",
+      "familyId": "bio-901",
+      "topic": "03",
+      "objective": "Плазмалық мембрана құрылымын суреттен талдау: Беткі бағыт",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "13",
+        "page": 67,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Суреттегі жасыл көмірсу тармақтары көбіне қай жаққа қарайды?",
+      "options": [
+        "Тек мембрананың ішкі ортасына",
+        "Жасушаның ядро ішіне",
+        "Жасуша сыртындағы ортаға",
+        "Цитоплазманың тереңіне"
+      ],
+      "contextId": "bio-membrane-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-902",
+      "familyId": "bio-902",
+      "topic": "03",
+      "objective": "Плазмалық мембрана құрылымын суреттен талдау: Қосқабат шекарасын оқу",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "13",
+        "page": 66,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Мембрананың екі сулы жағымен жанасып тұрған фосфолипид бөліктері қайсы?",
+      "options": [
+        "Тек ДНҚ негіздері",
+        "Ішке қараған құйрықтары",
+        "Тек С дәрумені",
+        "Дөңгелек бастары"
+      ],
+      "contextId": "bio-membrane-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-903",
+      "familyId": "bio-903",
+      "topic": "03",
+      "objective": "Плазмалық мембрана құрылымын суреттен талдау: Қабатты кесіп өтуді тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "13",
+        "page": 68,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Қосқабатты басып өтетін көк нәруыз несімен тек бір бет жағында жанасатын нәруыздан өзгеше?",
+      "options": [
+        "Құйрықтардан құралған липид қана",
+        "Тек жасуша сыртында еріп кетеді",
+        "Мембрананың екі жағына да жетеді",
+        "Мембрана шекарасына тимейді"
+      ],
+      "contextId": "bio-membrane-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-904",
+      "familyId": "bio-904",
+      "topic": "03",
+      "objective": "Плазмалық мембрана құрылымын суреттен талдау: Арна өзгергенде салдарын анықтау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "13",
+        "page": 68,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Белгілі көк нәруыз ион арнасы болып, оның саңылауы жабылды. Қай ағыс тікелей азаяды?",
+      "options": [
+        "Нәруыз туралы генетикалық ақпараттың сақталуы",
+        "Жасуша қабырғасындағы судың барлық қозғалысы",
+        "Сол арнамен өтетін иондар ағысы",
+        "Барлық оттектің липид арқылы өтуі"
+      ],
+      "contextId": "bio-membrane-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-905",
+      "familyId": "bio-905",
+      "topic": "03",
+      "objective": "Плазмалық мембрана құрылымын суреттен талдау: Кескін шектеуін тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "13",
+        "page": 67,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "context",
+      "level": "C",
+      "prompt": "Сызба осындай мембрананың тек бір кесіндісін береді. Бұдан қай қорытындыны жалғыз осы кескінмен айтуға болмайды?",
+      "options": [
+        "Кей нәруыздың қабатты кесіп өтетінін",
+        "Көмірсу тізбектерінің сыртқы бетке қарағанын",
+        "Молекулалардың нақты жылдамдықпен қозғалуын",
+        "Фосфолипидтердің қос қабат түзетінін"
+      ],
+      "contextId": "bio-membrane-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-906",
+      "familyId": "bio-906",
+      "topic": "10",
+      "objective": "Жыныстық хромосомалардың берілуін оқу: Аналық гамета",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "71",
+        "page": 45,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Оқу моделіндегі XX жасушадан түзілген қалыпты гаметада қандай жыныстық хромосома болады?",
+      "options": [
+        "X және Y бірге",
+        "X",
+        "Екі X",
+        "Y ғана"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-907",
+      "familyId": "bio-907",
+      "topic": "10",
+      "objective": "Жыныстық хромосомалардың берілуін оқу",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "71",
+        "page": 45,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "XY дараның қалыпты гаметаларында жыныстық хромосоманың қандай нұсқалары жеке кездесуі мүмкін?",
+      "options": [
+        "Y",
+        "XY",
+        "XXY",
+        "YY",
+        "X",
+        "XX"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-908",
+      "familyId": "bio-908",
+      "topic": "10",
+      "objective": "ABO генотипі мен фенотипін ажырату",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "72",
+        "page": 48,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Берілген екі жолды тиісті нұсқалармен сәйкестендіріңіз.",
+      "options": [
+        "AB тобы",
+        "O тобы",
+        "A тобы",
+        "B тобы"
+      ],
+      "rows": [
+        "Iᴬi",
+        "Iᴮi"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-909",
+      "familyId": "bio-909",
+      "topic": "10",
+      "objective": "ABO генотипі мен фенотипін ажырату: O тобын генотиппен беру",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "72",
+        "page": 48,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "O тобының оқу моделіндегі генотипі қайсы?",
+      "options": [
+        "Iᴬi",
+        "Iᴮi",
+        "IᴬIᴮ",
+        "ii"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-910",
+      "familyId": "bio-910",
+      "topic": "10",
+      "objective": "Геннің хромосомадағы орнын түсіндіру: Белгілі орын ұғымы",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "73",
+        "page": 51,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Геннің хромосомада орналасқан нақты орнын қалай атайды?",
+      "options": [
+        "Фенотип",
+        "Локус",
+        "Геном",
+        "Эндосперм"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-911",
+      "familyId": "bio-911",
+      "topic": "10",
+      "objective": "Геннің хромосомадағы орнын түсіндіру: Тіркесудің негізі",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "73",
+        "page": 51,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бір хромосомада қатар жатқан гендер не себептен бірге берілуге бейім?",
+      "options": [
+        "Хромосома бір бүтін ретінде ажырай алады",
+        "Тіркес гендердің ДНҚ-сы міндетті түрде еріп кетеді",
+        "Гендер тек жасушадан тыс болады",
+        "Гамета ешқашан хромосома алмайды"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-912",
+      "familyId": "bio-912",
+      "topic": "10",
+      "objective": "Тіркес локустардың салыстырмалы ажырауын болжау: Жиілікпен карта құру",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "74",
+        "page": 55,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "C",
+      "prompt": "Бір хромосомада A–B арасында 5%, A–C арасында 15%, B–C арасында 10% рекомбинация байқалды. Қарапайым картада қай локус ортада?",
+      "options": [
+        "Үшеуі де бір орында",
+        "C",
+        "A",
+        "B"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-913",
+      "familyId": "bio-913",
+      "topic": "10",
+      "objective": "Аллельді емес гендердің бірлескен әсерін жіктеу: Бір белгінің көпгенділігі",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "76",
+        "page": 59,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бір сандық белгіні бірнеше геннің қосынды әсері қалыптастырса, ол қалай аталады?",
+      "options": [
+        "Полимерия",
+        "Диффузия",
+        "Кроссинговер ғана",
+        "Гуттация"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-914",
+      "familyId": "bio-914",
+      "topic": "10",
+      "objective": "Аллельді емес гендердің бірлескен әсерін жіктеу: Басқа локус әсерін жабу",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "76",
+        "page": 59,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бір локустегі аллель басқа локустегі белгінің көрінуін тежеді. Қай әрекеттесу?",
+      "options": [
+        "Белсенді тасымал",
+        "Комплементарлық",
+        "Эмульгация",
+        "Эпистаз"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-915",
+      "familyId": "bio-915",
+      "topic": "10",
+      "objective": "Мутацияны деңгейімен байланыстыру: Тұтас жиынтықтардың еселігі",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "78",
+        "page": 67,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Диплоидты жасушаға хромосомалардың тағы бір толық жиынтығы қосылды. Жасушада неше толық жиынтық болды?",
+      "options": [
+        "Үш",
+        "Екі",
+        "Төрт",
+        "Бір"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-916",
+      "familyId": "bio-916",
+      "topic": "10",
+      "objective": "Мутацияны деңгейімен байланыстыру",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "78",
+        "page": 67,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Өзгеріс тек бір ДНҚ негізінің ауысуымен шектелді. Ол қай түрге жатады?",
+      "options": [
+        "Нүктелік мутация",
+        "Инверсия",
+        "Геномдық мутация",
+        "Делеция"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-917",
+      "familyId": "bio-917",
+      "topic": "10",
+      "objective": "Хромосома санының өзгерісін санмен анықтау: Трисомияны тану",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "80",
+        "page": 74,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Белгілі жұп хромосоманың екі емес, үш көшірмесі табылды. Бұл қалай аталады?",
+      "options": [
+        "Комплементарлық",
+        "Трисомия",
+        "Инверсия",
+        "Моносомия"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-918",
+      "familyId": "bio-918",
+      "topic": "10",
+      "objective": "Хромосома санының өзгерісін санмен анықтау: Моносомияны тану",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "80",
+        "page": 74,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қалыпты жұпта бір ғана хромосома қалды. Бұл не?",
+      "options": [
+        "Дупликация",
+        "Трисомия",
+        "Репликация",
+        "Моносомия"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-919",
+      "familyId": "bio-919",
+      "topic": "10",
+      "objective": "Эволюцияның морфологиялық және қазба дәлелдері: Дәлел түрін анықтау",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "86",
+        "page": 101,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Екі жануардың ұрықтық даму сатылары салыстырылды. Бұл қандай дәлел тобы?",
+      "options": [
+        "Қаржылық",
+        "Биохимиялық тізбек қана",
+        "Климаттық қана",
+        "Эмбриологиялық"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-920",
+      "familyId": "bio-920",
+      "topic": "10",
+      "objective": "Эволюцияның морфологиялық және қазба дәлелдері",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "86",
+        "page": 101,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Берілген екі жолды тиісті нұсқалармен сәйкестендіріңіз.",
+      "options": [
+        "Репликация қатесі",
+        "Ортақ құрылысқа негізделген гомология",
+        "Ұқсас қызметке негізделген аналогия",
+        "Таза геологиялық жас"
+      ],
+      "rows": [
+        "Адам қолы мен кит жүзбеқанатының сүйектері",
+        "Құс қанаты мен бунақденелі қанатының ұшу қызметі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-921",
+      "familyId": "bio-921",
+      "topic": "10",
+      "objective": "Молекулалық дәлелді салыстыру: Биохимиялық дерек түрі",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "87",
+        "page": 107,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Екі түрдің гемоглобиніндегі аминқышқыл ретін салыстыру эволюцияның қай дәлеліне жатады?",
+      "options": [
+        "Биохимиялық",
+        "Механикалық",
+        "Тек эмбриологиялық",
+        "Палеонтологиялық"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-922",
+      "familyId": "bio-922",
+      "topic": "10",
+      "objective": "Молекулалық дәлелді салыстыру",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "87",
+        "page": 107,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Молекулалық туыстыққа қатысты деректерді таңдаңыз.",
+      "options": [
+        "Жануарға қойылған лақап ат",
+        "Нәруыздағы аминқышқылдар реті",
+        "Сурет жақтауының түсі",
+        "Далалық дәптердің мұқабасы",
+        "Компьютердің экраны",
+        "ДНҚ реттілігі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-923",
+      "familyId": "bio-923",
+      "topic": "10",
+      "objective": "Түр түзілуіндегі ген ағынын түсіну: Географиялық тосқауыл",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "94",
+        "page": 122,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Тау жотасы бір түрдің популяциясын екіге бөлді. Қай ағын алғаш шектеледі?",
+      "options": [
+        "Популяциялар арасындағы ген алмасу",
+        "Қан плазмасындағы су",
+        "Түрдің ішкі АТФ түзе алуы",
+        "Күн сәулесінің шығуы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-924",
+      "familyId": "bio-924",
+      "topic": "10",
+      "objective": "Түр түзілуіндегі ген ағынын түсіну: Түр түзілуге жеткіліксіз дерек",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "94",
+        "page": 123,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Екі популяцияның түсі әртүрлі. Жаңа түрлер деп айту үшін қай дерек маңыздырақ?",
+      "options": [
+        "Топтардың көбею тұрғысынан оқшаулануы",
+        "Екі топты әртүрлі қаріппен жазу",
+        "Жануарлардың бір күнде дем алуы",
+        "Тек зерттеуші атының айырмасы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-925",
+      "familyId": "bio-925",
+      "topic": "10",
+      "objective": "Селекциядағы мақсат пен іріктеуді ажырату: Мақсатты сұрыптау",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "97",
+        "page": 132,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Селекцияда жаңа іріктеме алу үшін даралар әдетте не бойынша таңдалады?",
+      "options": [
+        "Жапырақтың кездейсоқ дағы бойынша ғана",
+        "Тек нөміріне қарай",
+        "Еркін аса ұзын атауына қарай",
+        "Адамға қажет тұқым қуалайтын белгі бойынша"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-926",
+      "familyId": "bio-926",
+      "topic": "10",
+      "objective": "Селекциядағы мақсат пен іріктеуді ажырату: Жабайы туыстың құндылығы",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Эволюциялық даму. Селекция негіздері. Тірі организмдердің көптүрлілігі",
+        "paragraph": "97",
+        "page": 133,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Мәдени дақылдың жабайы туыстарын не үшін сақтау пайдалы?",
+      "options": [
+        "Тұқым қуалайтын әртүрлілік көзі ретінде",
+        "Барлық генетикалық айырманы жою үшін",
+        "Тек өсімдік атын қысқарту үшін",
+        "Жабайыларда ДНҚ болмағандықтан"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-927",
+      "familyId": "bio-927",
+      "topic": "02",
+      "objective": "Өсімдік пластидтерін реңімен және қызметімен бөлу",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "6",
+        "page": 35,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Берілген екі жолды тиісті нұсқалармен сәйкестендіріңіз.",
+      "options": [
+        "Лизосома",
+        "Хлоропласт",
+        "Хромопласт",
+        "Рибосома"
+      ],
+      "rows": [
+        "Жасыл жапырақтағы пластид",
+        "Қызыл піскен жемістегі бояушы пластид"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-928",
+      "familyId": "bio-928",
+      "topic": "08",
+      "objective": "Фитогормонның өсу қызметін тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "20",
+        "page": 100,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Сабақ буынаралықтарының ұзаруына және кей тұқымның өнуіне қатысатын фитогормон қайсы?",
+      "options": [
+        "Адреналин",
+        "Инсулин",
+        "Эстроген",
+        "Гиббереллин"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-929",
+      "familyId": "bio-929",
+      "topic": "08",
+      "objective": "Фитогормонның өсу қызметін тану: Жасуша саны мен мөлшерін ажырату",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "20",
+        "page": 99,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Өркеннің созылу аймағында жасуша көбеймей, көлемі өскен. Ұлпаның ұзаруына қандай өзгеріс үлес қосты?",
+      "options": [
+        "Ауадағы азоттың тікелей түзілуі",
+        "Жасушалардың түгел жоғалуы",
+        "Жасушалардың созылуы",
+        "Тек митоз санының артуы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-930",
+      "familyId": "bio-930",
+      "topic": "08",
+      "objective": "Гамета құрылысының қызметін түсіндіру: Сперматозоид қозғалысы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "21",
+        "page": 107,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Сперматозоидтың қозғалуына тікелей механикалық әсер беретін құрылым қайсы?",
+      "options": [
+        "Жұмыртқа төжі",
+        "Қалың жасуша қабырғасы",
+        "Плазмодесма",
+        "Құйрығы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-931",
+      "familyId": "bio-931",
+      "topic": "08",
+      "objective": "Гамета құрылысының қызметін түсіндіру: Аталық ақпараттың орны",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "21",
+        "page": 107,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Сперматозоидтың генетикалық материалы негізінен қайда жинақталған?",
+      "options": [
+        "Цитоплазманың ішінде еріген күйде ғана",
+        "Бас бөлігіндегі ядрода",
+        "Жасуша сыртында",
+        "Құйрық ұшында ғана"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-932",
+      "familyId": "bio-932",
+      "topic": "08",
+      "objective": "Гамета құрылысының қызметін түсіндіру",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "21",
+        "page": 106,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Берілген екі жолды тиісті нұсқалармен сәйкестендіріңіз.",
+      "options": [
+        "Қан плазмасы",
+        "Гаплоидты жиынтық",
+        "Диплоидты жиынтық",
+        "Тұқым қабығы"
+      ],
+      "rows": [
+        "Жаңа түзілген зигота",
+        "Жетілген сперматозоид"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-933",
+      "familyId": "bio-933",
+      "topic": "08",
+      "objective": "Маманданған жасушаны оның қызметімен байланыстыру: Маманданған сигнал тасушы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Өсу және даму",
+        "paragraph": "23",
+        "page": 117,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Тіннің ұзақ өсінділері арқылы сигнал өткізетін маманданған жасуша қайсы?",
+      "options": [
+        "Тромбоцит",
+        "Нейрон",
+        "Эритроцит",
+        "Өсімдік тамыр түгі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-934",
+      "familyId": "bio-934",
+      "topic": "08",
+      "objective": "Маманданған жасушаны оның қызметімен байланыстыру: Жаңару мен мамандану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Өсу және даму",
+        "paragraph": "23",
+        "page": 118,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бағаналы жасуша өзіне ұқсас ұрпақтарды сақтап қалады. Бұл не үшін қажет?",
+      "options": [
+        "Мембрананың өткізгіштігін жою үшін",
+        "Барлық жасушаның бірден бір мүшеге айналуы үшін",
+        "Қорғаныш нәруызын суға айналдыру үшін",
+        "Бағаналы жасушалар қорын сақтау үшін"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-935",
+      "familyId": "bio-935",
+      "topic": "10",
+      "objective": "Кездейсоқ ДНҚ өзгерістерінің сипатын түсіну: Кездейсоқ тұрақты өзгерісті тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық және өзгергіштік заңдылықтары",
+        "paragraph": "7",
+        "page": 8,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жасуша ұрпағына берілетін ДНҚ ретінің өзгерісі қалай аталады?",
+      "options": [
+        "Гуттация",
+        "Фотосинтез",
+        "Мутация",
+        "Желдетілу"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-936",
+      "familyId": "bio-936",
+      "topic": "10",
+      "objective": "Хромосомалық өзгеріс және қате түзету: Түзетуден кейінгі нәтиже",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық және өзгергіштік заңдылықтары",
+        "paragraph": "26",
+        "page": 14,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "ДНҚ көшірілгенде кеткен қате митозға дейін түзетілді. Сол қате ұрпақ жасушасында міндетті түрде сақтала ма?",
+      "options": [
+        "Жоқ, дер кезінде түзетілсе сақталмауы мүмкін",
+        "Иә, көшірілген ДНҚ-дағы қате түзелмейді",
+        "Иә, митоз оны міндетті түрде қайтарады",
+        "Жоқ, ұрпақ жасушасы ешқашан ДНҚ алмайды"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-937",
+      "familyId": "bio-937",
+      "topic": "10",
+      "objective": "Хромосомалық өзгеріс және қате түзету: ДНҚ-ны қалпына келтіру термині",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Тұқымқуалаушылық және өзгергіштік заңдылықтары",
+        "paragraph": "26",
+        "page": 14,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "ДНҚ-дағы зақым мен қателерді түзету үдерістерінің жалпы атауы қандай?",
+      "options": [
+        "Репарация",
+        "Эмульгация",
+        "Осмос",
+        "Трансляция"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-938",
+      "familyId": "bio-938",
+      "topic": "09",
+      "objective": "Нәруыздар мен заттардың мембраналы жолын ажырату: Бөлінді тасымалы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 27,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бөлінетін нәруыз Гольджи аппаратынан плазмалық мембранаға әдетте қалай жетеді?",
+      "options": [
+        "Мембрананың липид қабатынан өзі өтіп",
+        "Мембраналы тасымалдаушы көпіршікпен",
+        "Ядролық саңылау арқылы",
+        "Рибосомаға байланысқан күйінде"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-939",
+      "familyId": "bio-939",
+      "topic": "09",
+      "objective": "Нәруыздар мен заттардың мембраналы жолын ажырату",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 27,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Үйреншікті бір мембраналы органоидтерді таңдаңыз.",
+      "options": [
+        "Вакуоль",
+        "Гольджи аппараты",
+        "Лизосома",
+        "Хлоропласт",
+        "Митохондрия",
+        "Рибосома"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-940",
+      "familyId": "bio-940",
+      "topic": "12",
+      "objective": "Өнеркәсіптік фермент қатысатын міндетті тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "39",
+        "page": 83,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қай агент химиялық реакцияны биологиялық жолмен жылдамдатады?",
+      "options": [
+        "Антидене",
+        "Субстрат",
+        "Өнім",
+        "Фермент"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-941",
+      "familyId": "bio-941",
+      "topic": "12",
+      "objective": "Өнеркәсіптік фермент қатысатын міндетті тану: Катализ нәтижесін бақылау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "39",
+        "page": 82,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Өнімді сақтау мен жасау тәжірибесінде ферменттің ықпалын тікелей қандай санмен бағалауға болады?",
+      "options": [
+        "Лабораторияның мекенжайы",
+        "Сұйықтықты сақтаған сөре түсі",
+        "Сынауықтың атауындағы әріп саны",
+        "Уақыт бірлігіндегі өнім мөлшері"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-942",
+      "familyId": "bio-942",
+      "topic": "06",
+      "objective": "Толқындарды орта мен жиілігіне қарай жіктеу: Төмен жиілік ауқымы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "40–41",
+        "page": 92,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Акустикалық толқын 12 Гц болса, мектептік 20 Гц төменгі шегіне қатысты ол қалай аталады?",
+      "options": [
+        "Инфрадыбыс",
+        "Көрінетін жарық",
+        "Ультрадыбыс",
+        "Рентген толқыны"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-943",
+      "familyId": "bio-943",
+      "topic": "06",
+      "objective": "Толқындарды орта мен жиілігіне қарай жіктеу",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "40–41",
+        "page": 90,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Берілген екі жолды тиісті нұсқалармен сәйкестендіріңіз.",
+      "options": [
+        "Электрмагниттік сәулелену",
+        "Механикалық толқын",
+        "Сұйықтағы еріген зат",
+        "Тек химиялық реакция"
+      ],
+      "rows": [
+        "Дыбыс толқыны",
+        "Көрінетін жарық"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-944",
+      "familyId": "bio-944",
+      "topic": "12",
+      "objective": "Салыстырмалы деректердің дұрыстығын анықтау: Жазбасы жоқ өлшем",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 98,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Зерттеу кестесінде «өлшенбеді» деген баған ұяшығын нөлмен алмастыру неге қауіпті?",
+      "options": [
+        "Кестенің жолы міндетті түрде екі еселенеді",
+        "Нөл нақты өлшенген мән сияқты қабылдануы мүмкін",
+        "Өлшем бірлігі сол сәтте өзгереді",
+        "Құрылым түсі бірден өзгереді"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-945",
+      "familyId": "bio-945",
+      "topic": "12",
+      "objective": "Салыстырмалы деректердің дұрыстығын анықтау: Тізбек есебінің құрылымы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 96,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Туралау нәтижесіндегі бір баған неге қолайлы?",
+      "options": [
+        "Жапырақ ферментін өсіруге",
+        "Микроскопты тікелей калибрлеуге",
+        "Тізбектердегі сәйкес орындарды салыстыруға",
+        "Ағзаның су құрамы өлшемін табуға"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-946",
+      "familyId": "bio-946",
+      "topic": "12",
+      "objective": "ЭКҰ ұғымын ұрықтану орны бойынша анықтау: Ағзадан тыс ұрықтану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "43",
+        "page": 100,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "«Экстракорпоралдық ұрықтану» атауындағы ұрықтану қайда жүреді?",
+      "options": [
+        "Тек жұлында",
+        "Ағзадан тыс ортада",
+        "Жыныс жасушалары қатыспай",
+        "Жатырда ғана"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-947",
+      "familyId": "bio-947",
+      "topic": "09",
+      "objective": "Жасуша қосындылары мен органоидтерін ажырату: Қор түйіршігінің мәртебесі",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "1",
+        "page": 7,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жасушада сақталған, жеке мембранасы жоқ крахмал түйіршігі қандай құрылымға жатады?",
+      "options": [
+        "Жасушалық қосындыға",
+        "Бөліну ұршығына",
+        "Бүтін Гольджи органоидіне",
+        "Ядролық қабықшаға"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-948",
+      "familyId": "bio-948",
+      "topic": "09",
+      "objective": "Жасуша қосындылары мен органоидтерін ажырату: Май қосындысын тану",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "1",
+        "page": 7,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жапырақ жасушасының ішінде қордағы шағын май тамшылары байқалды. Бұлар алғаш қандай қызмет атқарады?",
+      "options": [
+        "Жасушадан ауа айдау",
+        "Суға бояу беру",
+        "Қор затын сақтау",
+        "Гендерді оқитын рибосоманы алмастыру"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-949",
+      "familyId": "bio-949",
+      "topic": "09",
+      "objective": "Микроскопиялық өлшемдерді түрлендіру: Миллиметрді микрометрге ауыстыру",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "2",
+        "page": 9,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "0,03 мм-ге қанша микрометр сәйкес?",
+      "options": [
+        "300 мкм",
+        "3 мкм",
+        "30 мкм",
+        "3000 мкм"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-950",
+      "familyId": "bio-950",
+      "topic": "09",
+      "objective": "Микроскопиялық өлшемдерді түрлендіру: Кішірек өлшем бірлігіне ауысу",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "2",
+        "page": 9,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "3 мкм-ге қанша нанометр сәйкес?",
+      "options": [
+        "3 нм",
+        "300 нм",
+        "30 нм",
+        "3000 нм"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-951",
+      "familyId": "bio-951",
+      "topic": "09",
+      "objective": "Микроскопиялық өлшемдерді түрлендіру: Сандық жазылым",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "2",
+        "page": 9,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "0,002 мм өлшемі қай жазуға баламалы?",
+      "options": [
+        "2 × 10⁻² мм",
+        "2 × 10⁻³ мм",
+        "2 × 10² мм",
+        "2 × 10³ мм"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-952",
+      "familyId": "bio-952",
+      "topic": "11",
+      "objective": "Нуклеин қышқылындағы ұсақ құрылымдарды тану: Пурин негіздерін ажырату",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "29",
+        "page": 127,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Берілгендердің қай жұбы ДНҚ-дағы пуриндер?",
+      "options": [
+        "Аденин мен гуанин",
+        "Тимин мен цитозин",
+        "Глюкоза мен фруктоза",
+        "Рибоза мен фосфат"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-953",
+      "familyId": "bio-953",
+      "topic": "11",
+      "objective": "Нуклеин қышқылындағы ұсақ құрылымдарды тану: Пиримидин жұбын тану",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "29",
+        "page": 127,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "ДНҚ-да кездесетін пиримидиндер жұбы қайсы?",
+      "options": [
+        "Гуанин мен цитозин",
+        "Аденин мен гуанин",
+        "Аденин мен тимин",
+        "Тимин мен цитозин"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-954",
+      "familyId": "bio-954",
+      "topic": "11",
+      "objective": "Нуклеин қышқылындағы ұсақ құрылымдарды тану",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "29",
+        "page": 128,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "ДНҚ нуклеотидінің құрамына кіре алатын құрылымдарды таңдаңыз.",
+      "options": [
+        "Фосфат тобы",
+        "Глицерин",
+        "Дезоксирибоза",
+        "Азотты негіз",
+        "Май қышқылы",
+        "Глюкозаның полимері"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-955",
+      "familyId": "bio-955",
+      "topic": "09",
+      "objective": "Мейоздың тікелей сатысын сипаттау: Гомологтардың ажырауы",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "32",
+        "page": 140,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Мейозда гомологты хромосомалар алғаш қай бөлінуде бір-бірінен ажырайды?",
+      "options": [
+        "Мейоз II",
+        "Мейоз I",
+        "Транскрипция",
+        "Ұрықтану"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-956",
+      "familyId": "bio-956",
+      "topic": "09",
+      "objective": "Мейоздың тікелей сатысын сипаттау: Екінші бөлінудегі ажырау",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "32",
+        "page": 141,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Мейоз II кезінде қай бөліктер екі полюске кетеді?",
+      "options": [
+        "Рибосомалар ғана",
+        "Тек жасуша қабырғасы",
+        "Бүкіл ядро бөлінбей көшеді",
+        "Сестралық хроматидалар"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-957",
+      "familyId": "bio-957",
+      "topic": "07",
+      "objective": "Нейрон ұштарының ақпараттық рөлін ажырату: Аксонның аяқталуы",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "100",
+        "page": 147,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Аксонның келесі жасушамен түйісетін шеткі бөлігі қалай аталады?",
+      "options": [
+        "Дендрит орталығы",
+        "Аксон ұшы",
+        "Қасаң қабық",
+        "Ми сауыты"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-958",
+      "familyId": "bio-958",
+      "topic": "07",
+      "objective": "Нейрон ұштарының ақпараттық рөлін ажырату",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "100",
+        "page": 147,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Берілген екі жолды тиісті нұсқалармен сәйкестендіріңіз.",
+      "options": [
+        "Қанды жүрекке жеткізу",
+        "Глюкозаны бүйрек капсуласына сүзу",
+        "Нейрон денесінен сигналды алыстату",
+        "Жасушаға қарай келетін сигналдарды қабылдау"
+      ],
+      "rows": [
+        "Дендрит",
+        "Аксон"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-959",
+      "familyId": "bio-959",
+      "topic": "07",
+      "objective": "Нейрон сигналын жергілікті және таралатын әсер ретінде түсіну: Табалдырық ұғымы",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "102",
+        "page": 156,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Әрекет потенциалы басталуы үшін мембрана потенциалы қандай шекке жетуі керек?",
+      "options": [
+        "Хромосомалардың қосылуына",
+        "Жүрек соққысының массасына",
+        "Судың қайнау шегіне",
+        "Қозу табалдырығына"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-960",
+      "familyId": "bio-960",
+      "topic": "07",
+      "objective": "Нейрон сигналын жергілікті және таралатын әсер ретінде түсіну: Белсенді өткізудің құрылымы",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Координация және реттеу",
+        "paragraph": "102",
+        "page": 157,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Аксон бойымен жүйкелік сигнал тарағанда тікелей қандай өлшенетін белгі өзгереді?",
+      "options": [
+        "Жұлын сүйегінің ұзындығы",
+        "Қандағы глюкозаның химиялық формуласы",
+        "Жасуша ядросының хромосома саны",
+        "Мембранадағы электрлік потенциал"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-961",
+      "familyId": "bio-961",
+      "topic": "06",
+      "objective": "Бұлшық еттің ұйымдасу деңгейлерін реттеу: Жиырылғыш құрылымдарды қамту",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "111",
+        "page": 192,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Саркомерлер бірінің соңынан бірі орналасып нені құрайды?",
+      "options": [
+        "Тері асты майын",
+        "Толық буын қуысын",
+        "Миофибрилланы",
+        "Сүйекқапты"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-962",
+      "familyId": "bio-962",
+      "topic": "06",
+      "objective": "Бұлшық еттің ұйымдасу деңгейлерін реттеу: Талшыққа көлденең кіретін жол",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "111",
+        "page": 191,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бұлшық ет талшығын көлденең кесіп өтіп, қозуды оның тереңіне жеткізетін мембраналы құрылым қалай аталады?",
+      "options": [
+        "Тропонин кешені",
+        "Миозин басы",
+        "Актин жіпшесі",
+        "Т-түтікше"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-963",
+      "familyId": "bio-963",
+      "topic": "06",
+      "objective": "Бұлшық еттің кальцийге тәуелді қозуын түсіндіру: Нәруызды кальциймен байланыстыру",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "112",
+        "page": 197,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жиырылудың реттелуінде кальций байланыстыратын нәруыз кешені қайсы?",
+      "options": [
+        "Фибриноген",
+        "Лактаза",
+        "Тропонин",
+        "Гемоглобин"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-964",
+      "familyId": "bio-964",
+      "topic": "06",
+      "objective": "Бұлшық еттің кальцийге тәуелді қозуын түсіндіру: Босаңсудың тікелей әсері",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Қозғалыс",
+        "paragraph": "112",
+        "page": 198,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Кальций цитоплазмадан ретикулумға қайтарылған соң бұлшық ет неге өте алады?",
+      "options": [
+        "Спора түзуге",
+        "Босаңсуға",
+        "Ұрықтануға",
+        "Сүйектеніп кетуге"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-965",
+      "familyId": "bio-965",
+      "topic": "06",
+      "objective": "Қозғалыстың негізгі механикалық шамаларын тану: Момент бірлігін тану",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "116",
+        "page": 211,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Күш моменті күш пен иін ұзындығының көбейтіндісі. SI бірлігі қайсы?",
+      "options": [
+        "Паскаль ғана",
+        "Секунд",
+        "Ампер",
+        "Ньютон-метр"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-966",
+      "familyId": "bio-966",
+      "topic": "06",
+      "objective": "Қозғалыстың негізгі механикалық шамаларын тану: Иінді салыстыру",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "116",
+        "page": 211,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "C",
+      "prompt": "Буынның екі қалпында бұлшық ет 12 Н күш түсіреді. Бірінші қалыпта күш иіні 20 см, екіншісінде 10 см. Бірінші момент екіншіден неше есе үлкен?",
+      "options": [
+        "Төрт есе",
+        "Екі есе",
+        "Төрттен бір есе",
+        "Бірдей"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-967",
+      "familyId": "bio-967",
+      "topic": "03",
+      "objective": "Жүректің өздігінен ырғақ туғызуы: Автоматия ұғымы",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "118",
+        "page": 217,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жүректің сырттан жеке бұйрық келмесе де өзінде ырғақты сигнал тудыру қасиеті қалай аталады?",
+      "options": [
+        "Репарация",
+        "Қозғалыс осмосы",
+        "Автоматия",
+        "Фагоцитоз"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-968",
+      "familyId": "bio-968",
+      "topic": "03",
+      "objective": "Жүректің өздігінен ырғақ туғызуы: Қарыншалық өткізгіштік",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "118",
+        "page": 218,
+        "url": "https://okulyk.kz/biologija/502/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қарыншаларға тараған қозуды олардың қабырғасына жеткізетін арнайы тармақталған талшықтар қайсы?",
+      "options": [
+        "Тістердің жүйкесі",
+        "Пуркинье талшықтары",
+        "Ішек бүрлері",
+        "Өкпе қылтамырлары"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-969",
+      "familyId": "bio-969",
+      "topic": "11",
+      "objective": "Ферменттің субстратпен жанасуын тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология және биохимия",
+        "paragraph": "2",
+        "page": 12,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Катализ барысында реакцияға кіретін молекула қалай аталады?",
+      "options": [
+        "Өнім",
+        "Антиген",
+        "Антидене",
+        "Субстрат"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-970",
+      "familyId": "bio-970",
+      "topic": "11",
+      "objective": "Жасушадағы транскрипция орнын тану: Эукариот ядросындағы жұмыс",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология және биохимия",
+        "paragraph": "3",
+        "page": 20,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Ядролық геннен мРНҚ-ның алғашқы көшірмесі әдетте қайда жасалады?",
+      "options": [
+        "Жасуша қабырғасында",
+        "Ядрода",
+        "Тек лизосомада",
+        "Тек жасушадан тыс"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-971",
+      "familyId": "bio-971",
+      "topic": "11",
+      "objective": "Жасушадағы транскрипция орнын тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология және биохимия",
+        "paragraph": "3",
+        "page": 18,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "РНҚ-полимераза жаңа тізбекке қандай мономерді қосады?",
+      "options": [
+        "Глицерин",
+        "Моносахарид",
+        "Нуклеотид",
+        "Май қышқылы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-972",
+      "familyId": "bio-972",
+      "topic": "11",
+      "objective": "Трансляция бастамасын қарапайым модельде тану: Старт кодонының кең таралған мысалы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология және биохимия",
+        "paragraph": "4",
+        "page": 28,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Код кестесінде көп жағдайда трансляцияны бастайтын кодон қайсы?",
+      "options": [
+        "UAA",
+        "UAG",
+        "UGA",
+        "AUG"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-973",
+      "familyId": "bio-973",
+      "topic": "11",
+      "objective": "Трансляция бастамасын қарапайым модельде тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология және биохимия",
+        "paragraph": "4",
+        "page": 23,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Рибосомаға тРНҚ қандай құрылымдық бірлік жеткізеді?",
+      "options": [
+        "Май қышқылы",
+        "Моносахарид",
+        "Аминқышқыл",
+        "Глицерин"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-974",
+      "familyId": "bio-974",
+      "topic": "02",
+      "objective": "Хлоропласттың ішкі бөліктері мен қорды байланыстыру",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "6",
+        "page": 35,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Сәбіз тамырының қызғылт сары пигменті мол пластид түрі қайсы?",
+      "options": [
+        "Лейкопласт",
+        "Хлоропласт",
+        "Лизосома",
+        "Хромопласт"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-975",
+      "familyId": "bio-975",
+      "topic": "02",
+      "objective": "Хлоропласттың ішкі бөліктері мен қорды байланыстыру",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "6",
+        "page": 35,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қараңғыда өсетін картоп түйнегінде түссіз крахмал жинаушы пластид қалай аталады?",
+      "options": [
+        "Лейкопласт",
+        "Хромопласт",
+        "Лизосома",
+        "Митохондрия"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-976",
+      "familyId": "bio-976",
+      "topic": "02",
+      "objective": "Судың фотолизін реакция өнімімен байланыстыру",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "7",
+        "page": 41,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Берілген екі жолды тиісті нұсқалармен сәйкестендіріңіз.",
+      "options": [
+        "Фотолиз нәтижесінде бөлінетін газ",
+        "Кальвин циклінің негізгі көміртек көзі",
+        "Жарық реакциясында бөлшектенетін бастапқы зат",
+        "Тек крахмалдың тізбегі"
+      ],
+      "rows": [
+        "Су",
+        "Молекулалық оттек"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-977",
+      "familyId": "bio-977",
+      "topic": "02",
+      "objective": "Судың фотолизін реакция өнімімен байланыстыру",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "7",
+        "page": 42,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жарық фазасынан Кальвин цикліне энергия беретін негізгі нуклеотид қайсы?",
+      "options": [
+        "РНҚ",
+        "ДНҚ",
+        "АТФ",
+        "АДФ"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-978",
+      "familyId": "bio-978",
+      "topic": "03",
+      "objective": "Су өтетін жолдар арасындағы тосқауылды анықтау: Буланудың ағынға ықпалы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "14",
+        "page": 71,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жапырақтан су буланғанда тамыр мен сабақтағы қандай ағынға серпін береді?",
+      "options": [
+        "Жасушаның ядросынан хромосомалардың шығуына",
+        "Ксилема бойымен жоғары су ағынына",
+        "Флоэмадағы қанттың тек төменге жүруіне",
+        "Өңеш бойымен тағам ағынына"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-979",
+      "familyId": "bio-979",
+      "topic": "03",
+      "objective": "Су өтетін жолдар арасындағы тосқауылды анықтау: Қабырғадағы жол",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "14",
+        "page": 70,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Апопласттан симпластқа ауысқанда су жасушаның қандай шекарасын кесіп өтеді?",
+      "options": [
+        "Сүйекқапты",
+        "Плазмалық мембранасын",
+        "Өкпе альвеоласын",
+        "Тек целлюлоза қабырғасын, мембранадан өтпейді"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-980",
+      "familyId": "bio-980",
+      "topic": "03",
+      "objective": "Су потенциалының сандық ретін сақтау: Жоғарырақ су потенциалы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "15",
+        "page": 75,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "−0,1 МПа және −0,6 МПа мәндерінің қайсысы жоғары су потенциалы?",
+      "options": [
+        "−0,6 МПа",
+        "Екеуі тең",
+        "−0,1 МПа",
+        "Екі мән де нөл"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-981",
+      "familyId": "bio-981",
+      "topic": "03",
+      "objective": "Су потенциалының сандық ретін сақтау: Массаның өзгерісі",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "15",
+        "page": 76,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Өсімдік тінінің үлгісі су сіңіріп алды. Бірінші тікелей өлшеуде масса қалай өзгереді?",
+      "options": [
+        "Тек өлшем бірлігі өзгереді",
+        "Міндетті түрде нөл болады",
+        "Артады",
+        "Кемиді"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-982",
+      "familyId": "bio-982",
+      "topic": "07",
+      "objective": "Теріс кері байланыстағы жауап бағытын оқу: Температура реттелуі",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "17",
+        "page": 88,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Дене қызуы артып, терлеу жылу жоғалуын көбейтті. Жауап бастапқы ауытқуды не істейді?",
+      "options": [
+        "Азайтады",
+        "Әрдайым арттырады",
+        "Бірден кері өлшем бірлігіне ауыстырады",
+        "Толық өзгертпейді"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-983",
+      "familyId": "bio-983",
+      "topic": "07",
+      "objective": "Теріс кері байланыстағы жауап бағытын оқу: Бауыр қорының жұмсалуы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "17",
+        "page": 89,
+        "url": "https://okulyk.kz/biologija/813/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Глюкагон әсер еткенде ыдырап, қанға глюкоза беруге қатысатын бауырдағы қор көмірсу қайсы?",
+      "options": [
+        "Целлюлоза",
+        "Гликоген",
+        "Лактоза",
+        "Крахмал"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-984",
+      "familyId": "bio-984",
+      "topic": "09",
+      "objective": "Өсімдік органоидтерінің көрінетін ерекшеліктерін анықтау: Вакуольді қоршайтын мембрана",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 30,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Өсімдік вакуолін қоршайтын мембранаға қандай атау беріледі?",
+      "options": [
+        "Бұлшық еттің Т-түтігі",
+        "Миелин",
+        "Нефрон капсуласы",
+        "Тонопласт"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-985",
+      "familyId": "bio-985",
+      "topic": "09",
+      "objective": "Өсімдік органоидтерінің көрінетін ерекшеліктерін анықтау: Жасуша орталығы қызметі",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 32,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жасуша орталығы бөліну кезінде не ұйымдастыруға қатысады?",
+      "options": [
+        "Микротүтікшелерден ұршық құруға",
+        "Тек суды буландыруға",
+        "Крахмалды түгел қорытуға",
+        "Плазмадан өт түзуге"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-986",
+      "familyId": "bio-986",
+      "topic": "09",
+      "objective": "Масштаб пен заттың нақты мөлшерін ажырату: Масштаб сызғышын түсіну",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "30",
+        "page": 36,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Микрофотодағы масштаб сызығының қасындағы «10 мкм» нені көрсетеді?",
+      "options": [
+        "Суреттің файл көлемін",
+        "Сызыққа сәйкес нақты ұзындықты",
+        "Камерадағы жарық жиілігін",
+        "Нысанның жасын"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-987",
+      "familyId": "bio-987",
+      "topic": "09",
+      "objective": "Масштаб пен заттың нақты мөлшерін ажырату: Аспапты жерінде таңдау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "30",
+        "page": 38,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жарық микроскопы қарапайым оптикалық кескін жасауға қандай сәуле қолданады?",
+      "options": [
+        "Көрінетін жарық",
+        "Плазма ағыны",
+        "Дыбыс толқыны ғана",
+        "Иондаушы электрон шоғы ғана"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-988",
+      "familyId": "bio-988",
+      "topic": "12",
+      "objective": "Ферментті таңдаудың практикалық қағидасын түсіндіру: Мақсатқа сай фермент таңдау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "39",
+        "page": 83,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Тағам өндірісінде крахмалға әсер ететін ферментті таңдағанда ең маңызды қасиет қайсы?",
+      "options": [
+        "Кез келген жағдайда ең жоғары температурада жұмыс істеуі",
+        "Оның крахмалды субстрат ретінде тануы",
+        "Ұнтақ пакетінің түсі",
+        "Фермент атауының міндетті түрде қысқа болуы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-989",
+      "familyId": "bio-989",
+      "topic": "12",
+      "objective": "Ферментті таңдаудың практикалық қағидасын түсіндіру",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "39",
+        "page": 83,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Берілген екі жолды тиісті нұсқалармен сәйкестендіріңіз.",
+      "options": [
+        "Өнімнен тірегімен бірге алу оңайырақ",
+        "Бекіткенде өнімнің өзі тірекке міндетті түрде жабысады",
+        "Өнімнен бөлу күрделірек болуы мүмкін",
+        "Бос ерігенде фермент катализатор болудан қалады"
+      ],
+      "rows": [
+        "Тасымалдағышқа бекітілген фермент",
+        "Реакция ерітіндісінде бос фермент"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-990",
+      "familyId": "bio-990",
+      "topic": "06",
+      "objective": "Дыбыс жиілігінің өлшемін және орта қасиетін тану: Жиілік бірлігі",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "40–41",
+        "page": 92,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Дыбыс толқынының жиілігін қандай бірлікпен белгілейміз?",
+      "options": [
+        "Килограмм",
+        "Кельвин",
+        "Ньютон",
+        "Герц"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-991",
+      "familyId": "bio-991",
+      "topic": "06",
+      "objective": "Дыбыс жиілігінің өлшемін және орта қасиетін тану: Қабылданатын диапазон",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "40–41",
+        "page": 92,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қалыпты есту диапазонының жуық шегі ретінде қай аралық қолданылады?",
+      "options": [
+        "20 000–200 000 Гц",
+        "1–10 Гц",
+        "20–20 000 Гц",
+        "0–2 Гц"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-992",
+      "familyId": "bio-992",
+      "topic": "12",
+      "objective": "Биологиялық деректің нысаны мен әдісін таңдау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 98,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Белгілі жасуша түрінде кездесетін нәруыздар жиынтығын зерттейтін сала қайсы?",
+      "options": [
+        "Протеомика",
+        "Геномика",
+        "Метаболомика",
+        "Биоинформатика"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-993",
+      "familyId": "bio-993",
+      "topic": "12",
+      "objective": "Биологиялық деректің нысаны мен әдісін таңдау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 98,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Ағзалардың толық генетикалық материалын жүйелі зерттейтін сала қайсы?",
+      "options": [
+        "Биоинформатика",
+        "Геномика",
+        "Метаболомика",
+        "Протеомика"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-994",
+      "familyId": "bio-994",
+      "topic": "12",
+      "objective": "Биологиялық деректің нысаны мен әдісін таңдау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 98,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жасушадағы кіші алмасу өнімдерінің жиынтығын зерттейтін сала қайсы?",
+      "options": [
+        "Метаболомика",
+        "Биоинформатика",
+        "Геномика",
+        "Протеомика"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-995",
+      "familyId": "bio-995",
+      "topic": "12",
+      "objective": "Биологиялық деректің нысаны мен әдісін таңдау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Биомедицина және биоинформатика",
+        "paragraph": "42",
+        "page": 98,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Басқа топ зерттеуді қайталап, нәтижесін салыстыруы үшін қандай мәліметтер пайдалы?",
+      "options": [
+        "Пайдаланылған өлшем бірлігі",
+        "Экран фонының түсі",
+        "Дерек файлының нұсқасы",
+        "Тінтуірдің өндірушісі",
+        "Файл үстелінің орны",
+        "Өлшем әдісі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-996",
+      "familyId": "bio-996",
+      "topic": "10",
+      "objective": "Сұрып пен жергілікті орта байланысын түсіну: Дақылды сынау",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тұқымқуалаушылық және өзгергіштік заңдылықтары",
+        "paragraph": "53",
+        "page": 215,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бір бидай іріктемесі сынақ аймағының қуаң климатына жақсы бейімделді. Жаңа аймақта өнімділігі де дәл сондай бола ма?",
+      "options": [
+        "Тек атауы өзгерсе екі есе өседі",
+        "Өнімге орта ешқашан әсер етпейді",
+        "Әрқашан дәл сондай болады",
+        "Міндетті емес, жаңа аймақ жағдайында сынау қажет"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-997",
+      "familyId": "bio-997",
+      "topic": "01",
+      "objective": "Экологиялық пирамиданың өлшемін ажырату: Энергия пирамидасының бірлігі",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "54",
+        "page": 221,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Энергия пирамидасының трофикалық деңгей мәндерін қандай бірлікпен көрсетуге болады?",
+      "options": [
+        "Дара саны ғана",
+        "Грамм ғана",
+        "Метр ғана",
+        "Килоджоуль"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-998",
+      "familyId": "bio-998",
+      "topic": "01",
+      "objective": "Экологиялық пирамиданың өлшемін ажырату: Биомасса пирамидасы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "54",
+        "page": 221,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Деңгейлердегі тірі зат массасы граммен берілсе, қандай пирамида құрылады?",
+      "options": [
+        "Жүйке сигналы пирамидасы",
+        "Энергия пирамидасы",
+        "Биомасса пирамидасы",
+        "Дара саны пирамидасы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-999",
+      "familyId": "bio-999",
+      "topic": "01",
+      "objective": "Бірге тіршілік ету мысалын мәтінмен талдау: Азотты меңгерудің ортақ пайдасы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "56",
+        "page": 228,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Түйнек бактериялары бұршақ өсімдігін азот қосылыстарымен қамтамасыз етеді. Бактерияға өсімдік қандай пайда береді?",
+      "options": [
+        "Су булануын толық тоқтату",
+        "Ядро мембранасын жасау",
+        "Қоректік зат және мекен",
+        "Барлық топырақ тұздарын қатайту"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-1000",
+      "familyId": "bio-1000",
+      "topic": "01",
+      "objective": "Судың тұздылығын экологиялық өзгеріспен байланыстыру: Құрғаудың құрамға әсері",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Адам қызметінің қоршаған ортаға әсері",
+        "paragraph": "60",
+        "page": 244,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Тұйық айдында су азайды, ал суда еріген тұз массасы бастапқыда шамамен сол қалды. Тұздылық не істейді?",
+      "options": [
+        "Міндетті түрде өзгермейді",
+        "Нөлге түседі",
+        "Артады",
+        "Кемиді"
       ],
       "status": "ready",
       "validation": {
