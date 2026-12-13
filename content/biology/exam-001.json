@@ -905,6 +905,851 @@
         "page": 157,
         "url": "https://okulyk.kz/biologija/311/"
       }
+    },
+    {
+      "id": "bio-term-065",
+      "name": "Экологиялық фактор",
+      "definition": "Ағзаның тіршілігіне әсер ететін ортаның құрамбөлігі.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Экожүйелер",
+        "paragraph": "1",
+        "page": 4,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-066",
+      "name": "Антропогендік фактор",
+      "definition": "Адамның іс-әрекетінен туатын экологиялық әсер.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Экожүйелер",
+        "paragraph": "1",
+        "page": 4,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-067",
+      "name": "Биоконверсия",
+      "definition": "Шикізатты ағзалар немесе ферменттер көмегімен басқа өнімге айналдыру.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "121",
+        "page": 227,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-068",
+      "name": "Биогаз",
+      "definition": "Органикалық шикізаттың биологиялық ыдырауынан алынатын газ қоспасы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "121",
+        "page": 227,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-069",
+      "name": "Микробиота",
+      "definition": "Белгілі ортада бірге кездесетін микроағзалар жиынтығы.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "121",
+        "page": 228,
+        "url": "https://okulyk.kz/biologija/502/"
+      }
+    },
+    {
+      "id": "bio-term-070",
+      "name": "Мономер",
+      "definition": "Полимер тізбегін құрайтын кіші құрылымдық бірлік.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "3",
+        "page": 15,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-071",
+      "name": "Полимер",
+      "definition": "Қайталанып байланысқан құрылымдық бірліктерден тұратын ірі молекула.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "3",
+        "page": 16,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-072",
+      "name": "Антидене",
+      "definition": "Белгілі антигенді танып, онымен байланысатын иммундық нәруыз.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "5",
+        "page": 23,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-073",
+      "name": "Тұқымжарнақ",
+      "definition": "Тұқымдағы ұрықтың алғашқы жапырағы.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың көптүрлілігі",
+        "paragraph": "8",
+        "page": 35,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-074",
+      "name": "Қауырсынды жүйкелену",
+      "definition": "Жапырақ жүйкелерінің негізгі жүйкеден қауырсын тәрізді таралуы.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың көптүрлілігі",
+        "paragraph": "8",
+        "page": 36,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-075",
+      "name": "Шашақ тамыр жүйесі",
+      "definition": "Негізгі тамыры айқын ажыратылмайтын көптеген тамырлар жүйесі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың көптүрлілігі",
+        "paragraph": "8",
+        "page": 36,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-076",
+      "name": "Сыртқы қаңқа",
+      "definition": "Денені сыртынан қаптап, тірек пен қорғаныш беретін қатты жабын.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың көптүрлілігі",
+        "paragraph": "9",
+        "page": 40,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-077",
+      "name": "Сегмент",
+      "definition": "Дене бойымен қайталанатын құрылымдық бөлім.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың көптүрлілігі",
+        "paragraph": "9",
+        "page": 40,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-078",
+      "name": "Жемсау",
+      "definition": "Кей жануарларда қорек уақытша жиналатын асқорыту бөлімі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "10",
+        "page": 45,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-079",
+      "name": "Месқарын",
+      "definition": "Күйіс қайыратын жануар қарнының қорек микробтық ашуға ұшырайтын ірі бөлімі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "10",
+        "page": 46,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-080",
+      "name": "Кіреуке",
+      "definition": "Тіс сауытының сыртындағы қатты қорғаныш қабаты.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "11",
+        "page": 50,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-081",
+      "name": "Тіс ұлпасы",
+      "definition": "Қан тамырлары мен жүйкелер орналасатын тістің ішкі жұмсақ бөлігі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "11",
+        "page": 51,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-082",
+      "name": "Тауықсоқырлық",
+      "definition": "Қараңғылау ортада көрудің нашарлауы, А дәрумені тапшылығында кездесетін белгі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "15",
+        "page": 65,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-083",
+      "name": "Мешел",
+      "definition": "Өсіп келе жатқан сүйектің минералдануы бұзылатын, D дәрумені тапшылығымен байланысты күй.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "15",
+        "page": 67,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-084",
+      "name": "Лимфа",
+      "definition": "Лимфа тамырларына өткен ұлпа сұйықтығынан түзілетін сұйықтық.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "16",
+        "page": 72,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-085",
+      "name": "Артерия",
+      "definition": "Қанды жүректен мүшелерге қарай алып шығатын қан тамыры.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "22",
+        "page": 97,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-086",
+      "name": "Вена",
+      "definition": "Қанды жүрекке қарай әкелетін тамыр.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "22",
+        "page": 97,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-087",
+      "name": "Қылтамыр",
+      "definition": "Тамыр мен ұлпа арасындағы алмасуға мүмкіндік беретін ұсақ қан тамыры.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "22",
+        "page": 97,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-088",
+      "name": "Қолқа",
+      "definition": "Сол қарыншадан денеге қан апаратын ең ірі артерия.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "23",
+        "page": 102,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-089",
+      "name": "Үлкен қанайналым",
+      "definition": "Сол қарыншадан басталып, дене арқылы оң жүрекшеге келетін қанайналым жолы.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "23",
+        "page": 102,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-090",
+      "name": "Кіші қанайналым",
+      "definition": "Оң қарыншадан басталып, өкпе арқылы сол жүрекшеге келетін қанайналым жолы.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "23",
+        "page": 102,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-091",
+      "name": "Диффузия",
+      "definition": "Бөлшектердің жоғары концентрация аймағынан төмен концентрация аймағына қарай таралуы.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "25",
+        "page": 109,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-092",
+      "name": "Хеморецептор",
+      "definition": "Ортаның химиялық өзгерісін қабылдайтын сезгіш құрылым.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "26",
+        "page": 112,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-093",
+      "name": "Сүйекқап",
+      "definition": "Сүйекті сыртынан қаптап, оның қоректенуі мен жуандауына қатысатын қабық.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "32",
+        "page": 134,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-094",
+      "name": "Остеоцит",
+      "definition": "Жетілген сүйек ұлпасының жасушасы.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "32",
+        "page": 135,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-095",
+      "name": "Сүйек кемігі",
+      "definition": "Сүйек ішіндегі қызыл қан түзуші немесе майлы сары ұлпа.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "32",
+        "page": 135,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-096",
+      "name": "Еңбек",
+      "definition": "Нәресте бас сүйегінің бітіп үлгермеген сүйектері арасындағы жұмсақ аймақ.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "33",
+        "page": 138,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-097",
+      "name": "Миоцит",
+      "definition": "Жиырылуға маманданған бұлшық ет жасушасы.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "35",
+        "page": 144,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-098",
+      "name": "Антагонист бұлшық еттер",
+      "definition": "Буынға қарама-қарсы бағытта әсер ететін бұлшық еттер.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "35",
+        "page": 145,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-099",
+      "name": "Тироксин",
+      "definition": "Қалқанша без гормондарының бірі.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "42",
+        "page": 171,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-100",
+      "name": "Паратгормон",
+      "definition": "Қалқаншамаңы бездері бөлетін, кальций алмасуын реттейтін гормон.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "42",
+        "page": 172,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-101",
+      "name": "Механорецептор",
+      "definition": "Жанасу, қысым немесе созылу сияқты механикалық әсерді қабылдайтын рецептор.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "43",
+        "page": 176,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-102",
+      "name": "Гаметофит",
+      "definition": "Гаметалар түзетін гаплоидты ұрпақ.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "47",
+        "page": 191,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-103",
+      "name": "Спорофит",
+      "definition": "Мейоз арқылы спора түзетін диплоидты ұрпақ.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "47",
+        "page": 191,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-104",
+      "name": "Тозаң",
+      "definition": "Тұқымды өсімдіктің аталық гаметофитін қамтитын түйіршік.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "48",
+        "page": 195,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-105",
+      "name": "Эндосперм",
+      "definition": "Жабықтұқымды өсімдіктің тұқымында ұрықты қоректендіретін ұлпа.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "48",
+        "page": 196,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-106",
+      "name": "Мәдени өсімдіктің шығу орталығы",
+      "definition": "Дақылдың қолға үйретілуімен және бастапқы көптүрлілігімен байланысты географиялық өңір.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тұқымқуалаушылық және өзгергіштік заңдылықтары",
+        "paragraph": "52",
+        "page": 211,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-107",
+      "name": "Тұқым банкі",
+      "definition": "Өсімдік генетикалық ресурстарын сақтау үшін тұқымдар жиналатын қор.",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Адам қызметінің қоршаған ортаға әсері",
+        "paragraph": "59",
+        "page": 241,
+        "url": "https://okulyk.kz/biologija/311/"
+      }
+    },
+    {
+      "id": "bio-term-108",
+      "name": "Пепсин",
+      "definition": "Асқазанда нәруыздардың ыдырауын бастайтын фермент.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "10",
+        "page": 48,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-109",
+      "name": "Амилаза",
+      "definition": "Крахмалдағы белгілі байланыстарды гидролиздейтін фермент.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "10",
+        "page": 46,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-110",
+      "name": "Субстрат",
+      "definition": "Фермент катализдейтін реакцияға түсетін зат.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "11",
+        "page": 50,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-111",
+      "name": "Белсенді орталық",
+      "definition": "Ферменттің субстратты байланыстырып, реакцияға қатысатын бөлігі.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "11",
+        "page": 51,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-112",
+      "name": "Эмульгация",
+      "definition": "Үлкен май тамшыларының ұсақ тамшыларға таралуы.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "12",
+        "page": 57,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-113",
+      "name": "Өт қышқылдары",
+      "definition": "Өт құрамындағы, майдың ұсақ тамшыларға таралуына көмектесетін заттар.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "12",
+        "page": 56,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-114",
+      "name": "Транспирация",
+      "definition": "Өсімдіктің жерүсті мүшелері арқылы судың бу түрінде шығуы.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "14",
+        "page": 65,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-115",
+      "name": "Кутикула",
+      "definition": "Өсімдік мүшелерін қаптайтын және су жоғалуын азайтатын балауызды қабат.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Заттар тасымалы",
+        "paragraph": "14",
+        "page": 65,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-116",
+      "name": "Нуклеотид",
+      "definition": "Азотты негіз, қант және фосфаттан тұратын нуклеин қышқылының бірлігі.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "29",
+        "page": 126,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-117",
+      "name": "Дезоксирибоза",
+      "definition": "ДНҚ нуклеотидінің құрамындағы бес көміртекті қант.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "29",
+        "page": 127,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-118",
+      "name": "Комплементарлық",
+      "definition": "Нуклеин қышқылындағы негіздердің қалыпты жұптасу сәйкестігі.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Молекулалық биология",
+        "paragraph": "29",
+        "page": 128,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-119",
+      "name": "Интерфаза",
+      "definition": "Жасуша бөлінулері арасындағы өсу, ДНҚ екі еселенуі және дайындық кезеңдері.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "30",
+        "page": 132,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-120",
+      "name": "Репликация",
+      "definition": "ДНҚ молекуласының көшірмеленуі.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "30",
+        "page": 133,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-121",
+      "name": "Метафаза",
+      "definition": "Хромосомалар жасушаның экватор аймағына орналасатын бөліну сатысы.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "31",
+        "page": 136,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-122",
+      "name": "Анафаза",
+      "definition": "Митозда сестралық хроматидалар қарама-қарсы полюстерге ажырайтын саты.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "31",
+        "page": 137,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-123",
+      "name": "Гомологты хромосомалар",
+      "definition": "Сәйкес гендер орналасқан, біреуі анадан, екіншісі әкеден келген жұп хромосома.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "32",
+        "page": 140,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-124",
+      "name": "Гомозигота",
+      "definition": "Бір геннің екі бірдей аллелін иеленетін дара.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "34",
+        "page": 152,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-125",
+      "name": "Гетерозигота",
+      "definition": "Бір геннің екі түрлі аллелін иеленетін дара.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "34",
+        "page": 152,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-126",
+      "name": "Аллель",
+      "definition": "Геннің балама нұсқасы.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "34",
+        "page": 152,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-127",
+      "name": "Дигибридті будандастыру",
+      "definition": "Тұқым қуалауы екі белгі бойынша бақыланатын будандастыру.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Тұқымқуалаушылық пен өзгергіштік заңдылықтары",
+        "paragraph": "35",
+        "page": 156,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-128",
+      "name": "Қозғаушы сұрыпталу",
+      "definition": "Белгінің бір шеткі нұсқасына артықшылық беріп, таралу ортасын ығыстыратын сұрыпталу.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Эволюциялық даму",
+        "paragraph": "58",
+        "page": 247,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
+    },
+    {
+      "id": "bio-term-129",
+      "name": "Тұрақтандырушы сұрыпталу",
+      "definition": "Аралық мәндерге артықшылық беріп, шеткі нұсқалар үлесін азайтатын сұрыпталу.",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Эволюциялық даму",
+        "paragraph": "58",
+        "page": 247,
+        "url": "https://okulyk.kz/biologija/402/"
+      }
     }
   ],
   "questions": [
@@ -1330,26 +2175,26 @@
       }
     },
     {
-      "id": "bio-028",
-      "familyId": "bio-028",
-      "topic": "11",
-      "objective": "Нәруыздың құрылысы мен қызметін байланыстыру: Құрылымдық қызметті қолдану",
+      "id": "bio-105",
+      "familyId": "bio-105",
+      "topic": "12",
+      "objective": "Микроағзалардың зиянсыз қолданылуын талдау: Өндіріс жіктемесін қолдану",
       "source": {
-        "bookId": "bio-8-2018-atamura",
-        "part": 1,
-        "chapter": "Молекулалық биология",
-        "paragraph": "5",
-        "page": 22,
-        "url": "https://okulyk.kz/biologija/311/"
+        "bookId": "bio-10-2019-mektep",
+        "part": 2,
+        "chapter": "Биотехнология",
+        "paragraph": "121",
+        "page": 227,
+        "url": "https://okulyk.kz/biologija/502/"
       },
       "type": "single",
       "level": "B",
-      "prompt": "Сіңірдің созылуға төзімділігін сипаттағанда ең тікелей қай нәруыз аталады?",
+      "prompt": "Кәсіпорын өсімдік қалдықтарының құрамын фермент әсерімен басқа өнімге өзгертеді. Бұл қандай үдеріс?",
       "options": [
-        "Инсулин",
-        "Гемоглобин",
-        "Амилаза",
-        "Коллаген"
+        "Тек сүзу",
+        "Механикалық елеу",
+        "Биоконверсия",
+        "Тек кептіру"
       ],
       "status": "ready",
       "validation": {
@@ -1386,26 +2231,26 @@
       }
     },
     {
-      "id": "bio-048",
-      "familyId": "bio-048",
-      "topic": "04",
-      "objective": "Өкпенің желдетілуін қысым арқылы түсіндіру: Қысымның өзгерісін болжау",
+      "id": "bio-168",
+      "familyId": "bio-168",
+      "topic": "02",
+      "objective": "Асқорыту ферменттерін субстратпен байланыстыру: Көмірсу қорытылуының басталуын тану",
       "source": {
-        "bookId": "bio-8-2018-atamura",
+        "bookId": "bio-9-2019-atamura",
         "part": 1,
-        "chapter": "Тыныс алу",
-        "paragraph": "26",
-        "page": 112,
-        "url": "https://okulyk.kz/biologija/311/"
+        "chapter": "Қоректену",
+        "paragraph": "10",
+        "page": 46,
+        "url": "https://okulyk.kz/biologija/402/"
       },
       "type": "single",
       "level": "B",
-      "prompt": "Дем алудың басында кеуде қуысы кеңіді. Атмосферамен салыстырғанда өкпедегі қысым не істейді?",
+      "prompt": "Ауыз қуысында крахмалдың ыдырауын бастайтын қандай фермент бар?",
       "options": [
-        "Төмендейді",
-        "Еш өзгермейді",
-        "Жоғарылайды",
-        "Міндетті түрде екі есе өседі"
+        "Пепсин",
+        "Липаза",
+        "Сілекей амилазасы",
+        "Трипсин"
       ],
       "status": "ready",
       "validation": {
