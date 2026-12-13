@@ -1750,6 +1750,370 @@
         "page": 247,
         "url": "https://okulyk.kz/biologija/402/"
       }
+    },
+    {
+      "id": "bio-term-130",
+      "name": "Айқындау қабілеті",
+      "definition": "Аспаптың бір-біріне өте жақын екі бөлшекті жеке ажырата алу мүмкіндігі.",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "30",
+        "page": 36,
+        "url": "https://okulyk.kz/biologija/814/"
+      }
+    },
+    {
+      "id": "bio-term-131",
+      "name": "Консумент",
+      "definition": "Дайын органикалық затпен қоректенетін ағза.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Экожүйелер",
+        "paragraph": "2",
+        "page": 8,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-132",
+      "name": "Қоректік тор",
+      "definition": "Өзара байланысқан қоректік тізбектер жиынтығы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Экожүйелер",
+        "paragraph": "2",
+        "page": 10,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-133",
+      "name": "Сукцессия",
+      "definition": "Белгілі ортада қауымдастықтардың уақыт өте бірін-бірі алмастыруы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Экожүйелер",
+        "paragraph": "3",
+        "page": 12,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-134",
+      "name": "Қызыл кітап",
+      "definition": "Сирек және жойылу қаупі бар түрлер туралы ресми деректер жинағы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Экожүйелер",
+        "paragraph": "7",
+        "page": 26,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-135",
+      "name": "Жүйелеу",
+      "definition": "Ағзаларды сипаттап, топтарға жіктейтін биология саласы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзаларды жүйелеу",
+        "paragraph": "8",
+        "page": 31,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-136",
+      "name": "Камбий",
+      "definition": "Сүрек пен луб жасушаларын түзетін бүйірлік меристема.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "17",
+        "page": 65,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-137",
+      "name": "Луб",
+      "definition": "Қабықтың органикалық заттар тасымалдайтын ішкі бөлігі.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "17",
+        "page": 66,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-138",
+      "name": "Тамыр оймақшасы",
+      "definition": "Өсіп келе жатқан тамыр ұшын топырақта қорғайтын ұлпа.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "18",
+        "page": 69,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-139",
+      "name": "Тамыр түгі",
+      "definition": "Тамырдың сору бетін үлкейтетін жабын жасушасының өсіндісі.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "18",
+        "page": 69,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-140",
+      "name": "Ксилема",
+      "definition": "Өсімдікте су мен минералдарды өткізетін күрделі ұлпа.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "20",
+        "page": 75,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-141",
+      "name": "Флоэма",
+      "definition": "Өсімдікте органикалық заттарды көзден тұтынушы мүшелерге жеткізетін күрделі ұлпа.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "20",
+        "page": 75,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-142",
+      "name": "Фотосинтез",
+      "definition": "Жарық энергиясымен көмірқышқыл газынан органикалық зат түзілу үдерісі.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың қоректенуі",
+        "paragraph": "23",
+        "page": 90,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-143",
+      "name": "Хлорофилл",
+      "definition": "Жарық энергиясын сіңіруге қатысатын жасыл пигмент.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың қоректенуі",
+        "paragraph": "23",
+        "page": 90,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-144",
+      "name": "Трахеялық жүйе",
+      "definition": "Кей буынаяқтыларда ауаны ұлпаларға жеткізетін тармақталған түтіктер торы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "26",
+        "page": 96,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-145",
+      "name": "Ауа қапшықтары",
+      "definition": "Құстарда өкпе желдетілуіне көмектесетін ауалы қуыстар.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "26",
+        "page": 97,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-146",
+      "name": "Рефлекс доғасы",
+      "definition": "Тітіркендіргіш қабылданғаннан жауапқа дейін сигнал өтетін жүйке жолы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "40",
+        "page": 144,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-147",
+      "name": "Эффектор",
+      "definition": "Жүйкелік сигналға жауап ретінде әрекет ететін бұлшық ет немесе без.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "40",
+        "page": 144,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-148",
+      "name": "Шартты рефлекс",
+      "definition": "Тәжірибе барысында белгі мен әсер байланысынан қалыптасатын жауап.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "41",
+        "page": 147,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-149",
+      "name": "Жатаған өркен",
+      "definition": "Топырақ бетімен созылып, түйінінен жаңа өсімдік түзетін өркен.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Көбею. Өсу және даму",
+        "paragraph": "53",
+        "page": 187,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-150",
+      "name": "Айқас тозаңдану",
+      "definition": "Тозаңның сол түрдің басқа дарасындағы аналық аузына ауысуы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Көбею. Өсу және даму",
+        "paragraph": "54",
+        "page": 191,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-151",
+      "name": "Онтогенез",
+      "definition": "Ағзаның пайда болғанынан тіршілігінің соңына дейінгі жеке дамуы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Көбею. Өсу және даму",
+        "paragraph": "56",
+        "page": 195,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-152",
+      "name": "Метаморфоз",
+      "definition": "Дернәсілдің дене құрылысы өзгеріп, ересек пішінге айналуы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Көбею. Өсу және даму",
+        "paragraph": "57",
+        "page": 198,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-153",
+      "name": "Кокк",
+      "definition": "Шар пішінді бактерия.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Микробиология және биотехнология",
+        "paragraph": "60",
+        "page": 208,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-154",
+      "name": "Бацилла",
+      "definition": "Таяқша пішінді бактерияның морфологиялық атауы.",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Микробиология және биотехнология",
+        "paragraph": "60",
+        "page": 208,
+        "url": "https://okulyk.kz/biologija/245/"
+      }
+    },
+    {
+      "id": "bio-term-155",
+      "name": "Беттік ауданның көлемге қатынасы",
+      "definition": "Дененің бет ауданының оның көлеміне бөліндісі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "34",
+        "page": 149,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-156",
+      "name": "Енжар тасымал",
+      "definition": "Заттың градиент бойымен жасуша энергиясын тікелей жұмсамай өтуі.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "37",
+        "page": 155,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
+    },
+    {
+      "id": "bio-term-157",
+      "name": "АТФ",
+      "definition": "Жасушалық үдерістерге энергия беруге қатысатын аденозинүшфосфат.",
+      "source": {
+        "bookId": "bio-10-2019-mektep",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "40",
+        "page": 167,
+        "url": "https://okulyk.kz/biologija/501/"
+      }
     }
   ],
   "questions": [
@@ -2343,26 +2707,26 @@
       }
     },
     {
-      "id": "bio-023",
-      "familyId": "bio-023",
+      "id": "bio-219",
+      "familyId": "bio-219",
       "topic": "09",
-      "objective": "Жасуша құрылымдарын ажырату: Мембрана бетін түсіндіру",
+      "objective": "Микроскоп дерегінің ауқымы мен айқындауын қолдану: Нақты өлшемді есептеу",
       "source": {
-        "bookId": "bio-8-2018-atamura",
-        "part": 1,
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
         "chapter": "Жасушалық биология",
-        "paragraph": "1",
-        "page": 6,
-        "url": "https://okulyk.kz/biologija/311/"
+        "paragraph": "30",
+        "page": 36,
+        "url": "https://okulyk.kz/biologija/814/"
       },
       "type": "single",
       "level": "C",
-      "prompt": "Кристалар қатпарлары азайып, митохондрияның ішкі мембранасының ауданы кішірейді. Қай салдар тікелей күтіледі?",
+      "prompt": "Органоид суретте 12 мм, үлкейту 6000 есе. Нақты ұзындығы қанша?",
       "options": [
-        "АТФ түзуге қатысатын мембраналық кешендерге орын азаяды",
-        "Рибосомалар ДНҚ түзе бастайды",
-        "Ядро қабықшасының саңылауы көбейеді",
-        "Жасушаның сыртқы қабырғасы целлюлозадан айырылады"
+        "20 мкм",
+        "2 мкм",
+        "72 мкм",
+        "0,2 мкм"
       ],
       "status": "ready",
       "validation": {
