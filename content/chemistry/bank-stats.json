@@ -1,21 +1,49 @@
 {
-  "questions": 400,
-  "calculationQuestions": 68,
+  "questions": 500,
+  "calculationQuestions": 83,
   "terms": 100,
   "images": 3,
-  "paragraphs": 110,
+  "paragraphs": 117,
   "topicCodes": 19,
+  "topics": [
+    "01",
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08",
+    "09",
+    "10",
+    "11",
+    "12",
+    "13",
+    "14",
+    "15",
+    "16",
+    "17",
+    "18",
+    "19"
+  ],
   "contexts": 12,
+  "examForms": 12,
+  "bookGrades": [
+    7,
+    8,
+    9,
+    10
+  ],
   "types": {
-    "single": 239,
+    "single": 319,
     "context": 60,
-    "match": 50,
-    "multi": 51
+    "match": 60,
+    "multi": 61
   },
   "levels": {
-    "A": 187,
-    "B": 132,
-    "C": 81
+    "A": 245,
+    "B": 156,
+    "C": 99
   },
   "reviewQuestions": 0
 }
