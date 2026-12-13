@@ -15410,6 +15410,2937 @@
         "year": 2019,
         "stream": "ЖМБ"
       }
+    },
+    {
+      "id": "chem-11-benzene-ring-hybrid",
+      "familyId": "chem-11-benzene-ring-hybrid",
+      "topic": "13",
+      "objective": "Бензол молекуласының құрылысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Бензол сақинасындағы бір көміртек атомының гибридтенуі қандай?",
+      "options": [
+        "sp³",
+        "Гибридтенбейді",
+        "sp²",
+        "sp"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "1",
+        "page": 6,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-benzene-equivalent-edges",
+      "familyId": "chem-11-benzene-equivalent-edges",
+      "topic": "13",
+      "objective": "Бензол молекуласының құрылысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бензолдың алты C–C байланысы ұзындығы бойынша бірдей. Бұл бақылауды қай модель жақсы түсіндіреді?",
+      "options": [
+        "Иондық тор",
+        "Екі бөлек молекула",
+        "Үш тұрақты дара және үш тұрақты қос байланыс",
+        "Алты атомға ортақ π жүйесі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "1",
+        "page": 6,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-benzene-ball-count",
+      "familyId": "chem-11-benzene-ball-count",
+      "topic": "13",
+      "objective": "Бензол молекуласының құрылысы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "3-суреттің шарөзекті моделінде сақина бойымен қанша көміртек түйіні орналасқан?",
+      "options": [
+        "3",
+        "6",
+        "12",
+        "5"
+      ],
+      "mediaId": "chem-media-g11-benzene",
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "1",
+        "page": 7,
+        "url": "https://mektep.kz/6e01",
+        "figure": "3-сурет, ә",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-benzene-sigma-bond-count",
+      "familyId": "chem-11-benzene-sigma-bond-count",
+      "topic": "13",
+      "objective": "Бензол молекуласының құрылысы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бензол молекуласындағы барлық σ байланыстарды санаңыз.",
+      "options": [
+        "18",
+        "6",
+        "9",
+        "12"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "1",
+        "page": 6,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-benzene-orbital-axis",
+      "familyId": "chem-11-benzene-orbital-axis",
+      "topic": "13",
+      "objective": "Бензол молекуласының құрылысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Сақина жазықтығына қатысты бензолдың π жүйесін түзетін p орбитальдары қалай бағдарланған?",
+      "options": [
+        "Жазықтыққа перпендикуляр, бір-біріне параллель",
+        "Әрқайсысы көрші орбитальға перпендикуляр",
+        "Барлығы сақина жазықтығында",
+        "Олар молекуланың сыртында кездейсоқ орналасқан"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "1",
+        "page": 6,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-benzene-arene-naphthalene",
+      "familyId": "chem-11-benzene-arene-naphthalene",
+      "topic": "13",
+      "objective": "Бензол молекуласының құрылысы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бензол мен нафталинді сақина саны бойынша салыстырыңыз.",
+      "options": [
+        "Екеуінде де үш сақина бар",
+        "Бензол екі, нафталин бір сақиналы",
+        "Бензол бірядролы, нафталин екі конденсацияланған сақинадан тұрады",
+        "Нафталин сақинасыз арена"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "1",
+        "page": 5,
+        "url": "https://mektep.kz/6e01",
+        "figure": "1-сызбанұсқа",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-toluene-branch",
+      "familyId": "chem-11-arene-toluene-branch",
+      "topic": "13",
+      "objective": "Бензол және оның гомологтарын алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Бензолдағы бір H орнына метил тобы келген қосылыстың атауы қандай?",
+      "options": [
+        "Толуол",
+        "Ксилол",
+        "Циклогексан",
+        "Нафталин"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "2",
+        "page": 8,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-ethyl-isomer",
+      "familyId": "chem-11-arene-ethyl-isomer",
+      "topic": "13",
+      "objective": "Бензол және оның гомологтарын алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Этилбензол мен ксилолдың бір-біріне қатысын таңдаңыз.",
+      "options": [
+        "Бірі ароматты, екіншісі қаныққан сақинасыз зат",
+        "Молекулалық формуласы бірдей құрылымдық изомерлер",
+        "Бір заттың екі атауы",
+        "Тотығу дәрежелері ғана бөлек изотоптар"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "2",
+        "page": 8,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-para-distance",
+      "familyId": "chem-11-arene-para-distance",
+      "topic": "13",
+      "objective": "Бензол және оның гомологтарын алу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "1-кестедегі 1,4-диметилбензолда екі метил тобы сақинада қалай орналасады?",
+      "options": [
+        "Қарама-қарсы төбелерде",
+        "Екеуі бір төбеде",
+        "Араларында бір ғана көміртек бар",
+        "Көршілес төбелерде"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "2",
+        "page": 9,
+        "url": "https://mektep.kz/6e01",
+        "figure": "1-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-homologue-hydrogen",
+      "familyId": "chem-11-arene-homologue-hydrogen",
+      "topic": "13",
+      "objective": "Бензол және оның гомологтарын алу. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бір бензол сақиналы ареннің 9 көміртек атомы бар. CₙH₂ₙ₋₆ формуласымен H санын табыңыз.",
+      "options": [
+        "12",
+        "9",
+        "18",
+        "16"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "2",
+        "page": 9,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-aromatization-class",
+      "familyId": "chem-11-arene-aromatization-class",
+      "topic": "13",
+      "objective": "Бензол және оның гомологтарын алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қаныққан көмірсутектің аренге айналуын құрылым тұрғысынан қалай сипаттайды?",
+      "options": [
+        "Тек сутек қосылады",
+        "Тек иондық байланыс пайда болады",
+        "Көміртек міндетті түрде газға кетеді",
+        "Сақина түзіліп, сутек мөлшері азаяды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "2",
+        "page": 10,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-xylenes-position-number",
+      "familyId": "chem-11-arene-xylenes-position-number",
+      "topic": "13",
+      "objective": "Бензол және оның гомологтарын алу. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Ксилолдың орын бойынша неше құрылымдық изомері бар?",
+      "options": [
+        "4",
+        "2",
+        "6",
+        "3"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "2",
+        "page": 8,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-favored-reaction",
+      "familyId": "chem-11-arene-favored-reaction",
+      "topic": "13",
+      "objective": "Бензол мен оның гомологтарының химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Бензол сақинасы ароматтылығын сақтайтын реакция түрін таңдаңыз.",
+      "options": [
+        "Гидролиз",
+        "Иондық диссоциация",
+        "Сақина толық үзіліп кететін қосылу",
+        "Орынбасу"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "3",
+        "page": 12,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-bromine-table",
+      "familyId": "chem-11-arene-bromine-table",
+      "topic": "13",
+      "objective": "Бензол мен оның гомологтарының химиялық қасиеттері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "2-кестеде циклогексеннің бром суын оңай түссіздендіруі мен бензолдың әдеттегі жағдайда бұлай істемеуі неге байланысты?",
+      "options": [
+        "Бензолдың сақинасы негіздік",
+        "Бензолда көміртек жоқ",
+        "Циклогексен иондық зат",
+        "Бензолдың делокалданған жүйесін бұзу энергетикалық тиімсіз"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "3",
+        "page": 12,
+        "url": "https://mektep.kz/6e01",
+        "figure": "2-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-methyl-oxidation-group",
+      "familyId": "chem-11-arene-methyl-oxidation-group",
+      "topic": "13",
+      "objective": "Бензол мен оның гомологтарының химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Толуолдың бүйір тізбегі толық тотыққанда сақинамен байланысқан қандай топ алынады?",
+      "options": [
+        "–O–O–",
+        "–COOH",
+        "–CH₃",
+        "–NH₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "3",
+        "page": 14,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-methyl-directing",
+      "familyId": "chem-11-arene-methyl-directing",
+      "topic": "13",
+      "objective": "Бензол мен оның гомологтарының химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Толуол сақинасына екінші орынбасар енгенде метил тобы әдетте қай орындарға бағыттайды?",
+      "options": [
+        "Тек өз орнына",
+        "Тек мета",
+        "Барлық орындар әрқашан тең",
+        "Орто және пара"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "3",
+        "page": 15,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-hydrogenation-stoich",
+      "familyId": "chem-11-arene-hydrogenation-stoich",
+      "topic": "13",
+      "objective": "Бензол мен оның гомологтарының химиялық қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,40 моль бензол цикло­гексанға дейін толық гидрленді. Сутек шығыны неше моль?",
+      "options": [
+        "2,40 моль",
+        "1,20 моль",
+        "0,40 моль",
+        "0,80 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "3",
+        "page": 13,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arene-equilibrium-physical-solubility",
+      "familyId": "chem-11-arene-equilibrium-physical-solubility",
+      "topic": "13",
+      "objective": "Бензол мен оның гомологтарының химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Бензол мен су араласқанда екі қабат түзіледі. Бензолдың үстінде болуын қай екі қасиет бірге түсіндіреді?",
+      "options": [
+        "Суда аз еруі және судан жеңіл болуы",
+        "Иондарға ыдырауы және төмен қайнауы",
+        "Суда шексіз еруі және жоғары тығыздығы",
+        "Тек түссіз болуы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "3",
+        "page": 11,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-aldehyde-carbonyl-end",
+      "familyId": "chem-11-aldehyde-carbonyl-end",
+      "topic": "14",
+      "objective": "Карбонилді қосылыстардың құрылысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Ашық тізбекті альдегидте карбонил көміртегіне қандай бөлшек міндетті түрде жалғанған?",
+      "options": [
+        "Сутек атомы",
+        "Екі метил тобы",
+        "Екі карбоксил тобы",
+        "Хлорид ионы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "4",
+        "page": 19,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ketone-carbonyl-substitution",
+      "familyId": "chem-11-ketone-carbonyl-substitution",
+      "topic": "14",
+      "objective": "Карбонилді қосылыстардың құрылысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Кетонның карбонил көміртегіне тікелей не жалғанған?",
+      "options": [
+        "Сутек пен гидроксил",
+        "Екі оттек атомы",
+        "Екі көмірсутек радикалы",
+        "Екі галоген атомы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "4",
+        "page": 19,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbonyl-carbon-electrophilicity",
+      "familyId": "chem-11-carbonyl-carbon-electrophilicity",
+      "topic": "14",
+      "objective": "Карбонилді қосылыстардың құрылысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "C=O байланысында нуклеофиль шабуылдайтын орталық қайсы?",
+      "options": [
+        "Бейтарап молекуланың ешбір атомы",
+        "Ішінара оң зарядты оттек",
+        "Кез келген сутек бірдей",
+        "Ішінара оң зарядты көміртек"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "4",
+        "page": 20,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbonyl-model-methyl-addition",
+      "familyId": "chem-11-carbonyl-model-methyl-addition",
+      "topic": "14",
+      "objective": "Карбонилді қосылыстардың құрылысы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "5-суретте метаналь мен этаналь модельдерін салыстырыңыз. Этанальда карбонил көміртегінің бір H атомы орнына не жалғанған?",
+      "options": [
+        "Гидроксил тобы",
+        "Этил тобы",
+        "Оттек молекуласы",
+        "Метил тобы"
+      ],
+      "mediaId": "chem-media-g11-ethanal",
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "4",
+        "page": 19,
+        "url": "https://mektep.kz/6e01",
+        "figure": "5-сурет, ә",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-propanal-propanone-class-isomers",
+      "familyId": "chem-11-propanal-propanone-class-isomers",
+      "topic": "14",
+      "objective": "Карбонилді қосылыстардың құрылысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Пропаналь мен пропанон арасында қандай изомерия бар?",
+      "options": [
+        "Классаралық",
+        "Изомерия жоқ, екеуі бірдей",
+        "Позициялық қана",
+        "Тек айналу конформерлері"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "4",
+        "page": 21,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbonyl-methylene-formula-mass",
+      "familyId": "chem-11-carbonyl-methylene-formula-mass",
+      "topic": "14",
+      "objective": "Карбонилді қосылыстардың құрылысы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Метанальдың CH₂O формуласы бойынша молярлық массасын есептеңіз. C=12, H=1, O=16.",
+      "options": [
+        "28 г/моль",
+        "32 г/моль",
+        "42 г/моль",
+        "30 г/моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "4",
+        "page": 19,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ethanol-product-oxidation-stage",
+      "familyId": "chem-11-ethanol-product-oxidation-stage",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондарды алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Этанол толық емес тотыққанда алдымен қандай альдегид түзіледі?",
+      "options": [
+        "Метаналь",
+        "Метиламин",
+        "Ацетон",
+        "Этаналь"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "5",
+        "page": 24,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-secondary-oxidation-carbonyl",
+      "familyId": "chem-11-secondary-oxidation-carbonyl",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондарды алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Пропан-2-олды карбонилді өнімге дейін тотықтырғанда не түзіледі?",
+      "options": [
+        "Пропанон",
+        "Пропаналь",
+        "Пропион қышқылы міндетті түрде",
+        "Метаналь"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "5",
+        "page": 24,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-oxidation-carbon-skeleton-selection",
+      "familyId": "chem-11-oxidation-carbon-skeleton-selection",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондарды алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Көміртек қаңқасын сақтап бутаналь алу моделіне қандай бастапқы спирт сай келеді?",
+      "options": [
+        "Бутан-1-ол",
+        "Этанол",
+        "Бутан-2-ол",
+        "Пропан-1-ол"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "5",
+        "page": 24,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbonyl-dehydrogenation-byproduct",
+      "familyId": "chem-11-carbonyl-dehydrogenation-byproduct",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондарды алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Спирттің карбонилді қосылысқа дегидрленуінің теориялық сызбасында қандай шағын молекула бөлінеді?",
+      "options": [
+        "O₂",
+        "H₂",
+        "CO₂",
+        "N₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "5",
+        "page": 25,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ethanol-to-ethanal-theory-mass",
+      "familyId": "chem-11-ethanol-to-ethanal-theory-mass",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондарды алу. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,30 моль этанолдан 1:1 қатынаспен этаналь алынады. M=44 г/моль. Теориялық масса қанша?",
+      "options": [
+        "6,6 г",
+        "15,0 г",
+        "26,4 г",
+        "13,2 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "5",
+        "page": 24,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-structural-branch-aldehyde-note",
+      "familyId": "chem-11-structural-branch-aldehyde-note",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондарды алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Неліктен этанол мен пропан-2-олдың тотығу өнімдері әртүрлі класқа жатады?",
+      "options": [
+        "Гидроксил орналасқан көміртек біріншісінде шеткі, екіншісінде ортаңғы",
+        "Тотығу тек тізбектегі көміртек санын арттырады",
+        "Пропан-2-ол тұз кристалы",
+        "Біреуінің құрамында оттек жоқ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "5",
+        "page": 24,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-aldehyde-oxidized-acid",
+      "familyId": "chem-11-aldehyde-oxidized-acid",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондардың тотығу, нуклеофильді қосылу реакциялары. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Бірдей көміртек қаңқасы сақталса этаналь тотығуының өнімі қандай?",
+      "options": [
+        "Этиламин",
+        "Этанол",
+        "Этен",
+        "Этан қышқылы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "6",
+        "page": 26,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-silver-mirror-metal",
+      "familyId": "chem-11-silver-mirror-metal",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондардың тотығу, нуклеофильді қосылу реакциялары. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Күміс айна реакциясында бетті жабатын зат қайсы?",
+      "options": [
+        "AgCl тұнбасы",
+        "Қатты NaOH",
+        "Металл Cu",
+        "Металл Ag"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "6",
+        "page": 27,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-tollens-ethanal-acetone",
+      "familyId": "chem-11-tollens-ethanal-acetone",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондардың тотығу, нуклеофильді қосылу реакциялары. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Этаналь мен пропанонды қай бақылау сенімді ажыратады?",
+      "options": [
+        "Екеуінде де карбонил бар екені",
+        "Екеуінің де сұйық екені",
+        "Екеуі де бірдей жағдайда бірдей күміс қабат береді",
+        "Бірдей Толленс сынағында этанальда күміс қабат түзіледі, пропанонда түзілмейді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "6",
+        "page": 27,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbonyl-addition-bond-order",
+      "familyId": "chem-11-carbonyl-addition-bond-order",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондардың тотығу, нуклеофильді қосылу реакциялары. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Нуклеофильдің карбонилге қосылуының алғашқы нәтижесінде C=O байланысының еселігі қалай өзгереді?",
+      "options": [
+        "Төмендеп, C–O дара байланысы қалады",
+        "Қос байланыс сол күйінде сақталады",
+        "Тек O атомының ядросы өзгереді",
+        "Үш еселікке дейін артады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "6",
+        "page": 28,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-silver-deposit-from-ethanal",
+      "familyId": "chem-11-silver-deposit-from-ethanal",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондардың тотығу, нуклеофильді қосылу реакциялары. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,050 моль этаналь тотыққанда әр моліне 2 моль Ag бөлінеді. M(Ag)=108 г/моль. Күміс массасы қанша?",
+      "options": [
+        "10,8 г",
+        "21,6 г",
+        "5,4 г",
+        "2,7 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "6",
+        "page": 27,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-silver-test-electron-transfer",
+      "familyId": "chem-11-silver-test-electron-transfer",
+      "topic": "14",
+      "objective": "Альдегидтер мен кетондардың тотығу, нуклеофильді қосылу реакциялары. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Күміс айна түзілуінде альдегид пен күміс ионының рөлі қандай?",
+      "options": [
+        "Екеуі де тотықсыздандырғыш",
+        "Ag⁺ тек өршіткі",
+        "Альдегид тотықсыздандырғыш, Ag⁺ тотықтырғыш",
+        "Альдегид тотықтырғыш, Ag⁺ тотықсыздандырғыш"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "6",
+        "page": 27,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-acid-propanoic-carbon-inclusion",
+      "familyId": "chem-11-acid-propanoic-carbon-inclusion",
+      "topic": "14",
+      "objective": "Карбон қышқылдарының қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Пропан қышқылы атауындағы үш көміртектің ішіне карбоксил көміртегі кіреді ме?",
+      "options": [
+        "Тек тұзында кіреді",
+        "Құрамында бір көміртек қана бар",
+        "Жоқ, ол тек оттекке теңестіріледі",
+        "Иә, карбоксил көміртегі де есептеледі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "7",
+        "page": 30,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carboxylic-acid-base-product",
+      "familyId": "chem-11-carboxylic-acid-base-product",
+      "topic": "14",
+      "objective": "Карбон қышқылдарының қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Сірке қышқылы мен NaOH реакциясында суға қоса не түзіледі?",
+      "options": [
+        "Натрий гидриді",
+        "Этанол",
+        "Натрий ацетаты",
+        "Этил ацетаты"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "7",
+        "page": 31,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ethanoic-ionization-equilibrium",
+      "familyId": "chem-11-ethanoic-ionization-equilibrium",
+      "topic": "14",
+      "objective": "Карбон қышқылдарының қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сулы сірке қышқылын күшті қышқылдан қандай диссоциация сипаттамасы ажыратады?",
+      "options": [
+        "Барлық молекула толық иондалады",
+        "Молекулалардың елеулі бөлігі ионданбай қалады",
+        "Ерітіндіде молекула мен ион болмайды",
+        "Қышқыл гидроксид ионын ғана бөледі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "7",
+        "page": 31,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-acid-table-boiling-trend",
+      "familyId": "chem-11-acid-table-boiling-trend",
+      "topic": "14",
+      "objective": "Карбон қышқылдарының қасиеттері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "4-кестедегі гомологтардың салыстырмалы жоғары қайнауын қай молекулааралық тартылыс түсіндіреді?",
+      "options": [
+        "Ковалентті тордың міндетті түрде түзілуі",
+        "Көміртек ядроларының бірігуі",
+        "Карбоксил топтары арасындағы сутектік байланыс",
+        "Бос металл иондары"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "7",
+        "page": 31,
+        "url": "https://mektep.kz/6e01",
+        "figure": "4-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ethanoic-carbonate-molar-ratio",
+      "familyId": "chem-11-ethanoic-carbonate-molar-ratio",
+      "topic": "14",
+      "objective": "Карбон қышқылдарының қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,18 моль монокарбон қышқылы артық карбонатпен әрекеттеседі. Екі қышқылға бір CO₂ сәйкес. Қанша моль CO₂ түзіледі?",
+      "options": [
+        "0,36 моль",
+        "0,27 моль",
+        "0,18 моль",
+        "0,09 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "7",
+        "page": 32,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carboxyl-ester-oxygen-origin",
+      "familyId": "chem-11-carboxyl-ester-oxygen-origin",
+      "topic": "14",
+      "objective": "Карбон қышқылдарының қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Этерификацияда күрделі эфирдің R′–O бөлігі қай реагенттен алынады?",
+      "options": [
+        "Тұздың металл катионынан",
+        "Тек қышқылдың карбонил тобынан",
+        "Спирттен",
+        "Судан"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "7",
+        "page": 32,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ester-carbonyl-alkoxy",
+      "familyId": "chem-11-ester-carbonyl-alkoxy",
+      "topic": "14",
+      "objective": "Күрделі эфирлер және сабын. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Карбон қышқылының күрделі эфирінде қандай топ бар?",
+      "options": [
+        "–C(=O)–O–",
+        "–NH–NH–",
+        "–C≡N",
+        "–OH жалғыз"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "8",
+        "page": 36,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ethyl-propanoate-precursors",
+      "familyId": "chem-11-ethyl-propanoate-precursors",
+      "topic": "14",
+      "objective": "Күрделі эфирлер және сабын. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Этил пропаноаты қандай қышқыл мен спирттен құралады?",
+      "options": [
+        "Пропан қышқылы және этанол",
+        "Этан қышқылы және метанол",
+        "Этан қышқылы және пропанол",
+        "Метан қышқылы және этанол"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "8",
+        "page": 36,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ester-water-equilibrium",
+      "familyId": "chem-11-ester-water-equilibrium",
+      "topic": "14",
+      "objective": "Күрделі эфирлер және сабын. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қайтымды этерификацияда суды бөліп алу нәтижені қай бағытқа ығыстырады?",
+      "options": [
+        "Жүйені тұзға айналдырады",
+        "Екі бағытты бірдей тоқтатады",
+        "Спирт пен қышқылдың түзілуіне ғана",
+        "Эфир түзілуіне"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "8",
+        "page": 37,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-soap-head-tail-oil",
+      "familyId": "chem-11-soap-head-tail-oil",
+      "topic": "14",
+      "objective": "Күрделі эфирлер және сабын. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Сабын ионының судағы май тамшысына бағытталуын сипаттаңыз.",
+      "options": [
+        "Көмірсутек құйрығы майға, иондық басы суға бағытталады",
+        "Екі ұшы да судан қашады",
+        "Екі ұшы да тек ауаға бағытталады",
+        "Иондық бас майдың ортасына ғана енеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "8",
+        "page": 38,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-soap-hard-water-calcium",
+      "familyId": "chem-11-soap-hard-water-calcium",
+      "topic": "14",
+      "objective": "Күрделі эфирлер және сабын. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Ca²⁺-ке бай суда сабын неге азырақ көбік береді?",
+      "options": [
+        "Су құрамында оттек жоқ",
+        "Кальцийдің нашар еритін май қышқылы тұздары түзіледі",
+        "Сабын көмірсутек газына түгел ауысады",
+        "Ca²⁺ суды толық буға айналдырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "8",
+        "page": 38,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ester-formed-water-mass",
+      "familyId": "chem-11-ester-formed-water-mass",
+      "topic": "14",
+      "objective": "Күрделі эфирлер және сабын. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,20 моль күрделі эфир түзілгенде су 1:1 қатынаспен бөлінеді. M(H₂O)=18 г/моль. Су массасы қанша?",
+      "options": [
+        "7,2 г",
+        "3,6 г",
+        "18,0 г",
+        "1,8 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "8",
+        "page": 37,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fat-glycerol-backbone",
+      "familyId": "chem-11-fat-glycerol-backbone",
+      "topic": "14",
+      "objective": "Майлар. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Майдың күрделі эфирлік қаңқасы қай көпатомды спирттен тұрады?",
+      "options": [
+        "Этанол",
+        "Глицерин",
+        "Метанол",
+        "Этиленгликоль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "9",
+        "page": 40,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fat-oil-model-kink",
+      "familyId": "chem-11-fat-oil-model-kink",
+      "topic": "14",
+      "objective": "Майлар. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "11-суретте сұйық және қатты майлар көрсетілген. Сұйық майдағы қанықпаған тізбектердің тығыз жиналуына қандай құрылымдық белгі кедергі?",
+      "options": [
+        "Бірдей ұзын түзу тізбектер",
+        "Тізбектің молекулалық зарядын толық жоғалтуы",
+        "Цис қос байланыс маңындағы иілу",
+        "Қанықпаған бөлікте көміртектің жоқтығы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "9",
+        "page": 41,
+        "url": "https://mektep.kz/6e01",
+        "figure": "11-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fat-hydrogenation-target",
+      "familyId": "chem-11-fat-hydrogenation-target",
+      "topic": "14",
+      "objective": "Майлар. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Өсімдік майын гидрлеудің химиялық нысанасы қандай байланыс?",
+      "options": [
+        "Май қышқылы қалдығындағы C=C",
+        "Глицериннің барлық C–C байланысы",
+        "Екі молекулада бөгде металл жоқ",
+        "Судағы O–H"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "9",
+        "page": 42,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fat-hardness-hydrogenation",
+      "familyId": "chem-11-fat-hardness-hydrogenation",
+      "topic": "14",
+      "objective": "Майлар. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қос байланыстары азайған майды сол температурада салыстырғанда қандай өзгеріс күтіледі?",
+      "options": [
+        "Әрқашан газ болады",
+        "Сақиналы бензол түзіледі",
+        "Тығыз жиналу жеңілдеп, қатты күйге бейімділігі артады",
+        "Гидролиз арқылы тек глюкозаға айналады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "9",
+        "page": 42,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fat-one-triglyceride-basic-count",
+      "familyId": "chem-11-fat-one-triglyceride-basic-count",
+      "topic": "14",
+      "objective": "Майлар. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бір моль триацилглицерид толық сабынданғанда неше моль карбон қышқылының тұзы түзіледі?",
+      "options": [
+        "6 моль",
+        "3 моль",
+        "1 моль",
+        "2 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "9",
+        "page": 43,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fat-mass-balance-water-symbol",
+      "familyId": "chem-11-fat-mass-balance-water-symbol",
+      "topic": "14",
+      "objective": "Майлар. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Глицеринді үш карбон қышқылымен толық эфирлеу моделінде бір моль май түзіледі. Қоса бөлінетін судың массасы қандай, M=18 г/моль?",
+      "options": [
+        "18 г",
+        "72 г",
+        "54 г",
+        "36 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "9",
+        "page": 43,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-secondary-definition-example",
+      "familyId": "chem-11-amine-secondary-definition-example",
+      "topic": "16",
+      "objective": "Аминдердің жіктелуі мен номенклатурасы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Азотқа екі метил және бір H жалғанған амин қандай класқа жатады?",
+      "options": [
+        "Үшіншілік амин",
+        "Екіншілік амин",
+        "Төртіншілік аммоний тұзы",
+        "Біріншілік амин"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "10",
+        "page": 49,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-model-methyl-match",
+      "familyId": "chem-11-amine-model-methyl-match",
+      "topic": "16",
+      "objective": "Аминдердің жіктелуі мен номенклатурасы. көрнекілікті талдау.",
+      "type": "match",
+      "level": "B",
+      "prompt": "13-суреттегі модельдерді азоттың айналасындағы көмірсутек қалдықтары бойынша сәйкестендіріңіз.",
+      "options": [
+        "Үш метил",
+        "Төрт метил",
+        "Екі метил",
+        "Бір метил"
+      ],
+      "rows": [
+        "Метиламин",
+        "Триметиламин"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "10",
+        "page": 50,
+        "url": "https://mektep.kz/6e01",
+        "figure": "13-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-free-pair-structure",
+      "familyId": "chem-11-amine-free-pair-structure",
+      "topic": "16",
+      "objective": "Аминдердің жіктелуі мен номенклатурасы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бейтарап қарапайым аминнің N атомында негіздікке жауап беретін не бар?",
+      "options": [
+        "Еркін O₂ молекуласы",
+        "Әрқашан төрт дара ковалентті байланыс",
+        "Нейтрон түспейтін ядро",
+        "Бөлінбеген электрон жұбы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "10",
+        "page": 49,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-propan-2-name",
+      "familyId": "chem-11-amine-propan-2-name",
+      "topic": "16",
+      "objective": "Аминдердің жіктелуі мен номенклатурасы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "CH₃–CH(NH₂)–CH₃ құрылымының IUPAC атауын таңдаңыз.",
+      "options": [
+        "Пропан-1-амин",
+        "Пропан-2-амин",
+        "Диметиламин",
+        "Пропанамид"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "10",
+        "page": 50,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-isomer-propyl-ethyl",
+      "familyId": "chem-11-amine-isomer-propyl-ethyl",
+      "topic": "16",
+      "objective": "Аминдердің жіктелуі мен номенклатурасы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Пропан-1-амин мен этилметиламинды қай белгі ажыратады?",
+      "options": [
+        "Бірінде азот элементі мүлдем жоқ",
+        "Азотқа тікелей жалғанған көмірсутек топтарының саны",
+        "Жалпы C атомдарының саны",
+        "Жалпы молярлық массасы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "10",
+        "page": 50,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-molar-mass-trimethyl",
+      "familyId": "chem-11-amine-molar-mass-trimethyl",
+      "topic": "16",
+      "objective": "Аминдердің жіктелуі мен номенклатурасы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Триметиламиннің C₃H₉N молярлық массасын табыңыз. C=12, H=1, N=14.",
+      "options": [
+        "73 г/моль",
+        "45 г/моль",
+        "60 г/моль",
+        "59 г/моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "10",
+        "page": 51,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-methylamine-protonated-form",
+      "familyId": "chem-11-methylamine-protonated-form",
+      "topic": "16",
+      "objective": "Аминдердің алынуы және қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "CH₃NH₂ протон қабылдағанда қандай бөлшек түзіледі?",
+      "options": [
+        "CH₃NH₃⁺",
+        "CH₃NO₂",
+        "NH₂Cl",
+        "CH₃NH⁻"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "11",
+        "page": 53,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-water-base-sign",
+      "familyId": "chem-11-amine-water-base-sign",
+      "topic": "16",
+      "objective": "Аминдердің алынуы және қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Метиламиннің сулы ерітіндісі қызыл лакмусқа қалай әсер етеді?",
+      "options": [
+        "Нейтрал ерітінді болғандықтан өзгерпейді",
+        "Көк түске ауыстырады",
+        "Түссіздендіреді",
+        "Қызылын қоюлатады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "11",
+        "page": 53,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-aniline-vs-methylamine-lone-pair",
+      "familyId": "chem-11-aniline-vs-methylamine-lone-pair",
+      "topic": "16",
+      "objective": "Аминдердің алынуы және қасиеттері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "C",
+      "prompt": "5-кестедегі аминдерден анилиннің метиламинге қарағанда әлсіз негіз болуын не түсіндіреді?",
+      "options": [
+        "Анилинде азот жоқ",
+        "Анилиннің азот жұбы сақинамен делокалданады",
+        "Анилинде бос жеке сілті ионы бар",
+        "Метиламин бензол сақинасымен қабысады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "11",
+        "page": 54,
+        "url": "https://mektep.kz/6e01",
+        "figure": "5-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitro-reduction-organic-role",
+      "familyId": "chem-11-nitro-reduction-organic-role",
+      "topic": "16",
+      "objective": "Аминдердің алынуы және қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Нитротоптың амин тобына айналуы қай түрленуге жатады?",
+      "options": [
+        "Тотықсыздану",
+        "Қышқылдық диссоциация",
+        "Гидролиз",
+        "Полимерлену"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "11",
+        "page": 52,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-one-proton-equivalent",
+      "familyId": "chem-11-amine-one-proton-equivalent",
+      "topic": "16",
+      "objective": "Аминдердің алынуы және қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,125 моль бір азотты амин толық протонданғанда қанша моль H⁺ жұмсалады?",
+      "options": [
+        "0,0625 моль",
+        "1,000 моль",
+        "0,125 моль",
+        "0,250 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "11",
+        "page": 53,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amine-basic-evidence-multiple",
+      "familyId": "chem-11-amine-basic-evidence-multiple",
+      "topic": "16",
+      "objective": "Аминдердің алынуы және қасиеттері. бірнеше белгіні талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Аминнің негіздік қасиетінің екі белгісін таңдаңыз.",
+      "options": [
+        "Молекуласында азот болмайды",
+        "Суда OH⁻ мөлшерін арттыра алады",
+        "Aлкил тобын оттекке айналдырады",
+        "Тек балқымада қышқыл болады",
+        "Әрқашан екі протон береді",
+        "Қышқылмен аммоний тектес тұз түзеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "11",
+        "page": 53,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alpha-amino-carbon-position",
+      "familyId": "chem-11-alpha-amino-carbon-position",
+      "topic": "16",
+      "objective": "Аминқышқылдары, құрамы, құрылысы, биологиялық рөлі. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "α-Аминқышқылында NH₂ қай көміртекке жалғанады?",
+      "options": [
+        "Карбоксил оттегіне",
+        "Азоттың өзіне",
+        "Карбоксил көміртегіне көршілес көміртекке",
+        "Ең қашық көміртекке міндетті түрде"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "12",
+        "page": 55,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amino-acid-side-chain-difference",
+      "familyId": "chem-11-amino-acid-side-chain-difference",
+      "topic": "16",
+      "objective": "Аминқышқылдары, құрамы, құрылысы, биологиялық рөлі. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "6-кестедегі глицин мен аланиннің негізгі айырмашылығы қандай?",
+      "options": [
+        "Аланинде амин тобы жоқ",
+        "Глицинде карбоксил тобы жоқ",
+        "Екеуінің бүйір тобы бірдей",
+        "Аланиннің α-көміртегінде CH₃ бүйір тобы бар"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "12",
+        "page": 55,
+        "url": "https://mektep.kz/6e01",
+        "figure": "6-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glycine-model-shared-carbons",
+      "familyId": "chem-11-glycine-model-shared-carbons",
+      "topic": "16",
+      "objective": "Аминқышқылдары, құрамы, құрылысы, биологиялық рөлі. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Модельде көк шар азотты, қызыл шарлар оттекті білдіреді. Азотқа жалғанған қара шар карбоксил көміртегіне қалай қатысты?",
+      "options": [
+        "Оттекпен ғана байланысқан",
+        "Карбоксил көміртегінің орнына тұр",
+        "Екі көміртек арқылы бөлек",
+        "Тікелей көрші"
+      ],
+      "mediaId": "chem-media-g11-glycine",
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "12",
+        "page": 55,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glycine-why-achiral",
+      "familyId": "chem-11-glycine-why-achiral",
+      "topic": "16",
+      "objective": "Аминқышқылдары, құрамы, құрылысы, биологиялық рөлі. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Глициннің α-көміртегі неге хирал емес?",
+      "options": [
+        "Ол карбоксил көміртегінің өзі",
+        "Оған екі бірдей H жалғанған",
+        "Азоттағы бос жұп хиралдықты жояды",
+        "Оған төрт түрлі топ жалғанған"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "12",
+        "page": 56,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-essential-amino-diet",
+      "familyId": "chem-11-essential-amino-diet",
+      "topic": "16",
+      "objective": "Аминқышқылдары, құрамы, құрылысы, биологиялық рөлі. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Алмастырылмайтын аминқышқылдары неліктен тағамнан түсуге тиіс?",
+      "options": [
+        "Олар пептид түзе алмайтындықтан",
+        "Ағза оларды қажетті мөлшерде өзі синтездей алмайды",
+        "Тағамда тек N₂ молекулалары бар",
+        "Олар көмірсуларға жататындықтан"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "12",
+        "page": 57,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alanine-extra-mass-over-glycine",
+      "familyId": "chem-11-alanine-extra-mass-over-glycine",
+      "topic": "16",
+      "objective": "Аминқышқылдары, құрамы, құрылысы, биологиялық рөлі. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Аланиннің құрамы глициннен бір CH₂ буынына артық. Қайсысы неше г/моль ауыр? Сандық айырманы ғана таңдаңыз.",
+      "options": [
+        "16 г/моль",
+        "14 г/моль",
+        "12 г/моль",
+        "15 г/моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "12",
+        "page": 55,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glycine-zwitterion-signs",
+      "familyId": "chem-11-glycine-zwitterion-signs",
+      "topic": "16",
+      "objective": "Аминқышқылдарының алынуы және қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Глициннің цвиттер-ионы қай жазуға сәйкес?",
+      "options": [
+        "⁺H₃N–CH₂–COO⁻",
+        "H₂N–CH₂–CH₃",
+        "⁺H₃N–CH₂–COOH",
+        "H₂N–CH₂–COO⁻"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "13",
+        "page": 59,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amino-acid-pH-form-pair",
+      "familyId": "chem-11-amino-acid-pH-form-pair",
+      "topic": "16",
+      "objective": "Аминқышқылдарының алынуы және қасиеттері. салыстыру.",
+      "type": "match",
+      "level": "B",
+      "prompt": "Глициннің ортасы мен басым заряд таңбасын сәйкестендіріңіз.",
+      "options": [
+        "Теріс",
+        "Әрқашан нөл",
+        "Оң",
+        "Әр бөлшекте +2"
+      ],
+      "rows": [
+        "Күшті қышқыл орта",
+        "Күшті сілтілік орта"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "13",
+        "page": 59,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glycine-acid-base-roles",
+      "familyId": "chem-11-glycine-acid-base-roles",
+      "topic": "16",
+      "objective": "Аминқышқылдарының алынуы және қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Аминқышқылының Brønsted мағынасында екідайлы болуы неліктен?",
+      "options": [
+        "Екі топ та тек протон береді",
+        "Амин тобы протон қабылдайды, карбоксил тобы протон береді",
+        "Протонды алмастыратын орны жоқ",
+        "Екі топ та тек протон қабылдайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "13",
+        "page": 59,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amino-hydrolysis-monomer-origins",
+      "familyId": "chem-11-amino-hydrolysis-monomer-origins",
+      "topic": "16",
+      "objective": "Аминқышқылдарының алынуы және қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Нәруызды толық гидролиздегенде аминқышқылдары неге алынады?",
+      "options": [
+        "Су пептидтік байланыстарды үзеді",
+        "Ағзадағы барлық көміртек атомы CO₂ болады",
+        "Азот атомдарының саны өзгереді",
+        "Су аминқышқылдарын көмірсуларға айналдырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "13",
+        "page": 58,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glycine-alkali-mass",
+      "familyId": "chem-11-glycine-alkali-mass",
+      "topic": "16",
+      "objective": "Аминқышқылдарының алынуы және қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,150 моль глициннің COOH тобын бір мольге бір моль қатынасымен бейтараптандыруға NaOH массасы қанша? M(NaOH)=40 г/моль.",
+      "options": [
+        "3,0 г",
+        "6,0 г",
+        "12,0 г",
+        "4,0 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "13",
+        "page": 59,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glycine-isoelectric-mobility",
+      "familyId": "chem-11-glycine-isoelectric-mobility",
+      "topic": "16",
+      "objective": "Аминқышқылдарының алынуы және қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Глициннің жалпы заряды нөл болатын ортада оның электр өрісіндегі таза миграциясы қалай өзгереді?",
+      "options": [
+        "Нөлге жуық болады",
+        "Молекула заряды +2 болады",
+        "Катодқа өте жылдам кетеді",
+        "Анодқа өте жылдам кетеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "13",
+        "page": 59,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-peptide-condensation-removes-water",
+      "familyId": "chem-11-peptide-condensation-removes-water",
+      "topic": "16",
+      "objective": "Пептидтік байланыс. Нәруыздың түзілуі. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Екі аминқышқылы пептидтік байланыс түзгенде қандай молекула бөлінеді?",
+      "options": [
+        "N₂",
+        "CO₂",
+        "H₂O",
+        "H₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "14",
+        "page": 60,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-gly-ala-order-distinction",
+      "familyId": "chem-11-gly-ala-order-distinction",
+      "topic": "16",
+      "objective": "Пептидтік байланыс. Нәруыздың түзілуі. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Gly–Ala мен Ala–Gly құрамында сол екі қалдық бар. Олардың неліктен құрылымы әртүрлі?",
+      "options": [
+        "Екі заттың элементтік құрамы міндетті түрде әртүрлі",
+        "Бірінде пептидтік байланыс мүлдем жоқ",
+        "Аминдік және карбоксилдік ұштардағы қалдықтар ауысқан",
+        "Екеуі де бір молекуланы әртүрлі оқиды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "14",
+        "page": 61,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-peptide-nterminal-residue",
+      "familyId": "chem-11-peptide-nterminal-residue",
+      "topic": "16",
+      "objective": "Пептидтік байланыс. Нәруыздың түзілуі. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Gly–Ala–Ser тізбегі N→C бағытында жазылған. Бос аминдік ұшта қай қалдық бар?",
+      "options": [
+        "Ser",
+        "Gly",
+        "Үшеуі де",
+        "Ala"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "14",
+        "page": 61,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-linear-octapeptide-bonds",
+      "familyId": "chem-11-linear-octapeptide-bonds",
+      "topic": "16",
+      "objective": "Пептидтік байланыс. Нәруыздың түзілуі. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сызықтық сегізқалдықты пептидте көршілес қалдықтарды жалғайтын неше пептидтік байланыс бар?",
+      "options": [
+        "7",
+        "9",
+        "6",
+        "8"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "14",
+        "page": 60,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-peptide-hydrolysis-mass-water-account",
+      "familyId": "chem-11-peptide-hydrolysis-mass-water-account",
+      "topic": "16",
+      "objective": "Пептидтік байланыс. Нәруыздың түзілуі. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Құрамындағы барлық бос аминқышқылдарының молярлық массаларының қосындысы 300 г/моль. Сызықтық тетрапептид массасын табыңыз, M(H₂O)=18 г/моль.",
+      "options": [
+        "282 г/моль",
+        "228 г/моль",
+        "354 г/моль",
+        "246 г/моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "14",
+        "page": 60,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-protein-table-primary-interpret",
+      "familyId": "chem-11-protein-table-primary-interpret",
+      "topic": "16",
+      "objective": "Пептидтік байланыс. Нәруыздың түзілуі. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "8-кестедегі жазбаларды оқығанда аминқышқылдарының ретін жеткізу үшін не міндетті?",
+      "options": [
+        "Атауларды әліпби ретімен сұрыптау",
+        "Тек аминқышқылдарының жалпы массасын көрсету",
+        "Қалдықтарды N ұшынан C ұшына қарай кезекпен беру",
+        "Соңғы қалдықты кез келген орынға жылжыту"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "14",
+        "page": 62,
+        "url": "https://mektep.kz/6e01",
+        "figure": "8-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-mono-class",
+      "familyId": "chem-11-glucose-mono-class",
+      "topic": "15",
+      "objective": "Моносахаридтер. Глюкоза. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Глюкоза қай көмірсу тобына жатады?",
+      "options": [
+        "Полисахарид",
+        "Дисахарид",
+        "Моносахарид",
+        "Липид"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "15",
+        "page": 67,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-pentose-vs-hexose-number",
+      "familyId": "chem-11-pentose-vs-hexose-number",
+      "topic": "15",
+      "objective": "Моносахаридтер. Глюкоза. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Рибозаны пентоза, ал глюкозаны гексоза деудің себебі қандай?",
+      "options": [
+        "Біреуінде көміртек жоқ",
+        "Біріншісінде 5, екіншісінде 6 көміртек бар",
+        "Құрылымдарында 5 және 6 карбоксил бар",
+        "Біріншісінде 5, екіншісінде 6 азот бар"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "15",
+        "page": 67,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-model-chain-aldose",
+      "familyId": "chem-11-glucose-model-chain-aldose",
+      "topic": "15",
+      "objective": "Моносахаридтер. Глюкоза. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "15-суреттегі ашық тізбекті глюкоза моделінде карбонил көміртегі қайда орналасқан?",
+      "options": [
+        "Дәл үшінші атомда",
+        "Екі тізбектің ортасында",
+        "Тізбектің бір ұшында",
+        "Тізбектен тыс бөлек ион күйінде"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "15",
+        "page": 68,
+        "url": "https://mektep.kz/6e01",
+        "figure": "15-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-anomer-anomeric-site",
+      "familyId": "chem-11-glucose-anomer-anomeric-site",
+      "topic": "15",
+      "objective": "Моносахаридтер. Глюкоза. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Глюкозаның α және β циклдік формаларын не өзгертеді?",
+      "options": [
+        "Сақинадағы барлық атом саны",
+        "Жалпы молярлық масса",
+        "Аномерлік көміртектегі OH бағыты",
+        "Көміртек саны"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "15",
+        "page": 69,
+        "url": "https://mektep.kz/6e01",
+        "figure": "16-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-hydroxyl-count-open",
+      "familyId": "chem-11-glucose-hydroxyl-count-open",
+      "topic": "15",
+      "objective": "Моносахаридтер. Глюкоза. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Ашық тізбекті глюкозадағы спирттік OH топтарын табыңыз.",
+      "options": [
+        "5",
+        "4",
+        "6",
+        "1"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "15",
+        "page": 68,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-monosaccharide-oxygen-per-carbon-comparison",
+      "familyId": "chem-11-monosaccharide-oxygen-per-carbon-comparison",
+      "topic": "15",
+      "objective": "Моносахаридтер. Глюкоза. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Рибоза C₅H₁₀O₅ мен дезоксирибоза C₅H₁₀O₄ арасында салыстырмалы молекулалық масса айырмасы қанша? O=16.",
+      "options": [
+        "32",
+        "16",
+        "14",
+        "18"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "15",
+        "page": 67,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-copper-room-temperature",
+      "familyId": "chem-11-glucose-copper-room-temperature",
+      "topic": "15",
+      "objective": "Глюкозаның қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Глюкоза Cu(OH)₂-мен қыздырмай әрекеттеседі. Қанық көк түс қандай қасиетке негізделген?",
+      "options": [
+        "Мыс металының дереу бөлінуіне",
+        "Көміртектің ұшып кетуіне",
+        "Глюкозада –COOH тобының болуына",
+        "Бірнеше OH тобының мыс ионымен кешен түзуіне"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "16",
+        "page": 70,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-copper-heat-oxidation",
+      "familyId": "chem-11-glucose-copper-heat-oxidation",
+      "topic": "15",
+      "objective": "Глюкозаның қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сілтілі Cu(II) реагентімен қыздырылғанда қызыл Cu₂O түсуі глюкозаның қандай қасиетін көрсетеді?",
+      "options": [
+        "Қышқылсыз толық инерттілігі",
+        "Тек спирт қышқылмен әрекеттесуі",
+        "Тотықсыздандырғыш",
+        "Тек ионсыз еруі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "16",
+        "page": 70,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-hydrogenation-polyol",
+      "familyId": "chem-11-glucose-hydrogenation-polyol",
+      "topic": "15",
+      "objective": "Глюкозаның қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Глюкозаның альдегид тобы H₂-мен тотықсыздандырылғанда органикалық өнім қай класқа өтеді?",
+      "options": [
+        "Монокарбон қышқылына",
+        "Алканға",
+        "Көпатомды спиртке",
+        "Кетонға"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "16",
+        "page": 70,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-fermentation-carbon-dioxide-ratio",
+      "familyId": "chem-11-glucose-fermentation-carbon-dioxide-ratio",
+      "topic": "15",
+      "objective": "Глюкозаның қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,35 моль глюкоза спирттік ашуға түсті. Бір мольге екі моль CO₂ шығады. CO₂ мөлшері қанша?",
+      "options": [
+        "0,175 моль",
+        "0,35 моль",
+        "0,70 моль",
+        "1,40 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "16",
+        "page": 71,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-fermentation-vs-oxidation",
+      "familyId": "chem-11-glucose-fermentation-vs-oxidation",
+      "topic": "15",
+      "objective": "Глюкозаның қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Глюкоза ашуы мен толық аэробты тотығуын өнім бойынша ажырататын белгі қандай?",
+      "options": [
+        "Екі жағдайда да жалғыз органикалық өнім — сүт қышқылы",
+        "Спирттік ашуда көміртектің бір бөлігі этанолда қалады",
+        "Ашуда барлық көміртек бірден CO₂-ге өтеді",
+        "Аэробты тотығуда міндетті түрде этанол қалады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "16",
+        "page": 71,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-glucose-test-conditions-pair",
+      "familyId": "chem-11-glucose-test-conditions-pair",
+      "topic": "15",
+      "objective": "Глюкозаның қасиеттері. салыстыру.",
+      "type": "match",
+      "level": "B",
+      "prompt": "Глюкозаға мыс(II) реагентімен жасалған шартты салыстырыңыз.",
+      "options": [
+        "Қызыл Cu₂O тұнбасы түседі",
+        "Тек NaCl түзіледі",
+        "Көк кешен түзіледі",
+        "Күміс қабат міндетті түрде шығады"
+      ],
+      "rows": [
+        "Қыздырмай, жаңа Cu(OH)₂ қосылады",
+        "Сілтілі қоспа қыздырылады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "16",
+        "page": 70,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sucrose-two-specific-monomers",
+      "familyId": "chem-11-sucrose-two-specific-monomers",
+      "topic": "15",
+      "objective": "Дисахаридтер. Сахароза. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Сахароза қандай екі моносахарид қалдығынан түзіледі?",
+      "options": [
+        "Глюкоза және глюкоза",
+        "Рибоза және фруктоза",
+        "Глюкоза және фруктоза",
+        "Галактоза және галактоза"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "17",
+        "page": 72,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sucrose-model-ring-sizes",
+      "familyId": "chem-11-sucrose-model-ring-sizes",
+      "topic": "15",
+      "objective": "Дисахаридтер. Сахароза. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "17-суреттегі сахароза сызбасында екі қалдық сақина өлшемі жағынан қалай берілген?",
+      "options": [
+        "Екеуі де алтымүшелі",
+        "Бірі алтымүшелі, бірі бесмүшелі",
+        "Бірі сегізмүшелі, бірі сақинасыз",
+        "Екеуі де үшмүшелі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "17",
+        "page": 72,
+        "url": "https://mektep.kz/6e01",
+        "figure": "17-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sucrose-nonreducing-mechanism",
+      "familyId": "chem-11-sucrose-nonreducing-mechanism",
+      "topic": "15",
+      "objective": "Дисахаридтер. Сахароза. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Сахароза толық гидролизге дейін неліктен тотықсыздандырмайтын қант?",
+      "options": [
+        "Ол тек иондардан тұрады",
+        "Екі сақина бос альдегид береді",
+        "Екі аномерлік орталық та гликозидтік байланысқа қатысқан",
+        "Онда көміртек атомы мүлде жоқ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "17",
+        "page": 73,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sucrose-fructose-mass",
+      "familyId": "chem-11-sucrose-fructose-mass",
+      "topic": "15",
+      "objective": "Дисахаридтер. Сахароза. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,20 моль сахароза түгел гидролизденсе, M(фруктоза)=180 г/моль. Фруктоза массасын табыңыз.",
+      "options": [
+        "18 г",
+        "34 г",
+        "36 г",
+        "72 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "17",
+        "page": 73,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
     }
   ],
   "contexts": [
@@ -17361,6 +20292,312 @@
         "year": 2019,
         "stream": "ЖМБ"
       }
+    },
+    {
+      "id": "chem-term-11-aromatic-delocalization",
+      "name": "Ароматты делокалдану",
+      "definition": "Сақина бойындағы параллель p-орбитальдар қабысқанда π электрондарының бір байланыспен шектелмей таралуы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "1",
+        "page": 6,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-arene-side-chain",
+      "name": "Ареннің бүйір тізбегі",
+      "definition": "Бензол сақинасына жалғанған, сақинаға кірмейтін көмірсутек қалдығы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "2",
+        "page": 8,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-aromatic-electrophilic-substitution",
+      "name": "Ароматты электрофильді орынбасу",
+      "definition": "Ароматты сақинадағы сутек атомының электрофиль қатысуымен басқа орынбасарға ауысуы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Ароматты қосылыстар қатары",
+        "paragraph": "3",
+        "page": 12,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-carbonyl-group",
+      "name": "Карбонил тобы",
+      "definition": "Көміртек пен оттек атомдары қос байланыс арқылы жалғанған >C=O тобы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "4",
+        "page": 19,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-primary-alcohol-oxidation",
+      "name": "Біріншілік спирттің ішінара тотығуы",
+      "definition": "Гидроксил жалғанған шеткі көміртекте карбонил түзілетін, альдегидке әкелетін тотығу.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "5",
+        "page": 24,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-tollens-test",
+      "name": "Күміс айна реакциясы",
+      "definition": "Кейбір альдегидтердің тотығуы кезінде күміс иондарының металл күміске дейін тотықсыздануы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "6",
+        "page": 27,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-carboxylic-acid-homologue",
+      "name": "Карбон қышқылдарының гомологтық қатары",
+      "definition": "Ортақ карбоксил тобы сақталып, көршілес мүшелерінің құрамы –CH₂– айырмашылығымен өзгеретін қатар.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "7",
+        "page": 30,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-saponification-salt",
+      "name": "Сабындану",
+      "definition": "Күрделі эфирдің сілті қатысында гидролизденіп, карбон қышқылы тұзы мен спирт түзуі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "8",
+        "page": 38,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-triacylglycerol",
+      "name": "Триацилглицерид",
+      "definition": "Глицериннің үш гидроксилі май қышқылдарының қалдықтарымен эфирленген молекула.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Карбонилді қосылыстар",
+        "paragraph": "9",
+        "page": 40,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-amine-substitution-order",
+      "name": "Аминнің біріншілік, екіншілік, үшіншілік түрі",
+      "definition": "Азотқа тікелей жалғанған бір, екі немесе үш көмірсутек қалдығына қарай жіктеу.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "10",
+        "page": 49,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-alkylammonium",
+      "name": "Алкиламмоний ионы",
+      "definition": "Алкиламиннің бөлінбеген жұбына протон жалғанғанда түзілетін оң зарядты бөлшек.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "11",
+        "page": 53,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-alpha-amino-acid",
+      "name": "α-Аминқышқылы",
+      "definition": "Амин тобы карбоксил көміртегімен көршілес α-көміртекке жалғанған қосылыс.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "12",
+        "page": 55,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-zwitterion",
+      "name": "Цвиттер-ион",
+      "definition": "Бір бөлшекте оң және теріс зарядталған топтары бар, жалпы заряды нөл бөлшек.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "13",
+        "page": 59,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-peptide-sequence-direction",
+      "name": "Пептид тізбегінің бағыты",
+      "definition": "Тізбекті бос аминдік ұшынан бос карбоксилдік ұшына қарай жазу реті.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Аминдер және аминқышқылдары",
+        "paragraph": "14",
+        "page": 60,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-aldohexose",
+      "name": "Альдогексоза",
+      "definition": "Ашық тізбекті күйінде альдегид тобы бар алты көміртекті моносахарид.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "15",
+        "page": 68,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-reducing-sugar",
+      "name": "Тотықсыздандырғыш қант",
+      "definition": "Тотықтырғыш сынақ реагенттерін тотықсыздандыра алатын, ашық карбонилдік түрі бар немесе оған ауыса алатын қант.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "16",
+        "page": 70,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-sucrose-glycosidic-link",
+      "name": "Сахарозаның гликозидтік байланысы",
+      "definition": "Глюкоза мен фруктозаның аномерлік орталықтарын жалғайтын оттекті байланыс.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "17",
+        "page": 72,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
     }
   ],
   "media": [
@@ -17390,6 +20627,33 @@
       "license": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/",
       "rights": "cleared",
       "path": "media/chemistry/diamond-and-graphite.jpg"
+    },
+    {
+      "id": "chem-media-g11-benzene",
+      "alt": "Алты қара шар бір жазық сақина түзеді. Ақ шарлар оның сыртқы жиегінде, үзік шеңбер ішінде орналасқан.",
+      "url": "https://commons.wikimedia.org/wiki/File:Benzene-3D-balls.png",
+      "author": "Benjah-bmm27",
+      "license": "Public domain",
+      "rights": "cleared",
+      "path": "media/chemistry/grade11/benzene.png"
+    },
+    {
+      "id": "chem-media-g11-ethanal",
+      "alt": "Екі қара шардың біріне қызыл шар екі сызықпен, ақ шар бір сызықпен бекіген.",
+      "url": "https://commons.wikimedia.org/wiki/File:Acetaldehyde-3D-balls.png",
+      "author": "Ben Mills",
+      "license": "Public domain",
+      "rights": "cleared",
+      "path": "media/chemistry/grade11/ethanal.png"
+    },
+    {
+      "id": "chem-media-g11-glycine",
+      "alt": "Шарлы модельде екі қара, бір көк және екі қызыл шар көрінеді. Ақ шарлар сыртында орналасқан.",
+      "url": "https://commons.wikimedia.org/wiki/File:Glycine-3D-balls.png",
+      "author": "Benjah-bmm27",
+      "license": "Public domain",
+      "rights": "cleared",
+      "path": "media/chemistry/grade11/glycine.png"
     }
   ]
 }
