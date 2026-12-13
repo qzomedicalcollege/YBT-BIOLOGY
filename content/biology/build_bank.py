@@ -43,19 +43,19 @@ def audit(questions, solves, date):
     for question in questions:
         question_id = question["id"]
         fingerprint = normalized(question["prompt"]), tuple(
-            sorted(normalized(option) for option in question["options"])
-        )
+            normalized(row) for row in question.get("rows", [])
+        ), question.get("contextId"), question.get("mediaId")
         family = question["familyId"]
         if fingerprint in fingerprints or family in families:
             raise ValueError(f"Қайталанған тапсырма: {question_id}")
         fingerprints.add(fingerprint)
         families.add(family)
         result = solves.get(question_id)
-        if question.pop("hold", None):
-            question["status"] = "review"
-        elif result == question["key"] or (
+        agrees = result == question["key"] or (
             question["type"] == "multi" and result and set(result) == set(question["key"])
-        ):
+        )
+        hold = question.pop("hold", None)
+        if agrees and not hold:
             question["status"] = "ready"
             question["check"] = {
                 "method": "Дерекке сүйеніп, кілтсіз қайта шешу және кілтпен автоматты салыстыру",
@@ -63,14 +63,17 @@ def audit(questions, solves, date):
             }
         else:
             question["status"] = "review"
+            question["reviewReason"] = hold or (
+                "Кілтсіз жауап жоқ" if result is None else "Қайта шешім жазылған кілтке сәйкес емес"
+            )
         question["validation"] = {"schema": "passed", "keylessRescore": (
-            "missing" if result is None else "passed" if question["status"] == "ready" else "review"
+            "missing" if result is None else "passed" if agrees else "mismatch"
         )}
 
 
 def public_copy(batch):
     allowed = ("id", "familyId", "topic", "objective", "source", "type", "level", "prompt",
-               "options", "rows", "contextId", "mediaId", "status", "validation")
+               "options", "rows", "contextId", "mediaId", "status", "validation", "reviewReason")
     return dict(batch, distribution="keyless-public", questions=[
         {field: question[field] for field in allowed if field in question}
         for question in batch["questions"]
@@ -91,8 +94,46 @@ def coverage(path, batch, topics):
             writer.writerow((*fields, sum(q["status"] == "ready" for q in questions),
                              sum(q["status"] == "review" for q in questions), "", "",
                              "Беттер: " + ", ".join(sorted({str(q["source"]["page"]) for q in questions}, key=int))))
-        for topic in topics.keys() - {fields[0] for fields in groups}:
+        for topic in sorted(topics.keys() - {fields[0] for fields in groups}):
             writer.writerow((topic, "", "", "", "", "", 0, 0, "", "", "Қамтылмаған"))
+
+
+def inventory(path, batch):
+    """Index only textbook pages cited by an authored question or term."""
+    groups = defaultdict(lambda: defaultdict(list))
+    for kind in ("questions", "terms"):
+        for item in batch[kind]:
+            source = item["source"]
+            fields = tuple(source[k] for k in ("bookId", "part", "chapter", "paragraph", "page", "url"))
+            entry = groups[fields]
+            entry[kind].append(item["id"])
+            if "figure" in source:
+                entry["figures"].append(str(source["figure"]))
+            if "table" in source:
+                entry["tables"].append(str(source["table"]))
+            if "mediaId" in item:
+                entry["media"].append(item["mediaId"])
+            if "objective" in item:
+                entry["objectives"].append(item["objective"])
+    with path.open("w", encoding="utf-8", newline="") as stream:
+        writer = csv.writer(stream, lineterminator="\n")
+        writer.writerow(("bookId", "part", "chapter", "paragraph", "page", "url",
+                         "questionIds", "termIds", "figures", "tables", "mediaIds", "objectives"))
+        for fields, entry in sorted(groups.items()):
+            writer.writerow((*fields, *(
+                " / ".join(dict.fromkeys(entry[kind]))
+                for kind in ("questions", "terms", "figures", "tables", "media", "objectives")
+            )))
+
+
+def exam_copy(batch, ids):
+    by_id = {q["id"]: q for q in batch["questions"]}
+    questions = [by_id[qid] for qid in ids]
+    context_ids = {q.get("contextId") for q in questions}
+    contexts = [c for c in batch["contexts"] if c["id"] in context_ids]
+    media_ids = {q.get("mediaId") for q in questions + contexts}
+    return dict(batch, questions=questions, contexts=contexts, terms=[],
+                media=[m for m in batch["media"] if m["id"] in media_ids])
 
 
 def main():
@@ -111,15 +152,19 @@ def main():
     validate(batch, catalog)
     if len(questions) != args.limit:
         raise ValueError(f"Межеге сұрақ жетпейді: {len(questions)}/{args.limit}")
+    names = [normalized(term["name"]) for term in batch["terms"]]
+    if len(set(names)) != len(names):
+        raise ValueError("Термин атауы қайталанды")
+    exam = exam_copy(batch, read(args.exam)) if args.exam else None
+    if exam:
+        validate(exam, catalog, exam=True)
     public_dir = ROOT / "content/biology"
     private_dir = ROOT / "private/biology"
     dump(private_dir / "bank.json", batch)
     dump(public_dir / "bank.json", public_copy(batch))
     coverage(public_dir / "bank-coverage.csv", batch, catalog["biology"]["topics"])
-    if args.exam:
-        index = {q["id"]: q for q in questions}
-        exam = dict(batch, questions=[index[qid] for qid in read(args.exam)])
-        validate(exam, catalog, exam=True)
+    inventory(public_dir / "source-inventory.csv", batch)
+    if exam:
         dump(private_dir / "exam-001.json", exam)
         dump(public_dir / "exam-001.json", public_copy(exam))
     print("Тапсырма:", len(questions), dict(Counter(q["status"] for q in questions)))

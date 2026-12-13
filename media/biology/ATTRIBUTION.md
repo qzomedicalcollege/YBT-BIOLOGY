@@ -1,1 +1,3 @@
 - **Nephron (NIH BioArt 560)** — NIH NIAID. Өзгеріс енгізілмеген PNG. [Түпнұсқа](https://bioart.niaid.nih.gov/bioart/560) · [Wikimedia Commons жазбасы](https://commons.wikimedia.org/wiki/File:Nephron_(NIH_BioArt_560).png) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- **Cell membrane detailed diagram en** — Mariana Ruiz (LadyofHats). Өзгеріс енгізілмеген SVG. [Wikimedia Commons және қоғамдық игілік мәртебесі](https://commons.wikimedia.org/wiki/File:Cell_membrane_detailed_diagram_en.svg).
+- **Thyroid and parathyroid glands** — National Cancer Institute SEER, Commons жазбасында CFCF көрсетілген. Өзгеріс енгізілмеген JPEG. [Wikimedia Commons және қоғамдық игілік мәртебесі](https://commons.wikimedia.org/wiki/File:Illu_thyroid_parathyroid.jpg).
