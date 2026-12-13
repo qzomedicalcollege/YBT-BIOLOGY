@@ -17,6 +17,7 @@ COMPOSITE_LEVELS = (
     {"B": 4, "C": 1}, {"B": 5},
 )
 MAX_SCORE = 50
+FORM_TARGET = 12
 
 
 def question_map(bank):
@@ -127,7 +128,11 @@ def main():
     else:
         bank = read(private_dir / "bank.json")
         require(public == public_copy(bank), "Ашық қор жабық қордың кілтсіз көшірмесіне сай емес")
-        index = assemble(bank, read(private_dir / "exam-ids.json"), maximum=12)
+        previous = read(index_path) if index_path.is_file() else {"forms": []}
+        if len(previous["forms"]) == FORM_TARGET:
+            index = previous
+        else:
+            index = assemble(bank, read(private_dir / "exam-ids.json"), maximum=FORM_TARGET)
         check_index(bank, index, args.min_forms)
         catalog = read(ROOT / "contracts/catalog.json")["subjects"]
         for form in index["forms"]:
