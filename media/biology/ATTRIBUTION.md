@@ -1,0 +1,1 @@
+- **Nephron (NIH BioArt 560)** — NIH NIAID. Өзгеріс енгізілмеген PNG. [Түпнұсқа](https://bioart.niaid.nih.gov/bioart/560) · [Wikimedia Commons жазбасы](https://commons.wikimedia.org/wiki/File:Nephron_(NIH_BioArt_560).png) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
