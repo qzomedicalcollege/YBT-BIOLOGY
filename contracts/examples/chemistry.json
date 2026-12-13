@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "subject": "chemistry",
+  "contexts": [],
+  "media": [
+    {"id":"chem-demo-salt","alt":"Екі түрлі түйін кезектесіп орналасқан кеңістіктік тор","url":"https://commons.wikimedia.org/wiki/File:Sodium-chloride-3D-ionic.png","author":"Benjah-bmm27","license":"Public domain","rights":"cleared","path":"docs/design/salt.png"}
+  ],
+  "terms": [
+    {"id":"chem-demo-term","name":"Иондық байланыс","definition":"Қарама-қарсы зарядталған иондардың тартылысынан түзілетін байланыс.","mediaId":"chem-demo-salt","source":{"bookId":"chem-8-2018-atamura","part":1,"chapter":"Химиялық байланыс түрлері","paragraph":"36","page":124,"url":"https://okulyk.kz/himija/315/"}}
+  ],
+  "questions": [
+    {
+      "id": "chem-demo-1", "familyId": "chem-demo-polarity", "status": "sample",
+      "topic": "01", "level": "B", "type": "match",
+      "objective": "Ковалентті байланыстарды полюстілігіне қарай ажырату",
+      "prompt": "Әр молекулаға байланыс түрін таңдаңыз.",
+      "rows": ["H₂", "HCl"],
+      "options": ["Иондық", "Ковалентті полюсті", "Металдық", "Ковалентті полюссіз"],
+      "key": ["D", "B"],
+      "explanation": "H₂-де бірдей атомдар ортақ электрон жұбын бірдей тартады. HCl-де электрон жұбы хлорға қарай ығысады.",
+      "source": {"bookId":"chem-8-2018-atamura","part":1,"chapter":"Химиялық байланыс түрлері","paragraph":"35","page":121,"endPage":123,"url":"https://okulyk.kz/himija/315/"}
+    },
+    {
+      "id": "chem-demo-2", "familyId": "chem-demo-ions", "status": "sample",
+      "topic": "01", "level": "A", "type": "multi", "mediaId": "chem-demo-salt",
+      "objective": "Иондық тордағы бөлшектерді тану",
+      "prompt": "Ас тұзының кристалдық торындағы иондарды таңдаңыз.",
+      "options": ["Na⁺", "Na⁻", "Cl⁺", "Cl⁻", "Na²⁺", "Cl²⁻"],
+      "key": ["A", "D"],
+      "explanation": "Натрий атомы бір электрон беріп Na⁺, ал хлор атомы бір электрон қабылдап Cl⁻ ионына айналады.",
+      "source": {"bookId":"chem-8-2018-atamura","part":1,"chapter":"Химиялық байланыс түрлері","paragraph":"36","page":124,"url":"https://okulyk.kz/himija/315/"}
+    }
+  ]
+}

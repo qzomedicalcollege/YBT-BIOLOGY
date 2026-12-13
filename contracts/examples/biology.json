@@ -1,0 +1,33 @@
+{
+  "version": 1,
+  "subject": "biology",
+  "contexts": [
+    {"id": "bio-demo-context", "text": "Нефронның бір бөлігінде сұйықтық қаннан сүзіледі. Келесі бөлігінде оның құрамындағы кейбір заттар қанға қайта өтеді."}
+  ],
+  "media": [],
+  "terms": [
+    {"id": "bio-demo-term", "name": "Нефрон", "definition": "Бүйректе зәр түзуге қатысатын құрылымдық және қызметтік бірлік.", "source": {"bookId":"bio-8-2018-atamura","part":1,"chapter":"Бөліп шығару","paragraph":"28","page":119,"url":"https://okulyk.kz/biologija/311/"}}
+  ],
+  "questions": [
+    {
+      "id": "bio-demo-1", "familyId": "bio-demo-unit", "status": "sample",
+      "topic": "05", "level": "A", "type": "single",
+      "objective": "Бүйректің қызметтік бірлігін тану",
+      "prompt": "Бүйректің қызметтік бірлігі қайсы?",
+      "options": ["Нейрон", "Нефрон", "Альвеола", "Остеон"],
+      "key": ["B"],
+      "explanation": "Нефронда қан плазмасы сүзіліп, зәр түзіледі.",
+      "source": {"bookId":"bio-8-2018-atamura","part":1,"chapter":"Бөліп шығару","paragraph":"28","page":119,"url":"https://okulyk.kz/biologija/311/"}
+    },
+    {
+      "id": "bio-demo-2", "familyId": "bio-demo-water", "status": "sample",
+      "topic": "05", "level": "B", "type": "context", "contextId": "bio-demo-context",
+      "objective": "Судың қайта сіңірілуінің маңызын түсіндіру",
+      "prompt": "Сүзілген сұйықтық көлемі өзгермей, қанға кері өтетін су азайса, соңғы зәрдің көлемі қалай өзгереді?",
+      "options": ["Азаяды", "Өзгермейді", "Артады", "Нөлге тең болады"],
+      "key": ["C"],
+      "explanation": "Қанға кері сіңген су азайса, нефрон өзекшесінде көбірек сұйықтық қалады.",
+      "source": {"bookId":"bio-8-2018-atamura","part":1,"chapter":"Бөліп шығару","paragraph":"28","page":120,"url":"https://okulyk.kz/biologija/311/"}
+    }
+  ]
+}

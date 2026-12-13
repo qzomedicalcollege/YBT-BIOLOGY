@@ -1,0 +1,87 @@
+{
+  "sessions": [
+    {
+      "id": "demo-biology",
+      "mode": "practice",
+      "subject": "biology",
+      "questions": [
+        {
+          "id": "bio-demo-1",
+          "type": "single",
+          "prompt": "Бүйректің қызметтік бірлігі қайсы?",
+          "options": [
+            "Нейрон",
+            "Нефрон",
+            "Альвеола",
+            "Остеон"
+          ]
+        },
+        {
+          "id": "bio-demo-2",
+          "type": "context",
+          "prompt": "Сүзілген сұйықтық көлемі өзгермей, қанға кері өтетін су азайса, соңғы зәрдің көлемі қалай өзгереді?",
+          "options": [
+            "Азаяды",
+            "Өзгермейді",
+            "Артады",
+            "Нөлге тең болады"
+          ],
+          "contextId": "bio-demo-context"
+        }
+      ],
+      "contexts": [
+        {
+          "id": "bio-demo-context",
+          "text": "Нефронның бір бөлігінде сұйықтық қаннан сүзіледі. Келесі бөлігінде оның құрамындағы кейбір заттар қанға қайта өтеді."
+        }
+      ],
+      "media": [],
+      "answers": {}
+    },
+    {
+      "id": "demo-chemistry",
+      "mode": "practice",
+      "subject": "chemistry",
+      "questions": [
+        {
+          "id": "chem-demo-1",
+          "type": "match",
+          "prompt": "Әр молекулаға байланыс түрін таңдаңыз.",
+          "options": [
+            "Иондық",
+            "Ковалентті полюсті",
+            "Металдық",
+            "Ковалентті полюссіз"
+          ],
+          "rows": [
+            "H₂",
+            "HCl"
+          ]
+        },
+        {
+          "id": "chem-demo-2",
+          "type": "multi",
+          "prompt": "Ас тұзының кристалдық торындағы иондарды таңдаңыз.",
+          "options": [
+            "Na⁺",
+            "Na⁻",
+            "Cl⁺",
+            "Cl⁻",
+            "Na²⁺",
+            "Cl²⁻"
+          ],
+          "mediaId": "chem-demo-salt"
+        }
+      ],
+      "contexts": [],
+      "media": [
+        {
+          "id": "chem-demo-salt",
+          "alt": "Екі түрлі түйін кезектесіп орналасқан кеңістіктік тор",
+          "path": "docs/design/salt.png"
+        }
+      ],
+      "answers": {}
+    }
+  ]
+}
