@@ -2,13 +2,20 @@
 import argparse
 import json
 from collections import Counter, defaultdict, deque
+from itertools import product
 from pathlib import Path
 
 from build_bank import ROOT, dump, exam_copy, public_copy
 from tools.check import KINDS, read, require, validate
 
 LEVELS = {"A": 20, "B": 12, "C": 8}
-COMPOSITE_LEVELS = {"A": 3, "B": 2}
+COMPOSITE_LEVELS = (
+    {"A": 3, "B": 2}, {"A": 3, "B": 1, "C": 1},
+    {"A": 3, "C": 2}, {"A": 4, "B": 1}, {"A": 4, "C": 1}, {"A": 5},
+    {"A": 2, "B": 3}, {"A": 2, "B": 2, "C": 1},
+    {"A": 1, "B": 3, "C": 1}, {"A": 1, "B": 4},
+    {"B": 4, "C": 1}, {"B": 5},
+)
 MAX_SCORE = 50
 
 
@@ -61,6 +68,18 @@ def form_record(number, ids):
             "levels": LEVELS}
 
 
+def level_needs(group, pool):
+    levels = Counter(q["level"] for q in group)
+    for match, multi in product(COMPOSITE_LEVELS, repeat=2):
+        needs = {(kind, level): mix.get(level, 0)
+                 for kind, mix in (("match", match), ("multi", multi)) for level in LEVELS}
+        for level, required in LEVELS.items():
+            needs["single", level] = required - levels[level] - match.get(level, 0) - multi.get(level, 0)
+        if all(0 <= count <= len(pool[slot]) for slot, count in needs.items()):
+            return needs
+    return None
+
+
 def assemble(bank, first, maximum):
     questions = question_map(bank)
     used = {questions[qid]["familyId"] for qid in first}
@@ -75,20 +94,13 @@ def assemble(bank, first, maximum):
         else:
             pool[row["type"], row["level"]].append(row["id"])
 
-    # The composite templates reserve a predictable number of A and B items.
-    # Singles fill the remaining level counts after the intact context is included.
-    reserve = Counter({(kind, level): count for kind in ("match", "multi")
-                       for level, count in COMPOSITE_LEVELS.items()})
     for group in contexts.values():
         if len(forms) == maximum:
             break
         if len(group) != KINDS["context"]:
             continue
-        groups = Counter(q["level"] for q in group)
-        needs = reserve.copy()
-        for level, required in LEVELS.items():
-            needs["single", level] = required - groups[level] - 2 * COMPOSITE_LEVELS.get(level, 0)
-        if any(count < 0 or len(pool[slot]) < count for slot, count in needs.items()):
+        needs = level_needs(group, pool)
+        if needs is None:
             continue
         rows = []
         for kind in KINDS:
