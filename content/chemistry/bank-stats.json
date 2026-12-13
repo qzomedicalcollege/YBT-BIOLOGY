@@ -1,0 +1,21 @@
+{
+  "questions": 100,
+  "calculationQuestions": 15,
+  "terms": 100,
+  "images": 1,
+  "paragraphs": 71,
+  "topicCodes": 19,
+  "contexts": 1,
+  "types": {
+    "single": 79,
+    "context": 5,
+    "match": 10,
+    "multi": 6
+  },
+  "levels": {
+    "A": 46,
+    "B": 37,
+    "C": 17
+  },
+  "reviewQuestions": 0
+}
