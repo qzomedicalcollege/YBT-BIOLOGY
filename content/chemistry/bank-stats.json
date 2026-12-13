@@ -1,9 +1,9 @@
 {
-  "questions": 700,
-  "calculationQuestions": 122,
-  "terms": 134,
-  "images": 6,
-  "paragraphs": 151,
+  "questions": 800,
+  "calculationQuestions": 151,
+  "terms": 150,
+  "images": 7,
+  "paragraphs": 167,
   "topicCodes": 19,
   "topics": [
     "01",
@@ -36,15 +36,15 @@
     11
   ],
   "types": {
-    "single": 506,
+    "single": 604,
     "context": 60,
-    "match": 67,
-    "multi": 67
+    "match": 68,
+    "multi": 68
   },
   "levels": {
-    "A": 305,
-    "B": 267,
-    "C": 128
+    "A": 334,
+    "B": 317,
+    "C": 149
   },
   "reviewQuestions": 0
 }

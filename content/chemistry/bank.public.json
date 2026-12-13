@@ -21290,6 +21290,2934 @@
         "year": 2020,
         "stream": "ЖМБ"
       }
+    },
+    {
+      "id": "chem-11-group14-radius-table",
+      "familyId": "chem-11-group14-radius-table",
+      "topic": "08",
+      "objective": "14 (ІVА) топ элементтері қасиеттерінің өзгеруі. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "14-кесте бойынша Sn атомы C атомынан ірірек. Қай түсіндіру дұрыс?",
+      "options": [
+        "Sn атомының сыртқы қабатында 40 электрон бар",
+        "Элементтер бір периодта",
+        "Sn-де толтырылған электрон қабаттары көбірек",
+        "C ядросында протон саны көбірек"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "34",
+        "page": 146,
+        "url": "https://mektep.kz/6e01",
+        "figure": "14-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-group14-inert-pair-lead",
+      "familyId": "chem-11-group14-inert-pair-lead",
+      "topic": "08",
+      "objective": "14 (ІVА) топ элементтері қасиеттерінің өзгеруі. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "14-топтың төменгі мүшелерінде +2 тотығу дәрежесі неге жиі тұрақтырақ?",
+      "options": [
+        "Топтың төменгі атомдарында p электрондары болмайды",
+        "Тек −4 дәрежесі мүмкін",
+        "Барлық ns² электрон әрқашан толық алмасады",
+        "ns² жұбы байланыс түзуге аз қатысады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "34",
+        "page": 147,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-group14-silicon-structure-semiconductor",
+      "familyId": "chem-11-group14-silicon-structure-semiconductor",
+      "topic": "08",
+      "objective": "14 (ІVА) топ элементтері қасиеттерінің өзгеруі. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Кремнийді элементтік класы мен қолданысы бойынша қай жауап сипаттайды?",
+      "options": [
+        "Жартылай өткізгіш қасиетті материал",
+        "Міндетті түрде газ күйіндегі сілтілік металл",
+        "Таза молекулалық оттек",
+        "Тек органикалық амин"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "34",
+        "page": 146,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-group14-s-and-p-occupancy-ratio",
+      "familyId": "chem-11-group14-s-and-p-occupancy-ratio",
+      "topic": "08",
+      "objective": "14 (ІVА) топ элементтері қасиеттерінің өзгеруі. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "ns²np² конфигурациясында сыртқы s және p деңгейшелеріндегі электрондар санының қатынасы қандай?",
+      "options": [
+        "2:1",
+        "1:1",
+        "3:1",
+        "1:2"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "34",
+        "page": 145,
+        "url": "https://mektep.kz/6e01",
+        "figure": "13-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbon-limited-oxygen-oxide",
+      "familyId": "chem-11-carbon-limited-oxygen-oxide",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің және олардың қосылыстарының химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Оттек жетіспейтін көміртектің толық емес жануының тән газ өнімі қандай?",
+      "options": [
+        "CO",
+        "CaO",
+        "SiO₂",
+        "CO₂ ғана"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "35",
+        "page": 150,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-silicon-oxygen-full-product",
+      "familyId": "chem-11-silicon-oxygen-full-product",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің және олардың қосылыстарының химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Кремний оттекте толық тотыққанда қай оксид түзіледі?",
+      "options": [
+        "SiO₂",
+        "SiH₄",
+        "SnO₂",
+        "Si₂O₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "35",
+        "page": 150,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbothermal-cuo-redox-role",
+      "familyId": "chem-11-carbothermal-cuo-redox-role",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің және олардың қосылыстарының химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "CuO + C → Cu + CO теңдеуінде көміртек қандай рөл атқарады?",
+      "options": [
+        "Өршіткі",
+        "Тотықтырғыш",
+        "Тотықсыздандырғыш",
+        "Тек еріткіш"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "35",
+        "page": 150,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-silicon-carbide-stoich-coeff",
+      "familyId": "chem-11-silicon-carbide-stoich-coeff",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің және олардың қосылыстарының химиялық қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "SiO₂ + 3C → SiC + 2CO сызбасында 0,15 моль SiO₂ үшін C шығыны қанша?",
+      "options": [
+        "0,30 моль",
+        "0,15 моль",
+        "0,60 моль",
+        "0,45 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "35",
+        "page": 150,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-silicon-tetrahalide-formal",
+      "familyId": "chem-11-silicon-tetrahalide-formal",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің және олардың қосылыстарының химиялық қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Тетрагалогенид SiX₄ құрамында галоген дәрежесі −1. Si дәрежесі қандай?",
+      "options": [
+        "+2",
+        "−4",
+        "+4",
+        "0"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "35",
+        "page": 150,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-oxide-formation-carbon-moles-volume",
+      "familyId": "chem-11-oxide-formation-carbon-moles-volume",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің және олардың қосылыстарының химиялық қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Көміртектің 0,50 молі түгел CO және CO₂-ге айналды. Екі газдың жалпы мөлшері неше моль?",
+      "options": [
+        "0,25 моль",
+        "1,00 моль",
+        "0,75 моль",
+        "0,50 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "35",
+        "page": 151,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-parallel-versus-series-definition",
+      "familyId": "chem-11-parallel-versus-series-definition",
+      "topic": "19",
+      "objective": "Параллель жүретін реакция теңдеулері бойынша есептер шығару. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Параллель реакцияны тізбектелген реакциядан қалай ажыратады?",
+      "options": [
+        "Бірінші өнім міндетті түрде екінші сатының реагенті",
+        "Бастапқы реагенттің әр бөлігінен бір-біріне тәуелсіз өнімдер түзіледі",
+        "Өнім мүлдем түзілмейді",
+        "Бір уақытта тек бір реакция болуы мүмкін"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "36",
+        "page": 152,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-parallel-coefficients-two-unknowns",
+      "familyId": "chem-11-parallel-coefficients-two-unknowns",
+      "topic": "19",
+      "objective": "Параллель жүретін реакция теңдеулері бойынша есептер шығару. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "A және B қоспасы R-мен жеке әрекеттеседі. A екі, B бір моль R пайдаланады. A=x, B=y моль. R балансы қайсы?",
+      "options": [
+        "2x+y",
+        "x+2y",
+        "2xy",
+        "x−y"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "36",
+        "page": 152,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-parallel-carbon-oxygen-deficit",
+      "familyId": "chem-11-parallel-carbon-oxygen-deficit",
+      "topic": "19",
+      "objective": "Параллель жүретін реакция теңдеулері бойынша есептер шығару. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "CO/CO₂ газ өнімдерінің жиынтығы 2,0 моль. Оған 1,6 моль O₂ жұмсалды. CO₂ мөлшерін табыңыз.",
+      "options": [
+        "0,8 моль",
+        "0,4 моль",
+        "1,6 моль",
+        "1,2 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "36",
+        "page": 153,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-parallel-two-salts-separate-products",
+      "familyId": "chem-11-parallel-two-salts-separate-products",
+      "topic": "19",
+      "objective": "Параллель жүретін реакция теңдеулері бойынша есептер шығару. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "0,40 моль қоспада A және B бар. A бір, B үш моль ортақ реагент жұмсайды. Оның шығыны 0,80 моль. B мөлшері?",
+      "options": [
+        "0,10 моль",
+        "0,30 моль",
+        "0,40 моль",
+        "0,20 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "36",
+        "page": 152,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-parallel-measurement-insufficient",
+      "familyId": "chem-11-parallel-measurement-insufficient",
+      "topic": "19",
+      "objective": "Параллель жүретін реакция теңдеулері бойынша есептер шығару. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қоспадағы екі белгісіз құрамтасты тек жалпы моль санымен бөлек есептеу неге жеткіліксіз?",
+      "options": [
+        "Жалпы мөлшер әрдайым нөл",
+        "Екі белгісізге бір ғана тәуелсіз теңдеу бар",
+        "Мольдік масса ешқашан есептелмейді",
+        "Барлық есепте міндетті түрде үш белгісіз болады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "36",
+        "page": 153,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-parallel-product-selectivity-lost-reagent",
+      "familyId": "chem-11-parallel-product-selectivity-lost-reagent",
+      "topic": "19",
+      "objective": "Параллель жүретін реакция теңдеулері бойынша есептер шығару. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Екі бағытқа бірдей 1:1 қатынаспен 0,25 моль X және 0,15 моль Y түзілді. X бағытына түскен ортақ реагент үлесі неше пайыз?",
+      "options": [
+        "40,0 %",
+        "37,5 %",
+        "62,5 %",
+        "25,0 %"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "36",
+        "page": 153,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-silica-vs-carbon-dioxide-lattice-table",
+      "familyId": "chem-11-silica-vs-carbon-dioxide-lattice-table",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтері оксидтерінің қасиеттері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "17-кестедегі CO₂ және SiO₂ қатты күйінің торын салыстырыңыз.",
+      "options": [
+        "Қатты CO₂ молекулалық, SiO₂ атомдық ковалентті тор түзеді",
+        "SiO₂ молекулалық, CO₂ металл торлы",
+        "Екеуі де иондық NaCl торына ұқсас",
+        "Екеуі де тек металл торын түзеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "37",
+        "page": 155,
+        "url": "https://mektep.kz/6e01",
+        "figure": "17-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-lead-mixed-oxide-states",
+      "familyId": "chem-11-lead-mixed-oxide-states",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтері оксидтерінің қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Pb₃O₄ құрамы PbO₂·2PbO түрінде берілген. Үш Pb атомы бойынша орташа тотығу дәрежесі қандай?",
+      "options": [
+        "+8/3",
+        "+6",
+        "+4",
+        "+2"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "37",
+        "page": 156,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbon-dioxide-limewater-photo",
+      "familyId": "chem-11-carbon-dioxide-limewater-photo",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтері оксидтерінің қасиеттері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "34-суретте әк суының лайлануына қандай өнім себеп?",
+      "options": [
+        "Еріген NaCl",
+        "Қатты CO₂ мұзы",
+        "CaCO₃ тұнбасы",
+        "Металл Ca"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "37",
+        "page": 158,
+        "url": "https://mektep.kz/6e01",
+        "figure": "34-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-excess-co2-limewater-clears",
+      "familyId": "chem-11-excess-co2-limewater-clears",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтері оксидтерінің қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "CO₂-ні артық өткізгенде CaCO₃ тұнбасы неліктен ериді?",
+      "options": [
+        "Кальций металы бөлінеді",
+        "Ерігіш Ca(HCO₃)₂ түзіледі",
+        "CO₂ барлығы оттекке айналады",
+        "Тұнба тұтас әйнекке айналады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "37",
+        "page": 159,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-tin-oxide-amphoteric-equations",
+      "familyId": "chem-11-tin-oxide-amphoteric-equations",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтері оксидтерінің қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "SnO₂ HCl-мен де, NaOH-пен де тұз түзеді. Бұл қай сипаттың дәлелі?",
+      "options": [
+        "Тек қышқыл оксид",
+        "Екідайлы оксид",
+        "Тек негіздік оксид",
+        "Тұз түзбейтін оксид"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "37",
+        "page": 159,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-co-disproportionation-material-balance",
+      "familyId": "chem-11-co-disproportionation-material-balance",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтері оксидтерінің қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "2CO → CO₂ + C жүрісінде 0,60 моль CO толық айналды. Түзілген қатты көміртектің массасы қанша, M(C)=12 г/моль?",
+      "options": [
+        "7,2 г",
+        "1,8 г",
+        "3,6 г",
+        "12,0 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "37",
+        "page": 156,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbon-nature-picture-free",
+      "familyId": "chem-11-carbon-nature-picture-free",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің табиғатта таралуы және жай заттарды алу әдістері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "37-суреттегі графит пен алмазды қоса қандай ұғым біріктіреді?",
+      "options": [
+        "Көміртектің тұздары",
+        "Қорғасынның құймалары",
+        "Көміртектің жай зат түрөзгерістері",
+        "Кремнийдің оксидтері"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "38",
+        "page": 162,
+        "url": "https://mektep.kz/6e01",
+        "figure": "37-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-quartz-silicon-natural-source",
+      "familyId": "chem-11-quartz-silicon-natural-source",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің табиғатта таралуы және жай заттарды алу әдістері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "38-суреттегі кварц минералында кремний қай құрамда кездеседі?",
+      "options": [
+        "Na₂CO₃",
+        "SiO₂",
+        "SiH₄",
+        "PbS"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "38",
+        "page": 163,
+        "url": "https://mektep.kz/6e01",
+        "figure": "38-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-silicon-cell-figure-network",
+      "familyId": "chem-11-silicon-cell-figure-network",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің табиғатта таралуы және жай заттарды алу әдістері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Кремнийдің көлемдік моделінде байланыс бір жазықтықпен шектеле ме?",
+      "options": [
+        "Жоқ, үш өлшемді тұтас тор береді",
+        "Торда Na⁺ пен Cl⁻ кезектеседі",
+        "Байланыс тек дербес Si₂ молекуласында",
+        "Иә, барлық байланыс бір қабат ішінде"
+      ],
+      "mediaId": "chem-media-g11-silicon",
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "38",
+        "page": 163,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cassiterite-ore-id",
+      "familyId": "chem-11-cassiterite-ore-id",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің табиғатта таралуы және жай заттарды алу әдістері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "40-суреттегі касситерит қай металдың табиғи кеніне жатады?",
+      "options": [
+        "Мыстың",
+        "Темірдің",
+        "Қорғасынның",
+        "Қалайының"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "38",
+        "page": 165,
+        "url": "https://mektep.kz/6e01",
+        "figure": "40-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-galena-chemical-class",
+      "familyId": "chem-11-galena-chemical-class",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің табиғатта таралуы және жай заттарды алу әдістері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "41-суреттегі қорғасын жылтыры PbS қандай минералдық қосылыс класына жатады?",
+      "options": [
+        "Сульфат",
+        "Сульфид",
+        "Нитрат",
+        "Оксид"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "38",
+        "page": 166,
+        "url": "https://mektep.kz/6e01",
+        "figure": "41-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-quartz-maximum-silicon-mass",
+      "familyId": "chem-11-quartz-maximum-silicon-mass",
+      "topic": "08",
+      "objective": "14 (IVА) топ элементтерінің табиғатта таралуы және жай заттарды алу әдістері. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "30 г таза SiO₂ құрамындағы теориялық кремний массасын есептеңіз. Si=28, O=16.",
+      "options": [
+        "16 г",
+        "7 г",
+        "28 г",
+        "14 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "38",
+        "page": 163,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrogen-figure-orbital-unpaired",
+      "familyId": "chem-11-nitrogen-figure-orbital-unpaired",
+      "topic": "09",
+      "objective": "Азот молекуласының құрылымы мен қасиеттері. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "42-сурет бойынша азот атомының 2p деңгейшесінде неше жұптаспаған электрон бар?",
+      "options": [
+        "1",
+        "2",
+        "5",
+        "3"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "39",
+        "page": 5,
+        "url": "https://mektep.kz/af30",
+        "figure": "42-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrogen-triple-sigma-pi-split",
+      "familyId": "chem-11-nitrogen-triple-sigma-pi-split",
+      "topic": "09",
+      "objective": "Азот молекуласының құрылымы мен қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "N≡N үштік байланысында неше σ және неше π байланыс бар?",
+      "options": [
+        "2 σ және 1 π",
+        "0 σ және 3 π",
+        "1 σ және 2 π",
+        "3 σ және 0 π"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "39",
+        "page": 5,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrogen-air-inertness-cause",
+      "familyId": "chem-11-nitrogen-air-inertness-cause",
+      "topic": "09",
+      "objective": "Азот молекуласының құрылымы мен қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Азоттың қалыпты жағдайда реакцияға қиын түсуінің басты себебі?",
+      "options": [
+        "N≡N байланысының беріктігі",
+        "Азот молекуласының иондық торы",
+        "Азоттың бәрі NO₂ болуы",
+        "Молекулада байланыс жоқтығы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "39",
+        "page": 5,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrogen-dissociation-energy-scaled",
+      "familyId": "chem-11-nitrogen-dissociation-energy-scaled",
+      "topic": "09",
+      "objective": "Азот молекуласының құрылымы мен қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "N₂-нің диссоциация энергиясын 942 кДж/моль деп алыңыз. 0,50 моль N₂-ні ыдыратуға идеал есепте қанша энергия керек?",
+      "options": [
+        "471 кДж",
+        "235 кДж",
+        "1884 кДж",
+        "942 кДж"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "39",
+        "page": 5,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrogen-atom-yield-dissociation",
+      "familyId": "chem-11-nitrogen-atom-yield-dissociation",
+      "topic": "09",
+      "objective": "Азот молекуласының құрылымы мен қасиеттері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,75 моль N₂ молекуласы түгел атомға ажыраса, атом саны мөлшері неше моль?",
+      "options": [
+        "1,50 моль",
+        "0,75 моль",
+        "3,00 моль",
+        "0,375 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "39",
+        "page": 5,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrides-oxidation-nitrogen-lithium",
+      "familyId": "chem-11-nitrides-oxidation-nitrogen-lithium",
+      "topic": "09",
+      "objective": "Азот молекуласының құрылымы мен қасиеттері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Li₃N құрамында Li +1 болса, азоттың формалды тотығу дәрежесі қандай?",
+      "options": [
+        "+3",
+        "0",
+        "−3",
+        "−1"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "39",
+        "page": 6,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-shape-nonplanar",
+      "familyId": "chem-11-ammonia-shape-nonplanar",
+      "topic": "09",
+      "objective": "Аммиак және аммоний тұздары. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "NH₃ молекуласының кеңістіктік пішіні қандай?",
+      "options": [
+        "Жазық үшбұрыш",
+        "Үшбұрышты пирамида",
+        "Тетраэдрдің барлық төбесінде H",
+        "Түзу сызықты"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "40",
+        "page": 7,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-table-redox-vs-protolysis",
+      "familyId": "chem-11-ammonia-table-redox-vs-protolysis",
+      "topic": "09",
+      "objective": "Аммиак және аммоний тұздары. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "21-кестедегі NH₃ + H⁺ → NH₄⁺ түрленуінде азот дәрежесі неге сақталады?",
+      "options": [
+        "Бір электрон сыртқа бөлінеді",
+        "Электрон алмасуы емес, протон қосылуы жүреді",
+        "Молекулада сутек болмай қалады",
+        "Азот атомы көміртекке айналады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "40",
+        "page": 8,
+        "url": "https://mektep.kz/af30",
+        "figure": "21-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonium-food-conjugate-base",
+      "familyId": "chem-11-ammonium-food-conjugate-base",
+      "topic": "09",
+      "objective": "Аммиак және аммоний тұздары. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "NH₄⁺ ионы бір протон бергенде оның конъюгат негізі не болады?",
+      "options": [
+        "N₂O",
+        "NO₃⁻",
+        "NH₃",
+        "NH₂Cl"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "40",
+        "page": 9,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-molar-mass-air-relative",
+      "familyId": "chem-11-ammonia-molar-mass-air-relative",
+      "topic": "09",
+      "objective": "Аммиак және аммоний тұздары. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "NH₃-тің ауамен салыстырмалы тығыздығын жуықтаңыз. M(NH₃)=17 және M(ауа)=29 г/моль.",
+      "options": [
+        "0,59",
+        "1,00",
+        "0,35",
+        "1,71"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "40",
+        "page": 8,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-uses-scheme-nitrogen-products",
+      "familyId": "chem-11-ammonia-uses-scheme-nitrogen-products",
+      "topic": "09",
+      "objective": "Аммиак және аммоний тұздары. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "43-суреттегі аммиактың қолданылу бағыттарын біріктіретін сипатты таңдаңыз.",
+      "options": [
+        "Жез қорытпасының құрамдасы",
+        "Тек оттекті сақтайтын минерал",
+        "Азотты қосылыстар өндірісіне шикізат",
+        "Электролизде қатты катод"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "40",
+        "page": 10,
+        "url": "https://mektep.kz/af30",
+        "figure": "43-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonium-sulfate-n-count",
+      "familyId": "chem-11-ammonium-sulfate-n-count",
+      "topic": "09",
+      "objective": "Аммиак және аммоний тұздары. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,25 моль (NH₄)₂SO₄ құрамында N атомдары зат мөлшері қанша?",
+      "options": [
+        "1,00 моль",
+        "0,75 моль",
+        "0,50 моль",
+        "0,25 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "40",
+        "page": 8,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-reaction-n2-coefficient",
+      "familyId": "chem-11-ammonia-reaction-n2-coefficient",
+      "topic": "09",
+      "objective": "Аммиакты өнеркәсіпте алу. сандық есеп.",
+      "type": "single",
+      "level": "A",
+      "prompt": "N₂ + 3H₂ ⇌ 2NH₃ теңдеуінде 1 моль N₂-ге неше моль H₂ қажет?",
+      "options": [
+        "1 моль",
+        "3 моль",
+        "2 моль",
+        "4 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "41",
+        "page": 11,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-table-exothermic-heat",
+      "familyId": "chem-11-ammonia-table-exothermic-heat",
+      "topic": "09",
+      "objective": "Аммиакты өнеркәсіпте алу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "22-кестеден температураны төмендету аммиактың тепе-теңдік шығымын арттыра алатыны көрінеді. Тура реакцияның жылулық сипаты қандай?",
+      "options": [
+        "Қайтымсыз күй өзгерісі",
+        "Жылу әсері әрқашан нөл",
+        "Экзотермиялық",
+        "Эндотермиялық"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "41",
+        "page": 12,
+        "url": "https://mektep.kz/af30",
+        "figure": "22-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-recycle-flow-visual",
+      "familyId": "chem-11-ammonia-recycle-flow-visual",
+      "topic": "09",
+      "objective": "Аммиакты өнеркәсіпте алу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "44-суреттегі айналым бағытының мақсаты қандай?",
+      "options": [
+        "Аммиакты ауаға тұрақты шығару",
+        "Әрекеттеспеген газды синтез торабына кері жіберу",
+        "Бір түтіктен тек су айналдыру",
+        "Катализаторды өнімге араластыру"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "41",
+        "page": 15,
+        "url": "https://mektep.kz/af30",
+        "figure": "44-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-equilibrium-v-rate-catalyst",
+      "familyId": "chem-11-ammonia-equilibrium-v-rate-catalyst",
+      "topic": "09",
+      "objective": "Аммиакты өнеркәсіпте алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Өршіткі қосылса, аммиак синтезінің қандай көрсеткіші тікелей өзгереді?",
+      "options": [
+        "Тепе-теңдікке жетуге қажет уақыт",
+        "Азот атомының реттік нөмірі",
+        "Бірдей температурадағы тепе-теңдік константасы",
+        "Өнім формуласындағы N саны"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "41",
+        "page": 14,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-combined-reactant-moles",
+      "familyId": "chem-11-ammonia-combined-reactant-moles",
+      "topic": "09",
+      "objective": "Аммиакты өнеркәсіпте алу. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "2 моль N₂ мен толық жеткілікті 6 моль H₂ реакцияға түгел кірсе, NH₃ қанша моль алынады?",
+      "options": [
+        "8 моль",
+        "2 моль",
+        "6 моль",
+        "4 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "41",
+        "page": 11,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ammonia-total-pressure-inert-constant-volume",
+      "familyId": "chem-11-ammonia-total-pressure-inert-constant-volume",
+      "topic": "09",
+      "objective": "Аммиакты өнеркәсіпте алу. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Идеал модельде температура мен көлем тұрақты. N₂/H₂/NH₃ тепе-теңдігіне инертті газ енгізілді. Неліктен бірден ығысу күтілмейді?",
+      "options": [
+        "Аммиак молі тікелей екі есе артады",
+        "Өршіткі түгел жойылады",
+        "Газдың жалпы қысымы ешқашан өспейді",
+        "Реакция компоненттерінің парциал қысымдары өзгермейді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "41",
+        "page": 13,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-urea-formula-nitrogen-atoms",
+      "familyId": "chem-11-urea-formula-nitrogen-atoms",
+      "topic": "09",
+      "objective": "Азот тыңайтқыштарын өнеркәсіптік өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Карбамид CO(NH₂)₂ формуласында неше азот атомы бар?",
+      "options": [
+        "2",
+        "4",
+        "3",
+        "1"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "42",
+        "page": 17,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fertilizer-scheme-neutralization-type",
+      "familyId": "chem-11-fertilizer-scheme-neutralization-type",
+      "topic": "09",
+      "objective": "Азот тыңайтқыштарын өнеркәсіптік өндіру. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "8-сызбанұсқада аммиак пен қышқылдан аммоний тұзы алынған. Бұл қай негізгі реакция типі?",
+      "options": [
+        "Қышқыл-негіздік бейтараптану",
+        "Қосылу полимерленуі",
+        "Металл электролизі",
+        "Фракциялық айдау"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "42",
+        "page": 18,
+        "url": "https://mektep.kz/af30",
+        "figure": "8-сызбанұсқа",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-urea-nitrogen-mass-fraction",
+      "familyId": "chem-11-urea-nitrogen-mass-fraction",
+      "topic": "09",
+      "objective": "Азот тыңайтқыштарын өнеркәсіптік өндіру. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Карбамидтің молярлық массасы 60 г/моль, бір молінде 28 г азот бар. Азот үлесі қандай?",
+      "options": [
+        "53,3 %",
+        "28,0 %",
+        "46,7 %",
+        "60,0 %"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "42",
+        "page": 19,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fertilizer-correct-uptake",
+      "familyId": "chem-11-fertilizer-correct-uptake",
+      "topic": "09",
+      "objective": "Азот тыңайтқыштарын өнеркәсіптік өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Тыңайтқыштағы азот өсімдікке негізінен қандай түрде қолжетімді?",
+      "options": [
+        "Тек қатты аммиак шарлары түрінде",
+        "Сіңетін аммоний немесе нитрат түрінде",
+        "Таза графит ретінде",
+        "Тек бейтарап металдық азот түрінде"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "42",
+        "page": 17,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fertilizer-source-equal-nitrogen-mass",
+      "familyId": "chem-11-fertilizer-source-equal-nitrogen-mass",
+      "topic": "09",
+      "objective": "Азот тыңайтқыштарын өнеркәсіптік өндіру. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "46,7% азоты бар 100 кг карбамид орнына 35% азоты бар тыңайтқыш қолданылатын есептік модельде сол азот массасына жуық қанша тыңайтқыш қажет?",
+      "options": [
+        "46,7 кг",
+        "81,7 кг",
+        "133,4 кг",
+        "74,9 кг"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "42",
+        "page": 19,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-fertilizer-nutrient-overuse-outcome",
+      "familyId": "chem-11-fertilizer-nutrient-overuse-outcome",
+      "topic": "09",
+      "objective": "Азот тыңайтқыштарын өнеркәсіптік өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Азот тыңайтқышының дақыл пайдалана алатын мөлшерінен артық бөлігі қайда кетуі мүмкін?",
+      "options": [
+        "Тек өсімдікке жедел және толық сіңеді",
+        "Міндетті түрде топырақтан мүлдем жоғалады",
+        "Тек қорғасынға айналады",
+        "Сумен шайылып, жер асты және беткі суларға"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "42",
+        "page": 18,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-no-to-no2-oxidation-number",
+      "familyId": "chem-11-no-to-no2-oxidation-number",
+      "topic": "09",
+      "objective": "Азот оксидтерінің және нитраттардың экологияға әсері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "NO атмосферада NO₂-ге айналғанда азоттың тотығу дәрежесі қалай өзгереді?",
+      "options": [
+        "+4-тен +2-ге кемиді",
+        "0-ден −3-ке түседі",
+        "Өзгермейді",
+        "+2-ден +4-ке өседі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "43",
+        "page": 21,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrogen-oxide-brown-gas-id",
+      "familyId": "chem-11-nitrogen-oxide-brown-gas-id",
+      "topic": "09",
+      "objective": "Азот оксидтерінің және нитраттардың экологияға әсері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Атмосферада қоңыр түсті азот оксиді ретінде сипатталған зат қайсы?",
+      "options": [
+        "NH₃",
+        "N₂",
+        "NO₂",
+        "NO"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "43",
+        "page": 21,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrogen-oxides-water-rain-cause",
+      "familyId": "chem-11-nitrogen-oxides-water-rain-cause",
+      "topic": "09",
+      "objective": "Азот оксидтерінің және нитраттардың экологияға әсері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "NO₂ қышқыл жаңбырды неге күшейте алады?",
+      "options": [
+        "Атмосферадағы қышқылдарды толық бейтараптайды",
+        "Судан барлық сутекті жояды",
+        "Атмосферадағы су қатысында қышқылдар түзіледі",
+        "Жауынның pH-ын міндетті түрде 14-ке жеткізеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "43",
+        "page": 21,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-eutrophication-after-bloom",
+      "familyId": "chem-11-eutrophication-after-bloom",
+      "topic": "09",
+      "objective": "Азот оксидтерінің және нитраттардың экологияға әсері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Жоғары нитраттан балдыр күрт көбейіп, кейін көп бөлігі ыдырады. Су үшін ықтимал нәтиже қандай?",
+      "options": [
+        "Судағы азот атомдары темірге айналады",
+        "Тек тұздылық нөлге түседі",
+        "Ыдырауға жұмсалғандықтан еріген O₂ азаяды",
+        "Еріген O₂ әрдайым шексіз өседі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "43",
+        "page": 22,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrate-assay-dilution-clean-water",
+      "familyId": "chem-11-nitrate-assay-dilution-clean-water",
+      "topic": "09",
+      "objective": "Азот оксидтерінің және нитраттардың экологияға әсері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Үлгіде 40 мг/л нитрат бар. 100 мл үлгіге 100 мл таза су қосылса, көлемдер қосылады. Соңғы концентрация?",
+      "options": [
+        "40 мг/л",
+        "20 мг/л",
+        "80 мг/л",
+        "10 мг/л"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "43",
+        "page": 22,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nitrogen-oxide-o2-demand",
+      "familyId": "chem-11-nitrogen-oxide-o2-demand",
+      "topic": "09",
+      "objective": "Азот оксидтерінің және нитраттардың экологияға әсері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "2NO + O₂ → 2NO₂ теңдеуі бойынша 0,80 моль NO-ға қанша O₂ керек?",
+      "options": [
+        "0,20 моль",
+        "1,60 моль",
+        "0,80 моль",
+        "0,40 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "43",
+        "page": 21,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-hydrogen-sulfide-s-state",
+      "familyId": "chem-11-hydrogen-sulfide-s-state",
+      "topic": "10",
+      "objective": "Күкіртсутек және сульфидтер. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "H₂S ішінде H +1 деп алынса, күкірттің тотығу дәрежесі қандай?",
+      "options": [
+        "−2",
+        "+2",
+        "+4",
+        "0"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "44",
+        "page": 23,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-hydrogen-sulfide-odor-safety-reason",
+      "familyId": "chem-11-hydrogen-sulfide-odor-safety-reason",
+      "topic": "10",
+      "objective": "Күкіртсутек және сульфидтер. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Күкіртсутегі бар орынды иісімен ғана бағалау неге қауіпсіз емес?",
+      "options": [
+        "Иіс сезу бәсеңдеуі мүмкін, ал газ қауіпті күйде қалады",
+        "Тыныш тұрған газ уытты болмайды",
+        "Иіс денсаулыққа қауіпсіз нақты мөлшерді береді",
+        "Иіс сезілмесе газ міндетті түрде жоқ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "44",
+        "page": 23,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sulfide-colors-figure-interpret",
+      "familyId": "chem-11-sulfide-colors-figure-interpret",
+      "topic": "10",
+      "objective": "Күкіртсутек және сульфидтер. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "48-суретте бірнеше сульфидтің түстері көрсетілген. Осыдан қандай жалпы қорытынды шығады?",
+      "options": [
+        "Тұнба түсі металл ионының табиғатына тәуелді",
+        "Сульфидтің бәрі түссіз газ",
+        "Барлық сульфид міндетті түрде ақ",
+        "Түс тек еріткіштің атауына байланысты"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "44",
+        "page": 24,
+        "url": "https://mektep.kz/af30",
+        "figure": "48-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-lead-sulfide-charge-balance",
+      "familyId": "chem-11-lead-sulfide-charge-balance",
+      "topic": "10",
+      "objective": "Күкіртсутек және сульфидтер. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Pb²⁺ және S²⁻ үшін электрбейтарап қарапайым формула қайсы?",
+      "options": [
+        "PbS₂",
+        "PbS",
+        "Pb₂S",
+        "Pb₂S₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "44",
+        "page": 24,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sulfide-amount-in-solid-mineral",
+      "familyId": "chem-11-sulfide-amount-in-solid-mineral",
+      "topic": "10",
+      "objective": "Күкіртсутек және сульфидтер. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,30 моль ZnS үлгісінде күкірт атомдарының зат мөлшері қанша?",
+      "options": [
+        "0,60 моль",
+        "0,15 моль",
+        "0,90 моль",
+        "0,30 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "44",
+        "page": 25,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sulfide-v-sulfate-state-contrast",
+      "familyId": "chem-11-sulfide-v-sulfate-state-contrast",
+      "topic": "10",
+      "objective": "Күкіртсутек және сульфидтер. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "S²⁻ пен SO₄²⁻ иондарының зарядтары бірдей. Күкірт дәрежесі жайлы дұрыс тұжырым қандай?",
+      "options": [
+        "Екеуінде де −2",
+        "S²⁻ ішінде −2, SO₄²⁻ ішінде +6",
+        "Біріншісінде +6, екіншісінде −2",
+        "Екеуінде де +6"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "44",
+        "page": 23,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sulfur-dioxide-oxidation-state",
+      "familyId": "chem-11-sulfur-dioxide-oxidation-state",
+      "topic": "10",
+      "objective": "Күкірт диоксиді, оның қоршаған ортаға зиянды әсері және қолданылуы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "SO₂-де оттектің дәрежесі −2 болса, S дәрежесі қандай?",
+      "options": [
+        "+6",
+        "+4",
+        "+2",
+        "−4"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "45",
+        "page": 26,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sulfur-dioxide-neutralization-indication",
+      "familyId": "chem-11-sulfur-dioxide-neutralization-indication",
+      "topic": "10",
+      "objective": "Күкірт диоксиді, оның қоршаған ортаға зиянды әсері және қолданылуы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "SO₂ қышқылдық оксид екеніне қай реакция типі дәлел?",
+      "options": [
+        "Тек Na металын беруі",
+        "Сумен ешқашан әрекеттеспеуі",
+        "Сілтімен әрекеттесіп тұз беруі",
+        "Сутек атомдарының саны сақталмауы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "45",
+        "page": 27,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-acid-rain-figure-water-body",
+      "familyId": "chem-11-acid-rain-figure-water-body",
+      "topic": "10",
+      "objective": "Күкірт диоксиді, оның қоршаған ортаға зиянды әсері және қолданылуы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "49-суреттегі қышқыл жаңбыр қышқылдығы төмен су айдынына түскенде оның pH-ы қалай өзгереді?",
+      "options": [
+        "Төмендейді",
+        "Өзгеруі мүмкін емес",
+        "14-ке дейін міндетті артады",
+        "Өлшем бірлігі грамға ауысады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "45",
+        "page": 28,
+        "url": "https://mektep.kz/af30",
+        "figure": "49-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-acid-rain-carbonate-erosion",
+      "familyId": "chem-11-acid-rain-carbonate-erosion",
+      "topic": "10",
+      "objective": "Күкірт диоксиді, оның қоршаған ортаға зиянды әсері және қолданылуы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қышқыл жаңбыр карбонатты тасты неге бүлдіреді?",
+      "options": [
+        "Карбонат толық инертті алтынға айналады",
+        "Сутек атомдары ядродан кетеді",
+        "Карбонат протондармен әрекеттесіп ыдырайды",
+        "Тас тек күн сәулесінен металлға өтеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "45",
+        "page": 28,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sulfur-oxidation-oxygen-mass-demand",
+      "familyId": "chem-11-sulfur-oxidation-oxygen-mass-demand",
+      "topic": "10",
+      "objective": "Күкірт диоксиді, оның қоршаған ортаға зиянды әсері және қолданылуы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "2SO₂ + O₂ → 2SO₃ есебінде 0,40 моль SO₂-ге қажет O₂ массасы қанша? M(O₂)=32.",
+      "options": [
+        "6,4 г",
+        "25,6 г",
+        "12,8 г",
+        "3,2 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "45",
+        "page": 28,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sulfur-emission-mitigation-select",
+      "familyId": "chem-11-sulfur-emission-mitigation-select",
+      "topic": "10",
+      "objective": "Күкірт диоксиді, оның қоршаған ортаға зиянды әсері және қолданылуы. бірнеше белгіні талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "SO₂ эмиссиясын азайта алатын тәсілдерді таңдаңыз.",
+      "options": [
+        "Күкірті аз отынға ауысу",
+        "Шығатын газды тазарту",
+        "Тек мұржаны биіктету арқылы жалпы мөлшерді міндетті азайту",
+        "Күкіртті отынды көбірек жағу",
+        "Қышқыл жаңбырды түсіне қарап жоққа шығару",
+        "Ласты өлшеуді тоқтату"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "45",
+        "page": 29,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-series-intermediate-species-symbol",
+      "familyId": "chem-11-series-intermediate-species-symbol",
+      "topic": "19",
+      "objective": "Тізбектеле жүретін реакция теңдеулері бойынша есептеулер. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "A → B, одан кейін B → C моделіндегі аралық өнім қайсы?",
+      "options": [
+        "Ешқайсысы",
+        "B",
+        "A",
+        "C"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "46",
+        "page": 30,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-serial-eliminate-intermediate-coeff",
+      "familyId": "chem-11-serial-eliminate-intermediate-coeff",
+      "topic": "19",
+      "objective": "Тізбектеле жүретін реакция теңдеулері бойынша есептеулер. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "A → 2B және 3B → C теңдеулерінің жинақталған ең кіші бүтін қатынасы қандай?",
+      "options": [
+        "A → C",
+        "2A → 3C",
+        "A → 2C",
+        "3A → 2C"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "46",
+        "page": 30,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-serial-double-stoich-yields",
+      "familyId": "chem-11-serial-double-stoich-yields",
+      "topic": "19",
+      "objective": "Тізбектеле жүретін реакция теңдеулері бойынша есептеулер. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "2A → 3B сатысы 80%, B → 2C сатысы 75% шығыммен жүреді. 2,0 моль A-дан нақты C мөлшері қанша?",
+      "options": [
+        "6,0 моль",
+        "3,6 моль",
+        "2,4 моль",
+        "4,8 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "46",
+        "page": 31,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-serial-back-calculation-needed-start",
+      "familyId": "chem-11-serial-back-calculation-needed-start",
+      "topic": "19",
+      "objective": "Тізбектеле жүретін реакция теңдеулері бойынша есептеулер. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "A → B → C сызбасында қатынастар 1:1. Шығымдар 90% және 80%. 0,72 моль C алу үшін қанша A қажет?",
+      "options": [
+        "0,72 моль",
+        "0,64 моль",
+        "1,00 моль",
+        "0,90 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "46",
+        "page": 31,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-serial-intermediate-loss-transport",
+      "familyId": "chem-11-serial-intermediate-loss-transport",
+      "topic": "19",
+      "objective": "Тізбектеле жүретін реакция теңдеулері бойынша есептеулер. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "1,20 моль B бірінші сатыдан шықты. Тасымалдауда B-ның 0,20 молі жоғалды. Келесі 2B → C сатысының ең көп C өнімі?",
+      "options": [
+        "0,50 моль",
+        "1,00 моль",
+        "0,60 моль",
+        "0,20 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "46",
+        "page": 31,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-serial-limiting-second-stage",
+      "familyId": "chem-11-serial-limiting-second-stage",
+      "topic": "19",
+      "objective": "Тізбектеле жүретін реакция теңдеулері бойынша есептеулер. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "A → B толық жүріп, 0,60 моль B береді. B + R → C сатында тек 0,45 моль R бар. Теориялық C мөлшері қанша?",
+      "options": [
+        "1,05 моль",
+        "0,15 моль",
+        "0,60 моль",
+        "0,45 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "46",
+        "page": 30,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sulfuric-feedstock-figure-pyrite",
+      "familyId": "chem-11-sulfuric-feedstock-figure-pyrite",
+      "topic": "10",
+      "objective": "Күкірт қышқылын жанасу әдісімен өндіру. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "50-суреттегі күкірт көзіне жататын минералды таңдаңыз.",
+      "options": [
+        "Кварц SiO₂",
+        "Пирит FeS₂",
+        "Галит NaCl",
+        "Мәрмәр CaCO₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "47",
+        "page": 32,
+        "url": "https://mektep.kz/af30",
+        "figure": "50-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-pyrite-flotation-figure-purpose",
+      "familyId": "chem-11-pyrite-flotation-figure-purpose",
+      "topic": "10",
+      "objective": "Күкірт қышқылын жанасу әдісімен өндіру. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "51-суретте пириттің флотациясы не үшін көрсетілген?",
+      "options": [
+        "Тұнбадағы хлорды сақтау",
+        "Қышқылдың pH-ын титрлеу",
+        "Мұнайды буға айналдыру",
+        "Күкіртті минералды бос жыныстан байыту"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "47",
+        "page": 33,
+        "url": "https://mektep.kz/af30",
+        "figure": "51-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-contact-redox-one-step-class",
+      "familyId": "chem-11-contact-redox-one-step-class",
+      "topic": "10",
+      "objective": "Күкірт қышқылын жанасу әдісімен өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "SO₂ → SO₃ түрленуінде күкірт неге тотықсыздандырғыш ретінде әрекет етеді?",
+      "options": [
+        "Тотығу дәрежесі артып, электрон тығыздығын береді",
+        "Тотығу дәрежесі барлық жағдайда нөл",
+        "Тотығу дәрежесі +6-дан +4-ке түседі",
+        "Электрон толық қабылдайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "47",
+        "page": 35,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-contact-flow-after-catalyst",
+      "familyId": "chem-11-contact-flow-after-catalyst",
+      "topic": "10",
+      "objective": "Күкірт қышқылын жанасу әдісімен өндіру. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "52-суретте катализатор сатысынан соң қай химиялық өнімді сіңіру торабына бағыттайды?",
+      "options": [
+        "NaCl",
+        "SO₃",
+        "Таза Fe",
+        "Қатты SiO₂"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "47",
+        "page": 36,
+        "url": "https://mektep.kz/af30",
+        "figure": "52-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-contact-converter-catalyst-equilibrium-effect",
+      "familyId": "chem-11-contact-converter-catalyst-equilibrium-effect",
+      "topic": "10",
+      "objective": "Күкірт қышқылын жанасу әдісімен өндіру. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Тұрақты температурадағы жүйеге өршіткі қоссақ, конверсияның тепе-теңдік мәні қалай өзгереді?",
+      "options": [
+        "100%-ға автоматты жетеді",
+        "Өзгермейді, оған жету жылдамдайды",
+        "Нөлге түседі",
+        "Қысым шамасын дәл екі есе арттырады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "47",
+        "page": 35,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-contact-sulfur-mole-balance",
+      "familyId": "chem-11-contact-sulfur-mole-balance",
+      "topic": "10",
+      "objective": "Күкірт қышқылын жанасу әдісімен өндіру. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,20 моль S бір S бар H₂SO₄-ке шығынсыз толық айналады деген теориялық модельде қышқыл мөлшері қанша?",
+      "options": [
+        "0,10 моль",
+        "0,40 моль",
+        "0,20 моль",
+        "1,00 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "47",
+        "page": 36,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-oleum-composition-name",
+      "familyId": "chem-11-oleum-composition-name",
+      "topic": "18",
+      "objective": "Олеумге есептер шығару. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Олеумнің оқу моделінде қандай екі құрамтас есептеледі?",
+      "options": [
+        "H₂SO₄ және NaOH",
+        "H₂SO₄ және бос SO₃",
+        "H₂O және NaCl",
+        "SO₂ және CaCO₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "48",
+        "page": 38,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-oleum-percent-free-not-added-water",
+      "familyId": "chem-11-oleum-percent-free-not-added-water",
+      "topic": "18",
+      "objective": "Олеумге есептер шығару. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "20% олеум деп берілгенде 100 г үлгіге қатысты 20 саны нені көрсетеді?",
+      "options": [
+        "Сутектің массасын",
+        "Бос SO₃ массасын",
+        "Судың міндетті массасын",
+        "Таза H₂SO₄ массасын"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "48",
+        "page": 38,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-oleum-model-compositional-equivalent",
+      "familyId": "chem-11-oleum-model-compositional-equivalent",
+      "topic": "18",
+      "objective": "Олеумге есептер шығару. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Теориялық есепте 80 г бос SO₃ бір моль күкірт қышқылына эквивалент. H₂SO₄-тің молярлық массасы 98 г/моль. Эквивалент масса неше грамм?",
+      "options": [
+        "49 г",
+        "18 г",
+        "80 г",
+        "98 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "48",
+        "page": 39,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-oleum-blending-two-model-streams",
+      "familyId": "chem-11-oleum-blending-two-model-streams",
+      "topic": "18",
+      "objective": "Олеумге есептер шығару. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Тек массалық баланс моделінде 200 г 10% олеум және 100 г 40% олеум есептеледі. Біріктірілген бос SO₃ үлесін табыңыз.",
+      "options": [
+        "20 %",
+        "50 %",
+        "30 %",
+        "25 %"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "48",
+        "page": 40,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-oleum-equivalent-over-100-why",
+      "familyId": "chem-11-oleum-equivalent-over-100-why",
+      "topic": "18",
+      "objective": "Олеумге есептер шығару. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қышқыл эквивалентімен өрнектегенде олеум мәні неге 100%-дан асуы мүмкін?",
+      "options": [
+        "SO₃ бөлігі сырттан келетін су есебінен қосымша H₂SO₄ массасына ауысып есептеледі",
+        "Масса сақталу заңы бұзылады",
+        "100 г үлгі әрқашан 200 г болып өлшенеді",
+        "H₂SO₄ құрамында S болмайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "48",
+        "page": 39,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-oleum-sulfur-count-total-moles",
+      "familyId": "chem-11-oleum-sulfur-count-total-moles",
+      "topic": "18",
+      "objective": "Олеумге есептер шығару. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Есептік қоспада 98 г H₂SO₄ және 40 г SO₃ бар. M мәндері 98 және 80. Жалпы күкірт атомдары мөлшері?",
+      "options": [
+        "0,50 моль",
+        "1,50 моль",
+        "2,00 моль",
+        "1,00 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "48",
+        "page": 41,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-arrhenius-aqueous-base-ion",
+      "familyId": "chem-11-arrhenius-aqueous-base-ion",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік теория. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Аррениус үлгісінде сулы негіз қай ион концентрациясын арттырады?",
+      "options": [
+        "Na⁺ ғана",
+        "NO₃⁻",
+        "Cl⁻",
+        "OH⁻"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "49",
+        "page": 43,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-bronsted-proton-acceptor-nature",
+      "familyId": "chem-11-bronsted-proton-acceptor-nature",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік теория. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Бренстед–Лоури анықтамасы бойынша негіз қандай бөлшек?",
+      "options": [
+        "Протон доноры ғана",
+        "Фотон шығаратын металл",
+        "Протон қабылдаушы",
+        "Тек нейтрон қабылдаушы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "49",
+        "page": 44,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-conjugate-pairs-electrolyte-map",
+      "familyId": "chem-11-conjugate-pairs-electrolyte-map",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік теория. салыстыру.",
+      "type": "match",
+      "level": "B",
+      "prompt": "Қышқылға протон берілгеннен кейінгі конъюгат негізін сәйкестендіріңіз.",
+      "options": [
+        "NH₃",
+        "HPO₄²⁻",
+        "NO₃⁻",
+        "PO₄³⁻"
+      ],
+      "rows": [
+        "H₂PO₄⁻",
+        "NH₄⁺"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "49",
+        "page": 45,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-acid-base-theory-table-electron-pair",
+      "familyId": "chem-11-acid-base-theory-table-electron-pair",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік теория. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "23-кесте бойынша электрон жұбын қабылдау қай теориядағы қышқыл сипаттамасы?",
+      "options": [
+        "Аррениус теориясында тек суда OH⁻ түзу",
+        "Бренстед–Лоури бойынша протон қабылдау",
+        "Тек электролиздегі катод атауы",
+        "Льюис теориясы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "49",
+        "page": 48,
+        "url": "https://mektep.kz/af30",
+        "figure": "23-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-water-amphiprotic-pair-of-examples",
+      "familyId": "chem-11-water-amphiprotic-pair-of-examples",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік теория. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Неге су амфипротты бөлшек деп атала алады?",
+      "options": [
+        "Ол бір мезетте міндетті түрде металға айналады",
+        "Әр жағдайда тек H⁺ береді",
+        "Бір реакцияда H⁺ қабылдап H₃O⁺, басқасында H⁺ беріп OH⁻ түзеді",
+        "Суда тек сутек атомдары бар"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "49",
+        "page": 46,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-lewis-adduct-boron-ammonia-direction",
+      "familyId": "chem-11-lewis-adduct-boron-ammonia-direction",
+      "topic": "05",
+      "objective": "Қышқылдық-негіздік теория. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "BF₃ + NH₃ аддуктісінде электрон жұбын беретін бөлшек қайсы?",
+      "options": [
+        "Екеуі де бермейді",
+        "Тек ылғалдағы H₂O міндетті түрде",
+        "NH₃",
+        "BF₃"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "49",
+        "page": 47,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-pure-water-ion-equality",
+      "familyId": "chem-11-pure-water-ion-equality",
+      "topic": "05",
+      "objective": "Судың иондық көбейтіндісі. Сутектік көрсеткіш. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "25 °C-та таза суда [H₃O⁺] пен [OH⁻] қалай салыстырылады?",
+      "options": [
+        "Екеуі тең",
+        "Екеуі дәл нөл",
+        "OH⁻ болмайды",
+        "Біріншісі екіншісінен он есе артық"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "50",
+        "page": 49,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-water-ion-product-unit-model",
+      "familyId": "chem-11-water-ion-product-unit-model",
+      "topic": "05",
+      "objective": "Судың иондық көбейтіндісі. Сутектік көрсеткіш. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "25 °C-та Kᵥ=10⁻¹⁴. [H₃O⁺]=10⁻⁵ моль/л болса, [OH⁻] неге тең?",
+      "options": [
+        "10⁻¹⁹ моль/л",
+        "10⁻⁷ моль/л",
+        "10⁻⁵ моль/л",
+        "10⁻⁹ моль/л"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "50",
+        "page": 50,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ph-scale-table-neutral",
+      "familyId": "chem-11-ph-scale-table-neutral",
+      "topic": "05",
+      "objective": "Судың иондық көбейтіндісі. Сутектік көрсеткіш. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "25 °C-та 25-кестедегі қай pH бейтарап ортаға сәйкес келеді?",
+      "options": [
+        "0",
+        "1",
+        "7",
+        "14"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "50",
+        "page": 51,
+        "url": "https://mektep.kz/af30",
+        "figure": "25-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ph-scale-ratio-one-difference",
+      "familyId": "chem-11-ph-scale-ratio-one-difference",
+      "topic": "05",
+      "objective": "Судың иондық көбейтіндісі. Сутектік көрсеткіш. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "pH=3 және pH=4 ерітінділерінде [H₃O⁺] концентрацияларының қатынасы қандай, бірінші екіншіге қатысты?",
+      "options": [
+        "2 есе",
+        "100 есе",
+        "10 есе",
+        "1,3 есе"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "50",
+        "page": 51,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ph-plus-poh-sum-expression",
+      "familyId": "chem-11-ph-plus-poh-sum-expression",
+      "topic": "05",
+      "objective": "Судың иондық көбейтіндісі. Сутектік көрсеткіш. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "25 °C-та ерітіндінің pOH мәні 3 болса, pH қанша?",
+      "options": [
+        "11",
+        "3",
+        "14",
+        "7"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "50",
+        "page": 52,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-neutral-pH-temperature-distinction",
+      "familyId": "chem-11-neutral-pH-temperature-distinction",
+      "topic": "05",
+      "objective": "Судың иондық көбейтіндісі. Сутектік көрсеткіш. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Су температурасы өзгергенде бейтараптықтың негізгі өлшемі қандай болып қалады?",
+      "options": [
+        "Тек OH⁻ бар",
+        "[H₃O⁺]=[OH⁻]",
+        "[H₃O⁺] әрқашан нөл",
+        "Кез келген температурада міндетті түрде pH=7"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "50",
+        "page": 49,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
     }
   ],
   "contexts": [
@@ -23853,6 +26781,294 @@
         "year": 2020,
         "stream": "ЖМБ"
       }
+    },
+    {
+      "id": "chem-term-11-carbon-group-reducing",
+      "name": "Көміртектің тотықсыздандырғыш рөлі",
+      "definition": "Көміртек өз тотығу дәрежесін арттырып, басқа элементтің тотығу дәрежесін төмендететін жағдай.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "35",
+        "page": 149,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-shared-reagent-balance",
+      "name": "Ортақ реагент балансы",
+      "definition": "Қатар жүретін реакциялар бойынша әр бағытта жұмсалған ортақ реагент мөлшерлерінің қосындысы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "36",
+        "page": 152,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-disproportionation-carbon-monoxide",
+      "name": "Диспропорциялану",
+      "definition": "Бір тотығу дәрежесіндегі элемент атомдарының бір бөлігі тотығып, басқа бөлігі тотықсызданатын реакция.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "37",
+        "page": 156,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-silicate-mineral",
+      "name": "Силикат минералы",
+      "definition": "Кристалдық құрылымы кремний–оттек құрылымдық бірліктерінен тұратын минерал.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "38",
+        "page": 163,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-nitrogen-dissociation-energy",
+      "name": "Азот молекуласының диссоциация энергиясы",
+      "definition": "Бір моль N₂ молекуласындағы берік N≡N байланысын үзетін энергия.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "39",
+        "page": 5,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-ammonium-ion-acid-base",
+      "name": "Аммонийдің қышқылдық қасиеті",
+      "definition": "NH₄⁺-тың негізге протон беріп NH₃-ке айналу қабілеті.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "40",
+        "page": 9,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-synthetic-equilibrium-compromise",
+      "name": "Синтез жағдайларының ымырасы",
+      "definition": "Өндірісте реакция жылдамдығы мен тепе-теңдік шығымы қатар ескеріліп, шарттардың таңдалуы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "41",
+        "page": 12,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-fertilizer-nitrogen-assay",
+      "name": "Тыңайтқыштың азот үлесі",
+      "definition": "Тыңайтқыш массасының азот атомдарына тиесілі үлесі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "42",
+        "page": 17,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-eutrophication-nutrient-loading",
+      "name": "Эвтрофикация",
+      "definition": "Су айдынына қоректік заттар артық түсіп, балдырлар мен басқа бастапқы өндірушілердің шамадан тыс көбеюі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "43",
+        "page": 21,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-sulfide-ion",
+      "name": "Сульфид ионы",
+      "definition": "Күкірттің −2 дәрежесіне сәйкес S²⁻ анионы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "44",
+        "page": 24,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-acid-deposition",
+      "name": "Қышқылдық шөгу",
+      "definition": "Атмосферада түзілген қышқыл қосылыстарының ылғалмен немесе құрғақ бөлшекпен жерге түсуі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "45",
+        "page": 28,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-serial-intermediate",
+      "name": "Аралық өнім",
+      "definition": "Тізбекті үдерісте алдыңғы реакциядан түзіліп, келесі реакцияда жұмсалатын зат.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "46",
+        "page": 30,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-contact-process-catalysis",
+      "name": "Жанасу әдісіндегі катализ",
+      "definition": "Күкірт диоксидінің күкірт триоксидіне айналуын қатты өршіткі бетінде жеделдету.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "47",
+        "page": 35,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-oleum-free-so3",
+      "name": "Олеумдегі бос SO₃",
+      "definition": "Олеум құрамында H₂SO₄-ке қосымша есептелетін күкірт триоксидінің массалық үлесі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Азот және күкірт",
+        "paragraph": "48",
+        "page": 38,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-bronsted-conjugate-pair",
+      "name": "Конъюгат қышқыл-негіз жұбы",
+      "definition": "Құрамы бір H⁺ бөлшегіне айырмашылығы бар қышқыл және оған сәйкес негіз.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "49",
+        "page": 44,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-water-ion-product",
+      "name": "Судың иондық көбейтіндісі",
+      "definition": "Белгілі температурада судағы `[H₃O⁺][OH⁻]` көбейтіндісі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 2,
+        "chapter": "Қышқыл және негіз ерітінділері",
+        "paragraph": "50",
+        "page": 49,
+        "url": "https://mektep.kz/af30",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
     }
   ],
   "media": [
@@ -23909,6 +27125,15 @@
       "license": "Public domain",
       "rights": "cleared",
       "path": "media/chemistry/grade11/glycine.png"
+    },
+    {
+      "id": "chem-media-g11-silicon",
+      "alt": "Куб шекарасының ішінде және төбелерінде бір түсті атомдар мен олардың кеңістіктік байланыстары берілген.",
+      "url": "https://commons.wikimedia.org/wiki/File:Silicon-unit-cell-3D-balls.png",
+      "author": "Ben Mills",
+      "license": "Public domain",
+      "rights": "cleared",
+      "path": "media/chemistry/grade11/silicon.png"
     }
   ]
 }
