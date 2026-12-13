@@ -1,0 +1,37 @@
+{
+  "questions": 600,
+  "terms": 238,
+  "levels": {
+    "A": 169,
+    "B": 239,
+    "C": 192
+  },
+  "types": {
+    "single": 491,
+    "context": 40,
+    "match": 37,
+    "multi": 32
+  },
+  "statuses": {
+    "ready": 598,
+    "review": 2
+  },
+  "topics": {
+    "01": 63,
+    "02": 57,
+    "03": 70,
+    "04": 40,
+    "05": 50,
+    "06": 54,
+    "07": 53,
+    "08": 43,
+    "09": 54,
+    "10": 44,
+    "11": 39,
+    "12": 33
+  },
+  "imageQuestions": 33,
+  "clearedMedia": 9,
+  "forms": 3,
+  "distinctExamQuestions": 120
+}

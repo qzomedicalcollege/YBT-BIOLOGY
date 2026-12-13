@@ -17,6 +17,26 @@
     {
       "id": "bio-photo",
       "text": "Оқу дерегі. Су, температура, жапырақ ауданы бірдей. Әлсіз жарықта көмірқышқыл газы аз және көп болғанда фотосинтез қарқыны сәйкесінше 2 және 2 шартты бірлік. Күшті жарықта көмірқышқыл газы аз кезде 4, көп кезде 8 бірлік."
+    },
+    {
+      "id": "bio-ear-map",
+      "text": "Құлақ кесіндісін сыртқы тесіктен ішкі құрылымдарға қарай қарастырыңыз. «Tympanic membrane» — дабыл жарғағы, «malleus» — балғашық, «incus» — төстік, «stapes» — үзеңгі, «cochlea» — ұлу. Құрылымдардың орны мен олардың арасындағы байланысты пайдаланыңыз.",
+      "mediaId": "bio-ear-commons"
+    },
+    {
+      "id": "bio-heart-map",
+      "text": "Жүрек сызбасында ақ жебелер ағынды көрсетеді. «Mitral valve» — митрал қақпақша, «tricuspid valve» — үшжақтаулы қақпақша, «aortic valve» — қолқа қақпақшасы. Сызбадағы сол және оң жақ жүректің анатомиялық жағын білдіреді.",
+      "mediaId": "bio-heart-commons"
+    },
+    {
+      "id": "bio-plant-map",
+      "text": "Суретте өсімдік жасушасының кесіндісі берілген. «Tonoplast» — вакуоль мембранасы, «plasmodesmata» — плазмодесмалар. Көрсетілген құрылымдардың кесіндідегі орындарын салыстырыңыз.",
+      "mediaId": "bio-plant-commons"
+    },
+    {
+      "id": "bio-mit-map",
+      "text": "Ali Zifan сызбасын солдан оңға оқыңыз. Көк сызықтар хромосомаларды, сары жіпшелер бөліну ұршығын бейнелейді. Жеке саты атаулары суретте ағылшын тілінде берілген.",
+      "mediaId": "bio-mit-commons"
     }
   ],
   "media": [
@@ -68,6 +88,70 @@
       "rights": "cleared",
       "path": "media/biology/thyroid-parathyroid-nci.jpg",
       "changes": "none"
+    },
+    {
+      "id": "bio-ear-commons",
+      "alt": "Құлақтың бүйірлік кесіндісі мен ағылшынша белгілері.",
+      "url": "https://commons.wikimedia.org/wiki/File:Anatomy_of_the_Human_Ear.svg",
+      "author": "Lars Chittka; Axel Brockmann",
+      "license": "CC BY 2.5",
+      "rights": "cleared",
+      "path": "media/biology/ear-commons.png",
+      "changes": "Wikimedia PNG raster of the cited SVG",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.5/"
+    },
+    {
+      "id": "bio-chl-commons",
+      "alt": "Органоидтың қиғаш кесіндісі мен ұлғайтылған бөлігі.",
+      "url": "https://commons.wikimedia.org/wiki/File:Chloroplast_II.svg",
+      "author": "Kelvinsong",
+      "license": "CC BY 3.0",
+      "rights": "cleared",
+      "path": "media/biology/chl-commons.png",
+      "changes": "Wikimedia PNG raster of the cited SVG",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+    },
+    {
+      "id": "bio-heart-commons",
+      "alt": "Жүрек қуыстары, қақпақшалары және ағыс жебелері көрсетілген сызба.",
+      "url": "https://commons.wikimedia.org/wiki/File:Diagram_of_the_human_heart_(cropped).svg",
+      "author": "Wapcaplet",
+      "license": "CC BY-SA 3.0",
+      "rights": "cleared",
+      "path": "media/biology/heart-commons.png",
+      "changes": "Wikimedia PNG raster of the cited SVG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+    },
+    {
+      "id": "bio-skel-commons",
+      "alt": "Адам қаңқасының алдыңғы көрінісі мен ағылшынша таңбалары.",
+      "url": "https://commons.wikimedia.org/wiki/File:Human_skeleton_front_en.svg",
+      "author": "Mariana Ruiz Villarreal (LadyofHats)",
+      "license": "Public domain",
+      "rights": "cleared",
+      "path": "media/biology/skel-commons.png",
+      "changes": "Wikimedia PNG raster of the cited SVG"
+    },
+    {
+      "id": "bio-mit-commons",
+      "alt": "Жасушаның бөліну сатылары бір қатарда көрсетілген.",
+      "url": "https://commons.wikimedia.org/wiki/File:Mitosis_Stages.svg",
+      "author": "Ali Zifan",
+      "license": "CC BY-SA 4.0",
+      "rights": "cleared",
+      "path": "media/biology/mit-commons.png",
+      "changes": "Wikimedia PNG raster of the cited SVG",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+    },
+    {
+      "id": "bio-plant-commons",
+      "alt": "Өсімдік жасушасының үшөлшемді шартты кесіндісі.",
+      "url": "https://commons.wikimedia.org/wiki/File:Plant_cell_structure-en.svg",
+      "author": "Mariana Ruiz Villarreal (LadyofHats)",
+      "license": "Public domain",
+      "rights": "cleared",
+      "path": "media/biology/plant-commons.png",
+      "changes": "Wikimedia PNG raster of the cited SVG"
     },
     {
       "id": "bio-book-31",
@@ -17364,6 +17448,2930 @@
         "Өзекшеде 100 мл сұйықтық қалды",
         "Өзекшеде 90 мл сұйықтық қалды",
         "Өзекшеде 10 мл сұйықтық қалды"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-501",
+      "familyId": "bio-501",
+      "topic": "07",
+      "objective": "Есту жолының кесіндісін оқу: Кіріс",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "39",
+        "page": 160,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Суретте құлақ қалқанынан кейін ауа тербелісі қай өзекпен өтеді?",
+      "options": [
+        "Жартылай шеңберлі өзек",
+        "Сыртқы есту жолы",
+        "Есту түтігі",
+        "Жұлын өзегі"
+      ],
+      "contextId": "bio-ear-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-502",
+      "familyId": "bio-502",
+      "topic": "07",
+      "objective": "Есту жолының кесіндісін оқу: Байланыс",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "39",
+        "page": 161,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Сызбада балғашық пен үзеңгінің арасындағы сүйекше қайсы?",
+      "options": [
+        "Төстік",
+        "Ұлу",
+        "Дабыл жарғағы",
+        "Құлақ қалқаны"
+      ],
+      "contextId": "bio-ear-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-503",
+      "familyId": "bio-503",
+      "topic": "07",
+      "objective": "Есту жолының кесіндісін оқу: Бөлім шекарасы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "39",
+        "page": 161,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Суретте ұлуға жанасқан терезеге қай тізбек тіреледі?",
+      "options": [
+        "Тек ұлу жүйкесі",
+        "Есту түтігі",
+        "Ортаңғы құлақ сүйекшелері",
+        "Сыртқы құлақ қалқаны"
+      ],
+      "contextId": "bio-ear-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-504",
+      "familyId": "bio-504",
+      "topic": "07",
+      "objective": "Есту жолының кесіндісін оқу: Сигнал түрі",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "39",
+        "page": 161,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Сызбадағы «Cochlear nerve» бойымен бастың ішіне не жетеді?",
+      "options": [
+        "Есту жолындағы ауа",
+        "Жүйке импульстері",
+        "Сүйекшелердің өздері",
+        "Құлақтағы лимфа түгелдей"
+      ],
+      "contextId": "bio-ear-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-505",
+      "familyId": "bio-505",
+      "topic": "07",
+      "objective": "Есту жолының кесіндісін оқу: Ақаулы буынды болжау",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "39",
+        "page": 161,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "C",
+      "prompt": "Жарғақ тербеледі, бірақ суреттегі сүйекшелер байланысы үзіледі. Қай тікелей өзгеріс күтіледі?",
+      "options": [
+        "Ұлуға жететін механикалық тербеліс әлсірейді",
+        "Ұлу жүйкесінің бағыты ауысады",
+        "Қалқан дыбысты мүлде жинамайды",
+        "Сыртқы жолда жаңа сүйекше пайда болады"
+      ],
+      "contextId": "bio-ear-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-506",
+      "familyId": "bio-506",
+      "topic": "03",
+      "objective": "Қақпақшалар мен қан ағынын сызбадан талдау: Сызбадағы кіріс",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "23",
+        "page": 99,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Өкпе веналары сызбадағы қай түспен берілген қуыспен түйіседі?",
+      "options": [
+        "Қызғылт түсті сол жүрекшемен",
+        "Тек оң қарыншамен",
+        "Көк түсті оң жүрекшемен",
+        "Жүректен тыс қолқамен"
+      ],
+      "contextId": "bio-heart-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-507",
+      "familyId": "bio-507",
+      "topic": "03",
+      "objective": "Қақпақшалар мен қан ағынын сызбадан талдау: Орналасуды тану",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "23",
+        "page": 99,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Қызғылт түсті жүрекше мен қарынша арасындағы қақпақша қайсы?",
+      "options": [
+        "Үшжақтаулы қақпақша",
+        "Митрал қақпақша",
+        "Өкпе қақпақшасы",
+        "Қолқа қақпақшасы"
+      ],
+      "contextId": "bio-heart-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-508",
+      "familyId": "bio-508",
+      "topic": "03",
+      "objective": "Қақпақшалар мен қан ағынын сызбадан талдау: Кері ағын",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "23",
+        "page": 102,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Сол қарынша жиырылғанда митрал қақпақша жабылмаса, қанның бір бөлігі қайда кері өтеді?",
+      "options": [
+        "Қуыс венаға",
+        "Өкпе артериясына",
+        "Сол жүрекшеге",
+        "Оң қарыншаға"
+      ],
+      "contextId": "bio-heart-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-509",
+      "familyId": "bio-509",
+      "topic": "03",
+      "objective": "Қақпақшалар мен қан ағынын сызбадан талдау: Тамырларды салыстыру",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "23",
+        "page": 102,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Қолқа мен өкпе артериясы әртүрлі түспен берілген. Олардың ортақ белгісі қайсы?",
+      "options": [
+        "Екеуі де сол жүрекшеге ашылады",
+        "Екеуі де қанды қарыншадан алып шығады",
+        "Екеуі де тек оттекке бай қан тасиды",
+        "Екеуі де қуыс венамен тікелей жалғасады"
+      ],
+      "contextId": "bio-heart-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-510",
+      "familyId": "bio-510",
+      "topic": "03",
+      "objective": "Қақпақшалар мен қан ағынын сызбадан талдау: Цикл кезегін табу",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "23",
+        "page": 102,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "context",
+      "level": "C",
+      "prompt": "Қолқадан жаңа шыққан қан өкпе артериясына барғанша жүректің қандай екі қуысы арқылы ретімен өтеді?",
+      "options": [
+        "Оң қарынша → сол қарынша",
+        "Оң жүрекше → оң қарынша",
+        "Сол жүрекше → оң қарынша",
+        "Сол қарынша → сол жүрекше"
+      ],
+      "contextId": "bio-heart-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-511",
+      "familyId": "bio-511",
+      "topic": "09",
+      "objective": "Өсімдік жасушасының кеңістіктік кесіндісі: Қуысты шектеу",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 30,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Орталық вакуольдегі сұйықтықты цитоплазмадан қай шекара бөліп тұр?",
+      "options": [
+        "Сыртқы жасуша қабырғасы",
+        "Тонопласт",
+        "Криста",
+        "Ядрошық"
+      ],
+      "contextId": "bio-plant-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-512",
+      "familyId": "bio-512",
+      "topic": "09",
+      "objective": "Өсімдік жасушасының кеңістіктік кесіндісі: Органоидті тану",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 28,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "«Nucleolus» белгісі ядро ішіндегі қай құрылымға көрсетілген?",
+      "options": [
+        "Вакуольге",
+        "Ядрошыққа",
+        "Пероксисомаға",
+        "Хлоропластқа"
+      ],
+      "contextId": "bio-plant-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-513",
+      "familyId": "bio-513",
+      "topic": "09",
+      "objective": "Өсімдік жасушасының кеңістіктік кесіндісі: Қабаттардың орналасуын оқу",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 28,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Егер жебе жасуша сыртынан орталық вакуольге қарай жүрсе, плазмалық мембранаға дейін алдымен қай қабатты кесіп өтеді?",
+      "options": [
+        "Тонопластты",
+        "Хлоропласт қабығын",
+        "Жасуша қабырғасын",
+        "Ядроны"
+      ],
+      "contextId": "bio-plant-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-514",
+      "familyId": "bio-514",
+      "topic": "09",
+      "objective": "Өсімдік жасушасының кеңістіктік кесіндісі: Байланыс жолы",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 28,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Суретте көрші өсімдік жасушаларының цитоплазмасын байланыстыра алатын арналар қалай аталады?",
+      "options": [
+        "Тилакоидтер",
+        "Кристалар",
+        "Ядрошықтар",
+        "Плазмодесмалар"
+      ],
+      "contextId": "bio-plant-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-515",
+      "familyId": "bio-515",
+      "topic": "09",
+      "objective": "Өсімдік жасушасының кеңістіктік кесіндісі: Көлем өзгерісін болжау",
+      "source": {
+        "bookId": "bio-11-2020-atamura",
+        "part": 2,
+        "chapter": "Жасушалық биология",
+        "paragraph": "29",
+        "page": 30,
+        "url": "https://okulyk.kz/biologija/814/"
+      },
+      "type": "context",
+      "level": "C",
+      "prompt": "Су тапшылығында суреттегі орталық вакуоль кішірейді. Қабырға сол күйінде қалса, қай көрсеткіштің өзгеруі күтіледі?",
+      "options": [
+        "Қабырғаның қалыңдығы бірден екі есе артады",
+        "Ядро сыртқа қарай өседі",
+        "Қабырғаға түсетін тургор қысымы азаяды",
+        "Барлық пластид жасушадан шығады"
+      ],
+      "contextId": "bio-plant-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-516",
+      "familyId": "bio-516",
+      "topic": "09",
+      "objective": "Митоз кескініндегі бірізді өзгерістер: Сызбаның басталуы",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "31",
+        "page": 136,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Суреттің ең сол жағындағы жасушада тұтас ядро әлі көрінеді. Бұл қай аралық?",
+      "options": [
+        "Анафаза",
+        "Интерфаза",
+        "Телофаза",
+        "Цитокинез"
+      ],
+      "contextId": "bio-mit-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-517",
+      "familyId": "bio-517",
+      "topic": "09",
+      "objective": "Митоз кескініндегі бірізді өзгерістер: Ұршық орны",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "31",
+        "page": 136,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "context",
+      "level": "A",
+      "prompt": "Суретте ұршық жіпшелері жасушаның қай бөліктерінен созылады?",
+      "options": [
+        "Бір ғана хромосоманың ортасынан",
+        "Рибосомалардың бетінен",
+        "Ядрошықтың ішінен",
+        "Қарама-қарсы полюстерінен"
+      ],
+      "contextId": "bio-mit-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-518",
+      "familyId": "bio-518",
+      "topic": "09",
+      "objective": "Митоз кескініндегі бірізді өзгерістер: Екі саты айырмасы",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "31",
+        "page": 137,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Хроматидалар екі шетке ажыраған панельден кейін ядроға қатысты қандай көрініс пайда болады?",
+      "options": [
+        "Ядрошықтардың жасушадан шығуы",
+        "Екі ядроның қалыптаса бастауы",
+        "Бір ядроның алғаш ыдырауы",
+        "Екі ядроның бір ядроға қосылуы"
+      ],
+      "contextId": "bio-mit-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-519",
+      "familyId": "bio-519",
+      "topic": "09",
+      "objective": "Митоз кескініндегі бірізді өзгерістер: Бөліну шекарасы",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "31",
+        "page": 137,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "context",
+      "level": "B",
+      "prompt": "Ең соңғы панельде жасушаның ортасындағы жіңішкеру қай бөлінудің басталғанын білдіреді?",
+      "options": [
+        "Гомологтардың жұптасуын",
+        "ДНҚ репликациясын",
+        "Субстраттың диффузиясын",
+        "Цитоплазманың бөлінуін"
+      ],
+      "contextId": "bio-mit-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-520",
+      "familyId": "bio-520",
+      "topic": "09",
+      "objective": "Митоз кескініндегі бірізді өзгерістер: Үзіліс салдары",
+      "source": {
+        "bookId": "bio-9-2019-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "31",
+        "page": 137,
+        "url": "https://okulyk.kz/biologija/402/"
+      },
+      "type": "context",
+      "level": "C",
+      "prompt": "Ұршық жіпшелері метафазадан кейін хроматидаларды тарта алмады. Сызбаның келесі панеліне тән қай оқиға бұзылады?",
+      "options": [
+        "Интерфазаға дейін болған жасуша өсуі",
+        "Жасуша мембранасының бастапқы түзілуі",
+        "Хроматидалардың екі полюске бөлінуі",
+        "Хромосомалардың профазада тығыздалуы"
+      ],
+      "contextId": "bio-mit-map",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-521",
+      "familyId": "bio-521",
+      "topic": "09",
+      "objective": "Органоидтердің байланысы: Органоид пен өнім",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "1",
+        "page": 6,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Әр құрылымды тікелей түзетін өнімімен сәйкестендіріңіз.",
+      "options": [
+        "Қан плазмасы",
+        "Полипептид",
+        "Фотосинтездік органикалық зат",
+        "Несепнәрдің дайын зәрдегі үлесі"
+      ],
+      "rows": [
+        "Рибосома",
+        "Хлоропласт"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-522",
+      "familyId": "bio-522",
+      "topic": "09",
+      "objective": "Органоидтердің байланысы: Жасуша ортақ құрылымдары",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "1",
+        "page": 5,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Қалыпты бактерия мен өсімдік жасушасына ортақ құрылымдарды таңдаңыз.",
+      "options": [
+        "Гольджи жиынтығы",
+        "Хлоропласт",
+        "Мембраналы ядро",
+        "Плазмалық мембрана",
+        "ДНҚ",
+        "Рибосома"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-523",
+      "familyId": "bio-523",
+      "topic": "09",
+      "objective": "Органоидтердің байланысы: Цитоплазмадағы синтез",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "1",
+        "page": 6,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Мембранасы жоқ қандай ұсақ органоид Гольджиге жеткізілетін кейбір нәруыздарды синтездейді?",
+      "options": [
+        "Вакуоль",
+        "Лизосома",
+        "Рибосома",
+        "Центриоль"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-524",
+      "familyId": "bio-524",
+      "topic": "09",
+      "objective": "Ұлпаның бастапқы қызметін ажырату: Өркен ұлпалары",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "2",
+        "page": 8,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Өсімдік бөлігін басым ұлпасымен сәйкестендіріңіз.",
+      "options": [
+        "Жүйке ұлпасы",
+        "Қан ұлпасы",
+        "Жабын ұлпа",
+        "Түзуші ұлпа"
+      ],
+      "rows": [
+        "Өркеннің өсу ұшы",
+        "Ағаштың сыртқы қабығы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-525",
+      "familyId": "bio-525",
+      "topic": "09",
+      "objective": "Ұлпаның бастапқы қызметін ажырату: Өткізгіш ұлпалар",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Жасушалық биология",
+        "paragraph": "2",
+        "page": 8,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Мүше ішінде алысқа зат жеткізетін өсімдік ұлпаларын таңдаңыз.",
+      "options": [
+        "Луб",
+        "Сүйек кемігі",
+        "Түзуші ұлпа",
+        "Тоз",
+        "Тері эпителийі",
+        "Сүрек"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-526",
+      "familyId": "bio-526",
+      "topic": "01",
+      "objective": "Сыртқы белгілерді диагностикалық кілтте қолдану: Топтық белгілер",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың көптүрлілігі",
+        "paragraph": "9",
+        "page": 40,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Буынаяқтыларға тән екі жалпы белгіні таңдаңыз.",
+      "options": [
+        "Сыртқы хитинді жабын",
+        "Омыртқа жотасы",
+        "Буынсыз бұлшықетті аяқ",
+        "Желілі жүйке түтігі",
+        "Бунақты аяқтар",
+        "Гүлсерік"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-527",
+      "familyId": "bio-527",
+      "topic": "01",
+      "objective": "Сыртқы белгілерді диагностикалық кілтте қолдану: Белгі бойынша ажырату",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың көптүрлілігі",
+        "paragraph": "9",
+        "page": 41,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Ағзаны ересек дараның негізгі белгісімен сәйкестендіріңіз.",
+      "options": [
+        "Омыртқа жотасы",
+        "Бір тұтас бұлшықетті аяқ",
+        "Төрт жұп жүретін аяқ",
+        "Үш жұп жүретін аяқ"
+      ],
+      "rows": [
+        "Өрмекші",
+        "Қоңыз"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-528",
+      "familyId": "bio-528",
+      "topic": "01",
+      "objective": "Сыртқы белгілерді диагностикалық кілтте қолдану: Сегменттің мәні",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзалардың көптүрлілігі",
+        "paragraph": "9",
+        "page": 40,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Буынаяқтының денесінде бірнеше бунақ көрінді. Олар қандай құрылымдық бірліктерге сәйкес?",
+      "options": [
+        "Қан тамырына",
+        "Жеке жасуша ядроларына",
+        "Өзекше қуысымен ғана",
+        "Дене сегменттеріне"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-529",
+      "familyId": "bio-529",
+      "topic": "02",
+      "objective": "Асқорыту мүшелерінің қызметін ажырату: Екі ажыраған қызмет",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "10",
+        "page": 45,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Жауынқұрттағы бөлімді функциясымен сәйкестендіріңіз.",
+      "options": [
+        "Қоректі уақытша жинау",
+        "Қорытылған заттарды сіңіру",
+        "Газ алмасуды іске асыру",
+        "Жұмыртқаны сақтау"
+      ],
+      "rows": [
+        "Жемсау",
+        "Ішек"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-530",
+      "familyId": "bio-530",
+      "topic": "02",
+      "objective": "Асқорыту мүшелерінің қызметін ажырату: Күйіс салдарын байланыстыру",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "10",
+        "page": 46,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "B",
+      "prompt": "Сиыр қоректі қайта шайнайды. Бұл әрекет өсімдік тініне тікелей қалай әсер етеді?",
+      "options": [
+        "Оны механикалық ұсақтайды",
+        "Өсімдік жасушасын қайта өсіреді",
+        "Сілекейдің бөлінуін толық тоқтатады",
+        "Қарынның барлық микробын бірден жояды"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-531",
+      "familyId": "bio-531",
+      "topic": "02",
+      "objective": "Асқорыту мүшелерінің қызметін ажырату: Топты тану",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "10",
+        "page": 46,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Көп бөлімді қарны бар күйіс қайыратын жануарларды таңдаңыз.",
+      "options": [
+        "Мысық",
+        "Қой",
+        "Жылқы",
+        "Ит",
+        "Ешкі",
+        "Сиыр"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-532",
+      "familyId": "bio-532",
+      "topic": "02",
+      "objective": "Тіс пішінін қоректі өңдеу қызметімен байланыстыру: Ауыздағы қызметтер",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "11",
+        "page": 51,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Тісті басым қызметімен сәйкестендіріңіз.",
+      "options": [
+        "Тістеп кесу",
+        "Тіс ұлпасын қоректендіру",
+        "Дәмді жүйкеге жеткізу",
+        "Жаншу және үгу"
+      ],
+      "rows": [
+        "Күрек тіс",
+        "Үлкен азу тіс"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-533",
+      "familyId": "bio-533",
+      "topic": "02",
+      "objective": "Тіс пішінін қоректі өңдеу қызметімен байланыстыру: Тістің көрінетін бөлігі",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "11",
+        "page": 50,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Тістің қызыл иектен жоғары тұрған бөлігін қалай атайды?",
+      "options": [
+        "Түбір өзегі",
+        "Жүйке",
+        "Сауыт",
+        "Түбір"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-534",
+      "familyId": "bio-534",
+      "topic": "02",
+      "objective": "Тіс пішінін қоректі өңдеу қызметімен байланыстыру: Тіс ұлпасының құрамы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "11",
+        "page": 51,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Тістің жұмсақ ұлпасында кездесетін екі құрылымды таңдаңыз.",
+      "options": [
+        "Жүйке талшықтары",
+        "Альвеола ауасы",
+        "Ми сүйегі",
+        "Кіреуке кристалдары",
+        "Қан тамырлары",
+        "Тіл бүртіктері"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-535",
+      "familyId": "bio-535",
+      "topic": "02",
+      "objective": "Асқорыту жүйесінің механикалық және химиялық қызметі: Ауыздағы механика",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "12",
+        "page": 54,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Ауызда тағамды механикалық ұсақтайтын негізгі құрылымдар қайсы?",
+      "options": [
+        "Тістер",
+        "Ішек бүрлері",
+        "Өт өзектері",
+        "Бауыр жасушалары"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-536",
+      "familyId": "bio-536",
+      "topic": "02",
+      "objective": "Асқорыту жүйесінің механикалық және химиялық қызметі: Ас түйірін жылжыту",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "12",
+        "page": 54,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Ауызда қоректі сілекеймен араластырып, жұтуға көмектесетін мүше қайсы?",
+      "options": [
+        "Көкбауыр",
+        "Өңеш",
+        "Көмей",
+        "Тіл"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-537",
+      "familyId": "bio-537",
+      "topic": "02",
+      "objective": "Асқорыту жүйесінің механикалық және химиялық қызметі: Өт жиналатын қуысты тану",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "12",
+        "page": 55,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бауыр түзген өт ішекке түспес бұрын қайда уақытша жиналады?",
+      "options": [
+        "Жұтқыншақта",
+        "Ұйқы безінде",
+        "Өт қабында",
+        "Тоқ ішекте"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-538",
+      "familyId": "bio-538",
+      "topic": "02",
+      "objective": "Асқорыту жүйесінің механикалық және химиялық қызметі: Сіңіру жолдары",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "12",
+        "page": 55,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "B",
+      "prompt": "Аш ішектің бүрлерінен қорытылған заттар өте алатын орталарды таңдаңыз.",
+      "options": [
+        "Бүйрек астауы",
+        "Өт қабындағы өт",
+        "Альвеола ауасы",
+        "Қан",
+        "Өңеш қуысы",
+        "Лимфа"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-539",
+      "familyId": "bio-539",
+      "topic": "02",
+      "objective": "Асқорыту жүйесінің механикалық және химиялық қызметі: Асқорыту сөлдерінің жолы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "12",
+        "page": 55,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Құрылымды қызметімен сәйкестендіріңіз.",
+      "options": [
+        "Өтті ұлтабарға жеткізу жолының бөлігі",
+        "Асты жұтқыншақтан жылжыту",
+        "Ұйқыбез сөлін ұлтабарға жеткізу жолының бөлігі",
+        "Қанның өкпеден қайтуы"
+      ],
+      "rows": [
+        "Ұйқы безінің өзегі",
+        "Өт қабының өзегі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-540",
+      "familyId": "bio-540",
+      "topic": "02",
+      "objective": "Дәрумен күйін нақты сөзбен белгілеу: Жетіспеушілік",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "14",
+        "page": 63,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Белгілі дәрумен мүлдем жоғалмаған, бірақ ағзаға жеткіліксіз. Мұндай күй қалай аталады?",
+      "options": [
+        "Тотығу",
+        "Гиповитаминоз",
+        "Қанның ұюы",
+        "Гипервитаминоз"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-541",
+      "familyId": "bio-541",
+      "topic": "02",
+      "objective": "Дәрумен күйін нақты сөзбен белгілеу: Қор мөлшерін жіктеу",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қоректену",
+        "paragraph": "14",
+        "page": 63,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Дәрумен күйін анықтамасымен сәйкестендіріңіз.",
+      "options": [
+        "Оттектің өкпеде алмасуы",
+        "Қан жасушаларының ыдырауы",
+        "Дәруменнің шамадан тыс болуы",
+        "Нақты дәруменнің ауыр тапшылығы"
+      ],
+      "rows": [
+        "Авитаминоз",
+        "Гипервитаминоз"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-542",
+      "familyId": "bio-542",
+      "topic": "03",
+      "objective": "Ішкі ортаның тасымалдаушы жолын табу: Сигнал тасымалы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "16",
+        "page": 72,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Ішкі секреция безі шығарған гормонды алыс мүшеге қандай сұйық орта тасымалдайды?",
+      "options": [
+        "Өт",
+        "Сілекей",
+        "Зәр",
+        "Қан"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-543",
+      "familyId": "bio-543",
+      "topic": "03",
+      "objective": "Ішкі ортаның тасымалдаушы жолын табу: Жасушаға дейінгі жол",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "16",
+        "page": 72,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Ішкі сұйық ортаны басым қызметімен сәйкестендіріңіз.",
+      "options": [
+        "Зәрді қуықта сақтау",
+        "Жасушалар мен қылтамырлар арасында алмасуға қатысу",
+        "Тамырлар ішінде алысқа зат тасымалдау",
+        "Қоректі өңеште жылжыту"
+      ],
+      "rows": [
+        "Қан",
+        "Ұлпа сұйықтығы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-544",
+      "familyId": "bio-544",
+      "topic": "03",
+      "objective": "Ішкі ортаның тасымалдаушы жолын табу: Лимфа түйінінің орналасуы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "16",
+        "page": 73,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "B",
+      "prompt": "Лимфа түйіндері қай жүйенің тамырларының бойында орналасады?",
+      "options": [
+        "Өт жолдары",
+        "Лимфа жүйесі",
+        "Өкпе бронхылары",
+        "Несепағар жүйесі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-545",
+      "familyId": "bio-545",
+      "topic": "03",
+      "objective": "Қан жасушаларының рөлдерін ажырату: Қан бөлшектерін табу",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "17",
+        "page": 78,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Қанның формалы элементтеріне жататындарды таңдаңыз.",
+      "options": [
+        "Еріген глюкоза",
+        "Тромбоциттер",
+        "Эритроциттер",
+        "Плазма суы",
+        "Лейкоциттер",
+        "Фибриноген молекулалары"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-546",
+      "familyId": "bio-546",
+      "topic": "03",
+      "objective": "Қан жасушаларының рөлдерін ажырату: Плазмадағы еріткіш",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "17",
+        "page": 77,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қан плазмасындағы еріген заттар үшін негізгі еріткіш қандай?",
+      "options": [
+        "Фибрин",
+        "Су",
+        "Гемоглобин",
+        "Хитин"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-547",
+      "familyId": "bio-547",
+      "topic": "03",
+      "objective": "Қан жасушаларының рөлдерін ажырату: Қорғаныш жасушасы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "17",
+        "page": 78,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қанда бөгде бөлшектерге жауап беретін жасушалар тобы қайсы?",
+      "options": [
+        "Тромбоциттер",
+        "Эритроциттер",
+        "Қылтамырлар",
+        "Лейкоциттер"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-548",
+      "familyId": "bio-548",
+      "topic": "03",
+      "objective": "Қан жасушаларының рөлдерін ажырату: Плазма компоненттері",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "17",
+        "page": 77,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Плазма құрамбөлігін негізгі қызметімен сәйкестендіріңіз.",
+      "options": [
+        "Теріге меланин беру",
+        "Оттекті төрт геммен тасымалдау",
+        "Еріген заттарға орта болу",
+        "Ұюда фибринге айналу"
+      ],
+      "rows": [
+        "Су",
+        "Фибриноген"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-549",
+      "familyId": "bio-549",
+      "topic": "04",
+      "objective": "Газ алмасу бетін және бағытын сипаттау: Газ қозғалысы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "25",
+        "page": 109,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Өкпедегі газды таза диффузиялық бағытымен сәйкестендіріңіз.",
+      "options": [
+        "Тек өңешке",
+        "Қаннан альвеола ауасына",
+        "Альвеола ауасынан қанға",
+        "Тек қуыққа"
+      ],
+      "rows": [
+        "Оттек",
+        "Көмірқышқыл газы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-550",
+      "familyId": "bio-550",
+      "topic": "04",
+      "objective": "Газ алмасу бетін және бағытын сипаттау: Газ алмасу бетінің бейімделісі",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "25",
+        "page": 109,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Өкпеде газ алмасуға жағдай жасайтын белгілерді таңдаңыз.",
+      "options": [
+        "Қабырғасы жұқа альвеолалар",
+        "Альвеолалар өт жинайды",
+        "Өкпеде қан тамыры мүлде жоқ",
+        "Альвеоланы қалың сүйек қоршайды",
+        "Альвеолалар айналасындағы қылтамыр торы",
+        "Альвеолалардың жиынтық үлкен беті"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-551",
+      "familyId": "bio-551",
+      "topic": "04",
+      "objective": "Газ алмасу бетін және бағытын сипаттау: Бронхиола соңы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "25",
+        "page": 109,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Ауа өкпе көпіршіктеріне ірі бронхыдан кейін қандай ұсақ тармақтармен жетеді?",
+      "options": [
+        "Бронхиолалармен",
+        "Қан веналарымен",
+        "Өт жолдарымен",
+        "Өңеш өзектерімен"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-552",
+      "familyId": "bio-552",
+      "topic": "04",
+      "objective": "Көлем мен қысым өзгерістерін реттеу: Тыныс кезеңдері",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "26",
+        "page": 112,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "B",
+      "prompt": "Үдерісті кеуде қуысының негізгі өзгерісімен сәйкестендіріңіз.",
+      "options": [
+        "Көлем артады",
+        "Көлем кемиді",
+        "Жүрекше көлемі жойылады",
+        "Көкет пішіні еш өзгермейді"
+      ],
+      "rows": [
+        "Қалыпты дем алу",
+        "Қалыпты дем шығару"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-553",
+      "familyId": "bio-553",
+      "topic": "04",
+      "objective": "Көлем мен қысым өзгерістерін реттеу: Көкеттің қозғалысы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Тыныс алу",
+        "paragraph": "26",
+        "page": 112,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қалыпты дем алғанда жиырылған көкет қай жаққа жылжиды?",
+      "options": [
+        "Тұрақты қалады",
+        "Тек оңға",
+        "Төмен қарай",
+        "Басқа қарай жоғары"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-554",
+      "familyId": "bio-554",
+      "topic": "05",
+      "objective": "Шығару жүйесінің мүшелерін кезеңдермен салыстыру: Жинау және шығару",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Зәр жолы мүшесін қызметімен сәйкестендіріңіз.",
+      "options": [
+        "Қанның қылтамыр сүзгісі",
+        "Тыныс ауасын өткізу",
+        "Зәрді ағзадан сыртқа шығару",
+        "Зәрді уақытша жинау"
+      ],
+      "rows": [
+        "Қуық",
+        "Зәр шығару түтігі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-555",
+      "familyId": "bio-555",
+      "topic": "05",
+      "objective": "Шығару жүйесінің мүшелерін кезеңдермен салыстыру: Қуыс қабаттары",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 119,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Оқулық бойынша несепағар қабырғасына кіретін қабаттарды таңдаңыз.",
+      "options": [
+        "Шыны тәрізді дене",
+        "Көлденең жолақты тек қаңқа бұлшық еті",
+        "Дәнекер ұлпа",
+        "Эпителий",
+        "Бірыңғай салалы бұлшық ет",
+        "Сүйек кемігі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-556",
+      "familyId": "bio-556",
+      "topic": "05",
+      "objective": "Шығару жүйесінің мүшелерін кезеңдермен салыстыру: Пирамида орны",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 119,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бүйректің пирамидалары негізінен қай қабатта орналасады?",
+      "options": [
+        "Тек қыртысты қабатта",
+        "Қуық эпителийінде",
+        "Несепағардың сыртында",
+        "Ми қабатында"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-557",
+      "familyId": "bio-557",
+      "topic": "05",
+      "objective": "Шығару жүйесінің мүшелерін кезеңдермен салыстыру: Қуық бұлшық еті",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "28",
+        "page": 120,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Зәр сыртқа шыққанда қуық қабырғасының бұлшық еті қандай әрекет етеді?",
+      "options": [
+        "Сүйекке айналады",
+        "Гүлдейді",
+        "Жиырылады",
+        "Хлорофилл түзеді"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-558",
+      "familyId": "bio-558",
+      "topic": "05",
+      "objective": "Тері қабаттары мен қосалқыларын байланыстыру: Тері бөліктері",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "29",
+        "page": 122,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Тері бөлігін орналасуымен сәйкестендіріңіз.",
+      "options": [
+        "Эпидермистің үстіндегі сүйек",
+        "Ең сыртқы қабат",
+        "Дерманың астында",
+        "Тек шаш талшығының ішінде"
+      ],
+      "rows": [
+        "Эпидермис",
+        "Теріасты май жасұнығы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-559",
+      "familyId": "bio-559",
+      "topic": "05",
+      "objective": "Тері қабаттары мен қосалқыларын байланыстыру: Тері қабатының құрамдары",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "29",
+        "page": 123,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Дермада орналасатын құрылымдарды таңдаңыз.",
+      "options": [
+        "Өкпе көпіршігі",
+        "Түк түбірі",
+        "Тер безі",
+        "Жұлын қуысы",
+        "Қан тамырлары",
+        "Бүйрек шумағы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-560",
+      "familyId": "bio-560",
+      "topic": "05",
+      "objective": "Тері қабаттары мен қосалқыларын байланыстыру: Түкті көтеру",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Бөліп шығару",
+        "paragraph": "29",
+        "page": 123,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Суықта «түршіккен тері» пайда болғанда түктің орналасуы қалай өзгереді?",
+      "options": [
+        "Түгі жылдам түсіп қалады",
+        "Тамыры сыртқа шығады",
+        "Неғұрлым тік тұрады",
+        "Тұтастай мүйізді қабатқа айналады"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-561",
+      "familyId": "bio-561",
+      "topic": "06",
+      "objective": "Адам қаңқасының аймақтарын тану: Сызбаны оқу",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "31",
+        "page": 129,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қаңқа суретінде «sternum» белгісі кеуде ортасындағы қай сүйекке көрсетілген?",
+      "options": [
+        "Ортан жілікке",
+        "Жауырынға",
+        "Төс сүйегіне",
+        "Тізе тобығына"
+      ],
+      "mediaId": "bio-skel-commons",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-562",
+      "familyId": "bio-562",
+      "topic": "06",
+      "objective": "Адам қаңқасының аймақтарын тану: Қол сүйектерін тану",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "31",
+        "page": 132,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қаңқа сызбасында «humerus» белгісі иық пен шынтақ арасындағы қай сүйекке бағытталған?",
+      "options": [
+        "Төс сүйегіне",
+        "Ортан жілікке",
+        "Асықты жілікке",
+        "Тоқпан жілікке"
+      ],
+      "mediaId": "bio-skel-commons",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-563",
+      "familyId": "bio-563",
+      "topic": "06",
+      "objective": "Адам қаңқасының аймақтарын тану: Аяқтағы орнын оқу",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "31",
+        "page": 132,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Суретте санның жалғыз ұзын сүйегі «femur» деп белгіленген. Қазақша атауы қандай?",
+      "options": [
+        "Тоқпан жілік",
+        "Кәрі жілік",
+        "Шынтақ сүйегі",
+        "Ортан жілік"
+      ],
+      "mediaId": "bio-skel-commons",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-564",
+      "familyId": "bio-564",
+      "topic": "06",
+      "objective": "Адам қаңқасының аймақтарын тану: Білектегі жұп сүйекті оқу",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "31",
+        "page": 132,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "B",
+      "prompt": "Қаңқа сызбасындағы шынтақ пен білезіктің арасындағы сүйектерді таңдаңыз.",
+      "options": [
+        "Төс сүйегі",
+        "Тоқпан жілік",
+        "Шынтақ сүйегі",
+        "Жауырын",
+        "Асықты жілік",
+        "Кәрі жілік"
+      ],
+      "mediaId": "bio-skel-commons",
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-565",
+      "familyId": "bio-565",
+      "topic": "06",
+      "objective": "Сүйектің ішкі құрылысы мен тіректі салыстыру: Тығыз қабат",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "32",
+        "page": 134,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Ұзын сүйектің ортаңғы бөлігіне берік тірек беретін сыртқы сүйек заты қалай аталады?",
+      "options": [
+        "Тығыз сүйек заты",
+        "Теріасты майы",
+        "Сары сүйек кемігі",
+        "Қан плазмасы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-566",
+      "familyId": "bio-566",
+      "topic": "06",
+      "objective": "Сүйектің ішкі құрылысы мен тіректі салыстыру: Сүйек қызметі",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "32",
+        "page": 134,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Сүйек жүйесінің негізгі қызметтерін таңдаңыз.",
+      "options": [
+        "Бұлшық етпен бірге қозғалысқа қатысу",
+        "Өт бөлу",
+        "Денеге тірек болу",
+        "Фотосинтез жасау",
+        "Дыбыс толқынын генерациялау",
+        "Мүшелерді қорғау"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-567",
+      "familyId": "bio-567",
+      "topic": "06",
+      "objective": "Буынның қоршаушы бөліктерін ажырату: Буын шекарасы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "34",
+        "page": 140,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қозғалмалы сүйек ұштарын қоршап, буын қуысын тұйық ұстайтын құрылым қайсы?",
+      "options": [
+        "Буын қапшығы",
+        "Жұлын жүйкесі",
+        "Қызыл сүйек кемігі",
+        "Тіс кіреукесі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-568",
+      "familyId": "bio-568",
+      "topic": "06",
+      "objective": "Буынның қоршаушы бөліктерін ажырату: Құрылым атаулары",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Қозғалыс. Биофизика",
+        "paragraph": "34",
+        "page": 140,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Қозғалмалы буынға тән бөліктерді таңдаңыз.",
+      "options": [
+        "Буын сұйықтығы",
+        "Буын шеміршегі",
+        "Альвеола",
+        "Несепағар",
+        "Буын қапшығы",
+        "Жүрекше"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-569",
+      "familyId": "bio-569",
+      "topic": "07",
+      "objective": "Көз мүшелерінің қызметін ажырату: Жарық саңылауы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "38",
+        "page": 156,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Көздің нұрлы қабығының ортасындағы тесік қалай аталады?",
+      "options": [
+        "Тор қабық",
+        "Қарашық",
+        "Ақ қабық",
+        "Шыны тәрізді дене"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-570",
+      "familyId": "bio-570",
+      "topic": "07",
+      "objective": "Көз мүшелерінің қызметін ажырату: Мөлдір линза",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "38",
+        "page": 156,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қарашықтан кейін орналасып, сәулелерді сындыруға қатысатын мөлдір құрылым қайсы?",
+      "options": [
+        "Көзбұршақ",
+        "Нұрлы қабық",
+        "Дабыл жарғағы",
+        "Көру жүйкесі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-571",
+      "familyId": "bio-571",
+      "topic": "07",
+      "objective": "Көз мүшелерінің қызметін ажырату: Көру рецепторлары",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "38",
+        "page": 157,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Тор қабықтың фоторецепторларын таңдаңыз.",
+      "options": [
+        "Тромбоциттер",
+        "Миоциттер",
+        "Таяқшалар",
+        "Эритроциттер",
+        "Подоциттер",
+        "Құтышалар"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-572",
+      "familyId": "bio-572",
+      "topic": "07",
+      "objective": "Секреция жолдарының айырмасын тану: Екі без жолы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "41",
+        "page": 167,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Без түрін бөліндінің бағытымен сәйкестендіріңіз.",
+      "options": [
+        "Хромосоманы өзекпен шығару",
+        "Сөлді өзек арқылы бетке не қуысқа бөлу",
+        "Қан жасушасын асқазанға жіберу",
+        "Гормонды ішкі ортаға бөлу"
+      ],
+      "rows": [
+        "Ішкі секреция безі",
+        "Сыртқы секреция безі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-573",
+      "familyId": "bio-573",
+      "topic": "07",
+      "objective": "Секреция жолдарының айырмасын тану: Өзекті безді табу",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "41",
+        "page": 168,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Қай без бөліндісін ауыз қуысына өзек арқылы жеткізеді?",
+      "options": [
+        "Қалқанша без",
+        "Сілекей безі",
+        "Қалқаншамаңы безі",
+        "Гипофиз"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-574",
+      "familyId": "bio-574",
+      "topic": "09",
+      "objective": "Бөліну өнімдерін салыстыру: Қалыпты гаплоидты құрылымдар",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "45",
+        "page": 182,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Адамның қалыпты гаплоидты жыныс жасушаларын таңдаңыз.",
+      "options": [
+        "Тері жасушасы",
+        "Жұмыртқа жасушасы",
+        "Бауыр жасушасы",
+        "Сперматозоид",
+        "Сүйек жасушасы",
+        "Зигота"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-575",
+      "familyId": "bio-575",
+      "topic": "09",
+      "objective": "Бөліну өнімдерін салыстыру: Жасуша санының артуы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Жасушалық цикл",
+        "paragraph": "45",
+        "page": 181,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "B",
+      "prompt": "Бір жасуша митоздан өтті, содан кейін екі ұрпақ жасушасы да бір рет бөлінді. Ақырында неше жасуша бар?",
+      "options": [
+        "Бір",
+        "Үш",
+        "Төрт",
+        "Екі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-576",
+      "familyId": "bio-576",
+      "topic": "08",
+      "objective": "Споралы өсімдіктердегі ұрпақтардың орнын түсіну: Ұрпақ пен өнім",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "47",
+        "page": 191,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Ұрпақты түзетін өнімімен сәйкестендіріңіз.",
+      "options": [
+        "Гаметалар",
+        "Споралар",
+        "Өт қышқылдары",
+        "Тек тозаң қаптары"
+      ],
+      "rows": [
+        "Гаметофит",
+        "Спорофит"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-577",
+      "familyId": "bio-577",
+      "topic": "08",
+      "objective": "Споралы өсімдіктердегі ұрпақтардың орнын түсіну: Қырықжапырақ спорофиті",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "47",
+        "page": 192,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Кәдімгі ірі жапырақты қырықжапырақ қай ұрпаққа жатады?",
+      "options": [
+        "Спорофит",
+        "Полярлық денешік",
+        "Гаметофит",
+        "Зигота ғана"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-578",
+      "familyId": "bio-578",
+      "topic": "08",
+      "objective": "Тұқымды өсімдіктердегі қорғанышты салыстыру: Ашықтұқымды белгілері",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "48",
+        "page": 195,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Қарағайдың көбею құрылымдарына тән белгілерді таңдаңыз.",
+      "options": [
+        "Тозаң түзіледі",
+        "Тұқымбүршігі бүр қабыршағында орналасады",
+        "Тұқымы міндетті түрде етті жемістің ішінде",
+        "Аналық бүрде жатын болады",
+        "Аталық және аналық бүрлер болады",
+        "Гүл күлтесі дәнді қоршайды"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-579",
+      "familyId": "bio-579",
+      "topic": "08",
+      "objective": "Тұқымды өсімдіктердегі қорғанышты салыстыру: Тұқым қорын тану",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Көбею",
+        "paragraph": "48",
+        "page": 196,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Дәндегі ұрыққа өну басында қорек беретін ұлпа қалай аталады?",
+      "options": [
+        "Ксилема",
+        "Эндосперм",
+        "Эпидермис",
+        "Тозаңқап"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-580",
+      "familyId": "bio-580",
+      "topic": "08",
+      "objective": "Ұрықтық қабаттардың болашақ ұлпаларын ажырату: Ішкі қабат",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Өсу және даму",
+        "paragraph": "49",
+        "page": 199,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Ерте гаструланың ішкі ұрық жапырақшасы қалай аталады?",
+      "options": [
+        "Тонопласт",
+        "Эктодерма",
+        "Энтодерма",
+        "Мезодерма"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-581",
+      "familyId": "bio-581",
+      "topic": "08",
+      "objective": "Ұрықтық қабаттардың болашақ ұлпаларын ажырату: Жүйке түтігі",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Өсу және даму",
+        "paragraph": "49",
+        "page": 199,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Омыртқалы ұрығында жүйке түтігі қалыптасатын саты қалай аталады?",
+      "options": [
+        "Нейрула",
+        "Гамета",
+        "Зигота",
+        "Бластула"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-582",
+      "familyId": "bio-582",
+      "topic": "08",
+      "objective": "Ұрықтық қабаттардың болашақ ұлпаларын ажырату: Ұрықтық сатылар",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Өсу және даму",
+        "paragraph": "49",
+        "page": 198,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Эмбриогенездің негізгі сатыларына жататындарды таңдаңыз.",
+      "options": [
+        "Қартаю",
+        "Нейрула",
+        "Гаструла",
+        "Маусымдық түлеу",
+        "Бластула",
+        "Жыныстық жетілу"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-583",
+      "familyId": "bio-583",
+      "topic": "01",
+      "objective": "Экожүйені құрайтын трофикалық рөлдерді ажырату: Қорек айналымы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "54",
+        "page": 219,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "match",
+      "level": "A",
+      "prompt": "Экожүйе қатысушысын рөлімен сәйкестендіріңіз.",
+      "options": [
+        "Абиотикалық фактор",
+        "Продуцент",
+        "Бірінші реттік жануар консументі",
+        "Редуцент"
+      ],
+      "rows": [
+        "Жасыл балдыр",
+        "Өлі қалдықты ыдырататын саңырауқұлақ"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-584",
+      "familyId": "bio-584",
+      "topic": "01",
+      "objective": "Экожүйені құрайтын трофикалық рөлдерді ажырату: Жансыз және тірі ортаның жиынтығы",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "54",
+        "page": 219,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Көлдің суы, жарығы және ондағы тірі қауымдастық бірге нені құрайды?",
+      "options": [
+        "Экожүйені",
+        "Бір ұлпаны",
+        "Бір дараны",
+        "Тек популяцияны"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-585",
+      "familyId": "bio-585",
+      "topic": "01",
+      "objective": "Популяция сипаттамасының мағынасын қолдану: Жыныстық құрам",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "55",
+        "page": 225,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Аталықтар мен аналықтардың үлесі қандай сипаттаманы береді?",
+      "options": [
+        "Жыныстық құрылым",
+        "Экожүйенің көлемі",
+        "Жастық құрылым",
+        "Түрлердің жүйелік орны"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-586",
+      "familyId": "bio-586",
+      "topic": "01",
+      "objective": "Популяция сипаттамасының мағынасын қолдану: Дара санын тікелей арттыру шарттары",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "55",
+        "page": 224,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "multi",
+      "level": "A",
+      "prompt": "Басқа өзгеріс болмаса, жергілікті популяцияның даралар санын арттыратын ағындарды таңдаңыз.",
+      "options": [
+        "Өлім",
+        "Басқа жерге кету",
+        "Орта температурасының атауын ауыстыру",
+        "Өлшем бірлігін өзгерту",
+        "Туу",
+        "Басқа жерден қоныс аударып келу"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-587",
+      "familyId": "bio-587",
+      "topic": "01",
+      "objective": "Өзара әрекет нәтижесін түрлер бойынша ажырату: Екі ағзаға пайда",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "56",
+        "page": 228,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Екі түрдің әрқайсысы бірге тіршілік еткенде ресурс алады. Бұл байланыстың жалпы атауы қандай?",
+      "options": [
+        "Бәсекелестік",
+        "Өзара пайдалы селбестік",
+        "Біржақты жыртқыштық",
+        "Бейтараптық"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-588",
+      "familyId": "bio-588",
+      "topic": "01",
+      "objective": "Өзара әрекет нәтижесін түрлер бойынша ажырату: Селбестік өлшемі",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "56",
+        "page": 228,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "B",
+      "prompt": "Бір ағзаның пайдасы байқалды, екіншісінің жағдайы өлшенбеді. Екеуіне пайдалы байланыс деу үшін не жетіспейді?",
+      "options": [
+        "Қағаз қалыңдығы",
+        "Тек бірінші ағзаның қосымша суреті",
+        "Ағзаның атауының аудармасы",
+        "Екінші ағзаға тиген әсер дерегі"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-589",
+      "familyId": "bio-589",
+      "topic": "01",
+      "objective": "Жүйелік санаттардың ауқымын ажырату",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзаларды жүйелеу",
+        "paragraph": "8",
+        "page": 31,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бірнеше жақын түр кіретін келесі жоғары санат қандай?",
+      "options": [
+        "Туыс",
+        "Класс",
+        "Отряд",
+        "Түр"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-590",
+      "familyId": "bio-590",
+      "topic": "01",
+      "objective": "Жүйелік санаттардың ауқымын ажырату",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзаларды жүйелеу",
+        "paragraph": "8",
+        "page": 31,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Екі дара бір түрге жатады. Екеуіне ортақ ең тар санат қайсы?",
+      "options": [
+        "Отряд",
+        "Класс",
+        "Түр",
+        "Тип"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-591",
+      "familyId": "bio-591",
+      "topic": "01",
+      "objective": "Жүйелік санаттардың ауқымын ажырату",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Тірі ағзаларды жүйелеу",
+        "paragraph": "8",
+        "page": 31,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Берілген санаттардың қайсысы ең кең топ?",
+      "options": [
+        "Түр",
+        "Патшалық",
+        "Тип",
+        "Класс"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-592",
+      "familyId": "bio-592",
+      "topic": "01",
+      "objective": "Трофикалық байланыстарды есептік жағдаймен түсіндіру: Бастапқы қорек",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Экожүйелер",
+        "paragraph": "2",
+        "page": 8,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Өсімдік → қоян → түлкі тізбегінің алғашқы буыны қайсы?",
+      "options": [
+        "Түлкі",
+        "Қоян",
+        "Өсімдік",
+        "Үшеуі де"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-593",
+      "familyId": "bio-593",
+      "topic": "01",
+      "objective": "Трофикалық байланыстарды есептік жағдаймен түсіндіру: Баламалы байланыс",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Экожүйелер",
+        "paragraph": "2",
+        "page": 10,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "B",
+      "prompt": "Бір өсімдікті қоян да, бұғы да жейді. Бұл екі байланыс біріккенде қандай сызба пайда болады?",
+      "options": [
+        "Қоректік тордың бөлігі",
+        "Ағзаның даму циклі",
+        "Тек жыныстық құрылым",
+        "Бір ғана сызықтық тізбек"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-594",
+      "familyId": "bio-594",
+      "topic": "03",
+      "objective": "Сабақтың өткізгіш қабаттарын ажырату: Ішкі бағыт",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "17",
+        "page": 65,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Камбий ішке қарай негізінен қай өткізгіш ұлпаны қосады?",
+      "options": [
+        "Тоз",
+        "Луб",
+        "Тамыр оймақшасы",
+        "Сүрек"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-595",
+      "familyId": "bio-595",
+      "topic": "03",
+      "objective": "Сабақтың өткізгіш қабаттарын ажырату: Сыртқы бағыт",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "17",
+        "page": 65,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Камбий сыртқа қарай қандай өткізгіш ұлпа түзеді?",
+      "options": [
+        "Өзек",
+        "Луб",
+        "Шеміршек",
+        "Сүрек"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-596",
+      "familyId": "bio-596",
+      "topic": "03",
+      "objective": "Тамыр бойымен ұлпалардың өсуін ажырату: Митоз белсенетін жер",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "18",
+        "page": 69,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Оймақшаның артында өте ұсақ жасушалар үнемі көбейеді. Бұл қай аймақ?",
+      "options": [
+        "Өткізу аймағы",
+        "Бөліну аймағы",
+        "Сору аймағы",
+        "Тамыр мойны"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-597",
+      "familyId": "bio-597",
+      "topic": "03",
+      "objective": "Тамыр бойымен ұлпалардың өсуін ажырату: Ұзару кезеңі",
+      "source": {
+        "bookId": "bio-7-2017-atamura",
+        "part": 1,
+        "chapter": "Заттардың тасымалдануы",
+        "paragraph": "18",
+        "page": 69,
+        "url": "https://okulyk.kz/biologija/245/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Тамыр жасушалары саны артпай, көлемі ұзына бойы өсетін аймақ қалай аталады?",
+      "options": [
+        "Бөліну аймағы",
+        "Өткізу аймағы",
+        "Оймақша",
+        "Созылу аймағы"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-598",
+      "familyId": "bio-598",
+      "topic": "01",
+      "objective": "Табиғи ұйым деңгейлерін салыстыру",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "54",
+        "page": 219,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Белгілі көлдегі тек бір балық түрінің даралары қай деңгейге жатады?",
+      "options": [
+        "Экожүйе",
+        "Биосфера",
+        "Бірлестік",
+        "Популяция"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-599",
+      "familyId": "bio-599",
+      "topic": "01",
+      "objective": "Табиғи ұйым деңгейлерін салыстыру",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Биосфера, экожүйе, популяция",
+        "paragraph": "54",
+        "page": 219,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Бір өсімдіктің тамыры, сабағы мен жапырақтары бірге қай деңгейге кіреді?",
+      "options": [
+        "Ағза",
+        "Бірлестік",
+        "Биосфера",
+        "Экожүйе"
+      ],
+      "status": "ready",
+      "validation": {
+        "schema": "passed",
+        "keylessRescore": "passed"
+      }
+    },
+    {
+      "id": "bio-600",
+      "familyId": "bio-600",
+      "topic": "07",
+      "objective": "Эндокриндік сигналдың өзгерісін ажырату: Физиологиялық мысал",
+      "source": {
+        "bookId": "bio-8-2018-atamura",
+        "part": 1,
+        "chapter": "Координация және реттелу",
+        "paragraph": "41",
+        "page": 169,
+        "url": "https://okulyk.kz/biologija/311/"
+      },
+      "type": "single",
+      "level": "A",
+      "prompt": "Жүрек жиілігін жедел арттыруға қатысатын гормонның оқулықтағы мысалы қайсы?",
+      "options": [
+        "Асқазан пепсині",
+        "Адреналин",
+        "Сілекей амилазасы",
+        "Фибрин"
       ],
       "status": "ready",
       "validation": {
