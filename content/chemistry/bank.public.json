@@ -18341,6 +18341,2955 @@
         "year": 2020,
         "stream": "ЖМБ"
       }
+    },
+    {
+      "id": "chem-11-sucrose-hydrolysis-digestive-role",
+      "familyId": "chem-11-sucrose-hydrolysis-digestive-role",
+      "topic": "15",
+      "objective": "Дисахаридтер. Сахароза. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сахарозаның гидролизінен соң қант қоспасының қандай қасиеті өзгереді?",
+      "options": [
+        "Тотықсыздандырғыш сынаққа жауап беруі мүмкін",
+        "Жалпы барлық көміртек газға кетеді",
+        "Тек аминқышқылдары түзіледі",
+        "Глюкоза мен фруктоза бірден крахмалға айналады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "17",
+        "page": 73,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-sucrose-two-rings-bridge-atom",
+      "familyId": "chem-11-sucrose-two-rings-bridge-atom",
+      "topic": "15",
+      "objective": "Дисахаридтер. Сахароза. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "18-суретте сахарозаның екі сақинасын жалғайтын атом қандай?",
+      "options": [
+        "Азот",
+        "Күкірт",
+        "Оттек",
+        "Кальций"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "17",
+        "page": 73,
+        "url": "https://mektep.kz/6e01",
+        "figure": "18-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-starch-plant-storage-role",
+      "familyId": "chem-11-starch-plant-storage-role",
+      "topic": "15",
+      "objective": "Крахмал. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Крахмал өсімдік ұлпасында қандай қызмет атқарады?",
+      "options": [
+        "Тұқымқуалаушылық ақпарат тасушы",
+        "Тек ақуыздық өршіткі",
+        "Қор көмірсуы",
+        "Жасушадағы негізгі минерал"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "18",
+        "page": 74,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-starch-monomer-condensation",
+      "familyId": "chem-11-starch-monomer-condensation",
+      "topic": "15",
+      "objective": "Крахмал. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Крахмалдың бір типті негізгі қалдығы қай қосылыстан шығады?",
+      "options": [
+        "Глюкозадан",
+        "Фруктозадан",
+        "Глициннен",
+        "Этанолдан"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "18",
+        "page": 74,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-starch-architecture-diagram",
+      "familyId": "chem-11-starch-architecture-diagram",
+      "topic": "15",
+      "objective": "Крахмал. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "20-суреттегі амилопектин моделін амилозадан ажырататын белгі қандай?",
+      "options": [
+        "Көміртек тізбегі болмайды",
+        "Барлық OH топтары аминдерге айналған",
+        "Негізгі тізбектен бүйір тармақтары шығады",
+        "Әр буын жеке катион"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "18",
+        "page": 75,
+        "url": "https://mektep.kz/6e01",
+        "figure": "20-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-starch-iodine-disappearance",
+      "familyId": "chem-11-starch-iodine-disappearance",
+      "topic": "15",
+      "objective": "Крахмал. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Крахмал біртіндеп гидролизденгенде йодпен көк түс әлсіресе, не өзгерген?",
+      "options": [
+        "Көміртек атомдары азотқа айналды",
+        "Йод кешені түзілетін ұзын тізбектер қысқарды",
+        "Йод ерітіндінің барлық суын ыдыратты",
+        "Тұздың ионы OH-ты түгел жұтты"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "18",
+        "page": 75,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-starch-glucose-max-mass",
+      "familyId": "chem-11-starch-glucose-max-mass",
+      "topic": "15",
+      "objective": "Крахмал. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Крахмалдың 16,2 г құрғақ буындары толық гидролизденді. Буын M=162 г/моль, глюкоза M=180 г/моль. Теориялық глюкоза массасы қанша?",
+      "options": [
+        "18,0 г",
+        "32,4 г",
+        "14,6 г",
+        "16,2 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "18",
+        "page": 76,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amylopectin-branch-points-bond",
+      "familyId": "chem-11-amylopectin-branch-points-bond",
+      "topic": "15",
+      "objective": "Крахмал. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Амилопектиннің негізгі және тармақ түйініндегі байланыстарының дұрыс жұбын таңдаңыз.",
+      "options": [
+        "Негізгіде α(1→4), тармақта α(1→6)",
+        "Негізгіде α(1→6), тармақта β(1→2)",
+        "Екеуінде де пептидтік байланыс",
+        "Негізгіде β(1→4), тармақта α(1→4)"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "18",
+        "page": 75,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cellulose-plant-position",
+      "familyId": "chem-11-cellulose-plant-position",
+      "topic": "15",
+      "objective": "Целлюлоза. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Целлюлоза өсімдік жасушасында негізінен қай құрылымға беріктік береді?",
+      "options": [
+        "Ядро ішіндегі хромосомаға",
+        "Тек митохондрияның ішкі затына",
+        "Липидтік тамшыға",
+        "Жасуша қабырғасына"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "19",
+        "page": 77,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cellulose-chain-visual-regularity",
+      "familyId": "chem-11-cellulose-chain-visual-regularity",
+      "topic": "15",
+      "objective": "Целлюлоза. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "21-суреттегі целлюлозаның тізбегі амилопектиннен несімен ерекшеленеді?",
+      "options": [
+        "Негізінен тармақталмаған тізбек",
+        "Көп бүйір тармақтары ғана бар",
+        "Глюкоза қалдығы кездеспейді",
+        "Жалғыз глюкоза молекуласынан тұрады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "19",
+        "page": 77,
+        "url": "https://mektep.kz/6e01",
+        "figure": "21-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cellulose-human-enzyme-why",
+      "familyId": "chem-11-cellulose-human-enzyme-why",
+      "topic": "15",
+      "objective": "Целлюлоза. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Адам крахмалды қорыта алады, ал целлюлозаның негізгі бөлігі неге қорытылмайды?",
+      "options": [
+        "Крахмал мен целлюлозаның байланысы толық бірдей",
+        "Ол бейорганикалық тұз",
+        "Целлюлозада көміртек жоқ",
+        "Оны ыдырататын целлюлаза адамда жоқ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "19",
+        "page": 78,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cellulose-same-repeat-different-property",
+      "familyId": "chem-11-cellulose-same-repeat-different-property",
+      "topic": "15",
+      "objective": "Целлюлоза. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Неге целлюлоза мен крахмалдың буындық формуласы бірдей болса да қасиеті өзгеше?",
+      "options": [
+        "Гликозидтік байланыс геометриясы мен тізбек пішіні әртүрлі",
+        "Крахмал таза металл",
+        "Целлюлозада атом массалары өзгереді",
+        "Бір полимерде көміртек мүлдем жоқ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "19",
+        "page": 77,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cellulose-common-raw-material",
+      "familyId": "chem-11-cellulose-common-raw-material",
+      "topic": "15",
+      "objective": "Целлюлоза. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Жоғары целлюлозалы талшықты материалды таңдаңыз.",
+      "options": [
+        "Мақта",
+        "Полиэтилен",
+        "Графит",
+        "Шойын"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "19",
+        "page": 78,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-cellulose-element-mass-repeat",
+      "familyId": "chem-11-cellulose-element-mass-repeat",
+      "topic": "15",
+      "objective": "Целлюлоза. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Целлюлоза буыны C₆H₁₀O₅. Бір моль буындағы оттек массасы қандай, O=16?",
+      "options": [
+        "96 г",
+        "16 г",
+        "80 г",
+        "64 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "19",
+        "page": 77,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-protein-sequence-first-level",
+      "familyId": "chem-11-protein-sequence-first-level",
+      "topic": "16",
+      "objective": "Нәруыздар. Нәруыз молекулаларының құрылымы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Аминқышқылы қалдықтарының бірізділігі қай құрылым деңгейін анықтайды?",
+      "options": [
+        "Төртінші",
+        "Екінші",
+        "Үшінші",
+        "Бірінші"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "20",
+        "page": 79,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-protein-local-vs-subunits",
+      "familyId": "chem-11-protein-local-vs-subunits",
+      "topic": "16",
+      "objective": "Нәруыздар. Нәруыз молекулаларының құрылымы. көрнекілікті талдау.",
+      "type": "match",
+      "level": "B",
+      "prompt": "9-кестедегі құрылым деңгейін белгісімен сәйкестендіріңіз.",
+      "options": [
+        "Бір тізбектің толық үшөлшемді оралуы",
+        "Қалдықтардың бастапқы реті",
+        "Бірнеше полипептид суббірлігінің бірігуі",
+        "α-шиыршық пен β-қатпар сияқты жергілікті пішін"
+      ],
+      "rows": [
+        "Екінші реттік",
+        "Төртінші реттік"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "20",
+        "page": 80,
+        "url": "https://mektep.kz/6e01",
+        "figure": "9-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-protein-disulfide-chain-stability",
+      "familyId": "chem-11-protein-disulfide-chain-stability",
+      "topic": "16",
+      "objective": "Нәруыздар. Нәруыз молекулаларының құрылымы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Цистеин қалдықтары түзетін дисульфидті көпірдің белгісі қандай?",
+      "options": [
+        "–CO–NH–",
+        "–O–O–",
+        "–S–S–",
+        "–Cl–Cl–"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "20",
+        "page": 80,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-protein-denaturation-diagram-effect",
+      "familyId": "chem-11-protein-denaturation-diagram-effect",
+      "topic": "16",
+      "objective": "Нәруыздар. Нәруыз молекулаларының құрылымы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "22-суреттегі пішіннің бұзылуына қарап денатурация кезінде алдымен қандай қасиет өзгеретінін анықтаңыз.",
+      "options": [
+        "Сутек атомының массасы",
+        "Кеңістіктік пішіні",
+        "Әр пептид байланысының толық гидролизі міндетті түрде",
+        "Көміртек атомының реттік саны"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "20",
+        "page": 81,
+        "url": "https://mektep.kz/6e01",
+        "figure": "22-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-protein-oligomer-subunit-aggregate-count",
+      "familyId": "chem-11-protein-oligomer-subunit-aggregate-count",
+      "topic": "16",
+      "objective": "Нәруыздар. Нәруыз молекулаларының құрылымы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Екі тізбектің әрқайсысында 90 қалдық бар. Комплексте барлығы қанша қалдық бар?",
+      "options": [
+        "179",
+        "90",
+        "182",
+        "180"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "20",
+        "page": 80,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-protein-denaturation-activity-logic",
+      "familyId": "chem-11-protein-denaturation-activity-logic",
+      "topic": "16",
+      "objective": "Нәруыздар. Нәруыз молекулаларының құрылымы. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Фермент пішіні бұзылып, тізбегі үзілмеген. Белсенділіктің кемуін не түсіндіреді?",
+      "options": [
+        "Аминқышқылдардың барлық молярлық массасы ауысты",
+        "Нәруыз нуклеотидке айналды",
+        "Белсенді орталықтың кеңістіктік сәйкестігі өзгерді",
+        "Барлық атомдардың химиялық таңбалары өзгерді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "20",
+        "page": 81,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-hydrolysis-composition-order-distinct",
+      "familyId": "chem-11-hydrolysis-composition-order-distinct",
+      "topic": "16",
+      "objective": "Полипептидтер құрылымын анықтау. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Толық гидролиз қалдықтардың құрамы туралы нені көрсетеді?",
+      "options": [
+        "Пептид байланысын күшейтеді",
+        "Қандай аминқышқылдары болғанын, бірақ олардың бастапқы ретін тікелей бермейді",
+        "Тек тізбектегі оттек изотобын береді",
+        "Ретін және кеңістіктік пішінін түгел береді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "21",
+        "page": 82,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-short-peptide-overlap-reasoning",
+      "familyId": "chem-11-short-peptide-overlap-reasoning",
+      "topic": "16",
+      "objective": "Полипептидтер құрылымын анықтау. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Бір фрагмент Ala–Gly, екіншісі Gly–Ser, ал әр қалдық бір рет кездеседі. Тұтас тізбек?",
+      "options": [
+        "Ala–Gly–Ser",
+        "Ser–Gly–Ala",
+        "Ala–Ser–Gly",
+        "Gly–Ala–Ser"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "21",
+        "page": 82,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-terminal-sequence-fragment-orientation",
+      "familyId": "chem-11-terminal-sequence-fragment-orientation",
+      "topic": "16",
+      "objective": "Полипептидтер құрылымын анықтау. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Тізбек N→C бағытында Lys–Gly–Ala болып берілген. Алғашқы екі қалдықтың фрагменті қайсы?",
+      "options": [
+        "Gly–Ala",
+        "Lys–Ala",
+        "Lys–Gly",
+        "Ala–Gly"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "21",
+        "page": 82,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polypeptide-unique-overlap-long",
+      "familyId": "chem-11-polypeptide-unique-overlap-long",
+      "topic": "16",
+      "objective": "Полипептидтер құрылымын анықтау. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Берілген Gly–Val–Ala және Ala–Ser–Leu фрагменттерінде Ala ортақ және бір рет кездеседі. Толық бес қалдықты тізбекті таңдаңыз.",
+      "options": [
+        "Gly–Ala–Val–Leu–Ser",
+        "Gly–Val–Ala–Ser–Leu",
+        "Ala–Val–Gly–Ser–Leu",
+        "Ser–Leu–Ala–Gly–Val"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "21",
+        "page": 83,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-partial-cleavage-single-cut-fragments",
+      "familyId": "chem-11-partial-cleavage-single-cut-fragments",
+      "topic": "16",
+      "objective": "Полипептидтер құрылымын анықтау. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сызықтық пептидтің үш бөлек байланысы үзілсе, неше бөлік шығады?",
+      "options": [
+        "3",
+        "4",
+        "2",
+        "6"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "21",
+        "page": 82,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-hydrolysis-product-proportions",
+      "familyId": "chem-11-hydrolysis-product-proportions",
+      "topic": "16",
+      "objective": "Полипептидтер құрылымын анықтау. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Гидролизден кейін Gly:Ala:Val мөлшері 2:1:2. Бір сызықтық молекуладағы ең аз қалдық саны қандай?",
+      "options": [
+        "3",
+        "5",
+        "6",
+        "4"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "21",
+        "page": 83,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-enzyme-catalysis-consumption",
+      "familyId": "chem-11-enzyme-catalysis-consumption",
+      "topic": "16",
+      "objective": "Ферменттердің маңызы мен қолданылуы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Қарапайым модельде фермент өнім түзілгеннен кейін не болады?",
+      "options": [
+        "Молярлық массасы әр айналымда екі есе артады",
+        "Субстратпен бірге міндетті түрде біржола жұмсалады",
+        "Жалғыз өнімнің атомына айналады",
+        "Келесі субстратпен байланыса алады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "22",
+        "page": 84,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-enzyme-lock-key-geometric-map",
+      "familyId": "chem-11-enzyme-lock-key-geometric-map",
+      "topic": "16",
+      "objective": "Ферменттердің маңызы мен қолданылуы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "3-сызбанұсқада байланыстырудың таңдаулылығы немен түсіндіріледі?",
+      "options": [
+        "Субстраттың кез келген белсенді орталыққа еркін сәйкесуімен",
+        "Фермент пен субстраттың молярлық массалары теңдігімен",
+        "Өнімдер ферментті жоқ қылуымен",
+        "Субстрат пен белсенді орталықтың сәйкестігімен"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "22",
+        "page": 85,
+        "url": "https://mektep.kz/6e01",
+        "figure": "3-сызбанұсқа",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-enzyme-rate-thermal-fall",
+      "familyId": "chem-11-enzyme-rate-thermal-fall",
+      "topic": "16",
+      "objective": "Ферменттердің маңызы мен қолданылуы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Фермент белсенділігі температура көтерілгенде өсті, бір межеден асқан соң кеміді. Кейінгі кему себебі?",
+      "options": [
+        "Жылулық энергия жоғалады",
+        "Субстраттың барлық атомы радиоактивті болады",
+        "Нәруыздың кеңістіктік құрылымы бұзыла бастайды",
+        "Молекулалар баяу қозғала бастайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "22",
+        "page": 86,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-enzyme-pH-distinct",
+      "familyId": "chem-11-enzyme-pH-distinct",
+      "topic": "16",
+      "objective": "Ферменттердің маңызы мен қолданылуы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Екі ферменттің pH оптимумы әртүрлі. Бұдан қай қорытынды дұрыс?",
+      "options": [
+        "Белсенді орталық топтарының иондануы әр ферментке әртүрлі әсер етеді",
+        "pH молярлық массаны анықтайды",
+        "Өнім тек қатты күйде түзіледі",
+        "Фермент атауы бір болса, pH әсері болмайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "22",
+        "page": 86,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-enzyme-steady-average-rate-food",
+      "familyId": "chem-11-enzyme-steady-average-rate-food",
+      "topic": "16",
+      "objective": "Ферменттердің маңызы мен қолданылуы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Оқу тәжірибесінде тағамдық фермент 4 минутта 12 мкмоль өнім, ал ферментсіз үлгі 4 мкмоль өнім берді. Орташа жылдамдықтардың айырмасы қанша?",
+      "options": [
+        "8 мкмоль/мин",
+        "2 мкмоль/мин",
+        "1 мкмоль/мин",
+        "3 мкмоль/мин"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "22",
+        "page": 87,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-enzyme-equilibrium-rate-independence",
+      "familyId": "chem-11-enzyme-equilibrium-rate-independence",
+      "topic": "16",
+      "objective": "Ферменттердің маңызы мен қолданылуы. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Фермент қосылғанда реакцияның жылдамдығы артқан. Соңғы тепе-теңдік құрам туралы не айтуға болады?",
+      "options": [
+        "Температура міндетті түрде екі есе артады",
+        "Әрдайым өнім ғана қалады",
+        "Реагент түзілуі мүлдем мүмкін емес",
+        "Фермент тепе-теңдік константасын өзгертпейді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "22",
+        "page": 84,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nucleotide-three-components-basic",
+      "familyId": "chem-11-nucleotide-three-components-basic",
+      "topic": "16",
+      "objective": "ДНҚ, РНҚ құрылымы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "24-суреттегі нуклеотид моделін құрайтын үш бөлік қайсы?",
+      "options": [
+        "Аминқышқылы, глицерин, май қышқылы",
+        "Азотты негіз, пентоза, фосфат",
+        "Екі металдық атом және су",
+        "Үш глюкоза молекуласы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "23",
+        "page": 89,
+        "url": "https://mektep.kz/6e01",
+        "figure": "24-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nucleic-pentose-map",
+      "familyId": "chem-11-nucleic-pentose-map",
+      "topic": "16",
+      "objective": "ДНҚ, РНҚ құрылымы. көрнекілікті талдау.",
+      "type": "match",
+      "level": "A",
+      "prompt": "Нуклеин қышқылы мен оған тән қантты сәйкестендіріңіз.",
+      "options": [
+        "Рибоза",
+        "Сахароза",
+        "Дезоксирибоза",
+        "Глюкоза"
+      ],
+      "rows": [
+        "ДНҚ",
+        "РНҚ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "23",
+        "page": 90,
+        "url": "https://mektep.kz/6e01",
+        "figure": "4-сызбанұсқа",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-dna-antiparallel-model",
+      "familyId": "chem-11-dna-antiparallel-model",
+      "topic": "16",
+      "objective": "ДНҚ, РНҚ құрылымы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Қос шиыршықтағы фосфат-қант қаңқасы мен негіздер қайда орналасады?",
+      "options": [
+        "Қаңқа сыртында, жұптасқан негіздер ішкі бөлігінде",
+        "Негіздер сыртында, қаңқа тек ортасында",
+        "Барлық негіздер бөлек ион күйінде жүреді",
+        "Екеуі тек бір ұшта орналасады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "23",
+        "page": 91,
+        "url": "https://mektep.kz/6e01",
+        "figure": "27-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-dna-model-gc-percent",
+      "familyId": "chem-11-dna-model-gc-percent",
+      "topic": "16",
+      "objective": "ДНҚ, РНҚ құрылымы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Тек қалыпты жұптары бар екі тізбекті ДНҚ моделінде G негіздері 30%. C негіздерінің үлесі қанша?",
+      "options": [
+        "40%",
+        "20%",
+        "30%",
+        "70%"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "23",
+        "page": 92,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-rna-base-identity",
+      "familyId": "chem-11-rna-base-identity",
+      "topic": "16",
+      "objective": "ДНҚ, РНҚ құрылымы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "РНҚ-да тиминнің орнын әдетте қандай негіз басады?",
+      "options": [
+        "Крахмал",
+        "Урацил",
+        "Цитозин",
+        "Гуанин"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "23",
+        "page": 90,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-nucleotide-backbone-covalent-link-class",
+      "familyId": "chem-11-nucleotide-backbone-covalent-link-class",
+      "topic": "16",
+      "objective": "ДНҚ, РНҚ құрылымы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Нуклеин қышқылының бір тізбегі ішінде қанттарды фосфат арқылы жалғайтын байланыс түрі қандай?",
+      "options": [
+        "Металдық",
+        "Пептидтік",
+        "Фосфодиэфирлік",
+        "Дисульфидтік"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "23",
+        "page": 91,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-atp-phosphate-count",
+      "familyId": "chem-11-atp-phosphate-count",
+      "topic": "16",
+      "objective": "АТФ және энергия. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "АТФ-та қанша фосфат қалдығы бар?",
+      "options": [
+        "1",
+        "2",
+        "4",
+        "3"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "24",
+        "page": 94,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-adp-phosphate-name-count",
+      "familyId": "chem-11-adp-phosphate-name-count",
+      "topic": "16",
+      "objective": "АТФ және энергия. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "АТФ-тан бір шеткі фосфат ажырағанда қандай нуклеотид қалады?",
+      "options": [
+        "АДФ",
+        "ДНҚ",
+        "АМФ міндетті түрде",
+        "НАДФ⁺"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "24",
+        "page": 94,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-atp-hydrolysis-role-water",
+      "familyId": "chem-11-atp-hydrolysis-role-water",
+      "topic": "16",
+      "objective": "АТФ және энергия. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "АТФ гидролизінің жалпы реакциясында су қандай рөл атқарады?",
+      "options": [
+        "Фосфаттың барлық атомын алмастырады",
+        "Жасушада түзілетін жалғыз өнім",
+        "Реакцияның қажетсіз сыртқы түсі ғана",
+        "Реагент ретінде фосфат бөлінуіне қатысады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "24",
+        "page": 94,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-atp-coupling-energy-balance-model",
+      "familyId": "chem-11-atp-coupling-energy-balance-model",
+      "topic": "16",
+      "objective": "АТФ және энергия. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Модельде АТФ гидролизінен 30 кДж/моль босайды, біріктірілген процесс 18 кДж/моль сұрайды. Энергия айырмасы қандай?",
+      "options": [
+        "18 кДж/моль",
+        "48 кДж/моль",
+        "30 кДж/моль",
+        "12 кДж/моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "24",
+        "page": 95,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-atp-regeneration-not-constant-source",
+      "familyId": "chem-11-atp-regeneration-not-constant-source",
+      "topic": "16",
+      "objective": "АТФ және энергия. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Жасушада АТФ-тың үнемі қайта түзілуі не үшін керек?",
+      "options": [
+        "Қайта түзілу кезінде энергиясыз мәңгі цикл жүреді",
+        "Жұмсалған АТФ АДФ-ке өтеді, қорды қалпына келтіру энергия қажет етеді",
+        "АДФ бірден ДНҚ-ға ауысады",
+        "АТФ ешқашан жұмсалмайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "24",
+        "page": 95,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-atp-parts-adenosine-component",
+      "familyId": "chem-11-atp-parts-adenosine-component",
+      "topic": "16",
+      "objective": "АТФ және энергия. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Аденозиннің құрамына қандай екі бөлік кіреді?",
+      "options": [
+        "Рибоза және тимин",
+        "Рибоза және карбонат",
+        "Аденин және рибоза",
+        "Аденин және үш фосфат"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "24",
+        "page": 94,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-biometal-bone-calcium",
+      "familyId": "chem-11-biometal-bone-calcium",
+      "topic": "12",
+      "objective": "Биологиялық маңызды металдар. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Сүйек пен тістің минералдық құрамында қай катион маңызды?",
+      "options": [
+        "Ag⁺",
+        "Hg²⁺",
+        "Ca²⁺",
+        "Na⁺"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "25",
+        "page": 96,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-biometal-hemoglobin-iron",
+      "familyId": "chem-11-biometal-hemoglobin-iron",
+      "topic": "12",
+      "objective": "Биологиялық маңызды металдар. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Гемоглобиннің оттек байланыстыру орталығындағы негізгі металл қайсы?",
+      "options": [
+        "Na",
+        "Ba",
+        "Fe",
+        "Mg"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "25",
+        "page": 97,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-biometal-chlorophyll-magnesium",
+      "familyId": "chem-11-biometal-chlorophyll-magnesium",
+      "topic": "12",
+      "objective": "Биологиялық маңызды металдар. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Өсімдік хлорофилі мен гемдегі металдарды ажыратыңыз.",
+      "options": [
+        "Хлорофиллде Fe, гемде Ba",
+        "Екеуінде де тек Na",
+        "Екеуінде де тек Pb",
+        "Хлорофиллде Mg, гемде Fe"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "25",
+        "page": 98,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-biometal-calcium-ion-charge",
+      "familyId": "chem-11-biometal-calcium-ion-charge",
+      "topic": "12",
+      "objective": "Биологиялық маңызды металдар. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,10 моль Ca²⁺ ионының оң заряд эквиваленті қанша моль бірлік зарядқа тең?",
+      "options": [
+        "2,0 моль",
+        "0,10 моль",
+        "0,05 моль",
+        "0,20 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "25",
+        "page": 97,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-biometal-ion-vs-metal-lump",
+      "familyId": "chem-11-biometal-ion-vs-metal-lump",
+      "topic": "12",
+      "objective": "Биологиялық маңызды металдар. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Темір ағзаға қажет деген тұжырымды қайсысы дұрыс түсіндіреді?",
+      "options": [
+        "Ағзада темір тек бейтарап газ күйінде",
+        "Ағзада темірдің ұсақ металдық кесектері оттекті тасымалдайды",
+        "Темір биомолекулаларда ион және кешен күйінде қызмет етеді",
+        "Темір тек FeCl₃ кристалы ретінде пайдалы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "25",
+        "page": 99,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-biometal-functions-select",
+      "familyId": "chem-11-biometal-functions-select",
+      "topic": "12",
+      "objective": "Биологиялық маңызды металдар. бірнеше белгіні талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Биологиялық қызмет пен металдың дұрыс жұптарын таңдаңыз.",
+      "options": [
+        "Ca — сүйек минералының құрамдасы",
+        "Pb — барлық дәруменнің орталық атомы",
+        "Fe — гемнің құрамдасы",
+        "Hg — оттекті тасымалдауға міндетті",
+        "Mg — хлорофиллдің құрамдасы",
+        "Ag — АТФ-тың жалғыз құрамдасы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "25",
+        "page": 98,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-heavy-metal-source-pathway",
+      "familyId": "chem-11-heavy-metal-source-pathway",
+      "topic": "12",
+      "objective": "Қоршаған ортаның ауыр металдармен ластануы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Кен өндірісі маңында ауыр металдың суға түсуінің ықтимал жолы қандай?",
+      "options": [
+        "Азот ауадан металлға айналуы",
+        "Таза су қайнағанда металл түзілуі",
+        "Күн сәулесі атомдық нөмірді арттыруы",
+        "Ластанған шайынды судың су айдынына ағуы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "26",
+        "page": 100,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-heavy-metal-food-chain-risk",
+      "familyId": "chem-11-heavy-metal-food-chain-risk",
+      "topic": "12",
+      "objective": "Қоршаған ортаның ауыр металдармен ластануы. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Судағы металдың өзі көзге көрінбейді. Қауіп неліктен сақталуы мүмкін?",
+      "options": [
+        "Көзге көрінбеу шекті мөлшерден аз деген сөз",
+        "Еріген бөлшектер тірі ағзаларға еніп, жиналуы мүмкін",
+        "Барлық металл жарық түскенде зиянсыз болады",
+        "Мөлдір судың құрамында еріген зат болмайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "26",
+        "page": 101,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-heavy-metal-monitoring-blank",
+      "familyId": "chem-11-heavy-metal-monitoring-blank",
+      "topic": "12",
+      "objective": "Қоршаған ортаның ауыр металдармен ластануы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Суды сынағанда бақылау үшін қай үлгі пайдалы?",
+      "options": [
+        "Құрамы өлшенбеген кен",
+        "Барлық металл араласқан белгісіз ерітінді",
+        "Сол ыдыс пен әдіспен өңделген таза су",
+        "Тек қағаздағы сурет"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "26",
+        "page": 102,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-heavy-metal-assay-mass-from-concentration",
+      "familyId": "chem-11-heavy-metal-assay-mass-from-concentration",
+      "topic": "12",
+      "objective": "Қоршаған ортаның ауыр металдармен ластануы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Жабық модельде 0,20 л суда ион концентрациясы 0,50 мг/л. Су үлгісіндегі ион массасы неше мг?",
+      "options": [
+        "0,10 мг",
+        "0,25 мг",
+        "0,50 мг",
+        "2,50 мг"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "26",
+        "page": 103,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-heavy-metal-remove-vs-destroy",
+      "familyId": "chem-11-heavy-metal-remove-vs-destroy",
+      "topic": "12",
+      "objective": "Қоршаған ортаның ауыр металдармен ластануы. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Ағын судан металл тұнба ретінде алынды. Жалпы металл қоры қалай өзгереді?",
+      "options": [
+        "Элементтің атомдары жоғалып кетеді",
+        "Дисперстік түрі ауысады, бақылаулы қалдықта әлі бар",
+        "Тұнба металл емес элементке айналады",
+        "Алынған тұнба автоматты түрде тағамға жарайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "26",
+        "page": 101,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-heavy-metal-comparison-actors",
+      "familyId": "chem-11-heavy-metal-comparison-actors",
+      "topic": "12",
+      "objective": "Қоршаған ортаның ауыр металдармен ластануы. бірнеше белгіні талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Ауыр металдармен ластануды азайтуға қатысты дұрыс тәсілдерді таңдаңыз.",
+      "options": [
+        "Концентрацияны тек түсіне қарап болжау",
+        "Қалдықты бақылаусыз өзенге жіберу",
+        "Қалдықты жабық бақылаулы орында басқару",
+        "Топырақ пен суды тұрақты өлшеу",
+        "Ластанған суды мөлдір болса ішу",
+        "Өндірістік шайындыны тазарту"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "26",
+        "page": 100,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polymer-mean-mass-reason",
+      "familyId": "chem-11-polymer-mean-mass-reason",
+      "topic": "17",
+      "objective": "Жоғары молекулалы қосылыстар химиясының негізгі ұғымдары. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Неліктен полимерге көбіне орташа молярлық масса беріледі?",
+      "options": [
+        "Үлгідегі тізбектердің ұзындығы бірдей болмайды",
+        "Полимерде молекула болмайды",
+        "Тізбек барлық жағдайда бір атом ғана",
+        "Көміртектің атомдық нөмірі өзгеріп тұрады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "27",
+        "page": 111,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polymer-architectures-figure",
+      "familyId": "chem-11-polymer-architectures-figure",
+      "topic": "17",
+      "objective": "Жоғары молекулалы қосылыстар химиясының негізгі ұғымдары. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "28-суреттегі торлы макромолекуланы сызықтық түрден қалай ажыратады?",
+      "options": [
+        "Жеке тізбектер арасында көлденең байланыстар бар",
+        "Молекула кіші тұздан ғана тұрады",
+        "Тізбек ұштары мүлдем болмайды деген шарт қойылады",
+        "Әр тізбекте тек бір атом тұрады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "27",
+        "page": 112,
+        "url": "https://mektep.kz/6e01",
+        "figure": "28-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polyethylene-average-chain-division",
+      "familyId": "chem-11-polyethylene-average-chain-division",
+      "topic": "17",
+      "objective": "Жоғары молекулалы қосылыстар химиясының негізгі ұғымдары. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Полиэтилен тізбегінің орташа молярлық массасы 28 000 г/моль, буын массасы 28 г/моль. Орташа полимерлену дәрежесі қандай?",
+      "options": [
+        "2000",
+        "1000",
+        "100",
+        "28"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "27",
+        "page": 111,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-crosslinked-vs-linear-solubility-model",
+      "familyId": "chem-11-crosslinked-vs-linear-solubility-model",
+      "topic": "17",
+      "objective": "Жоғары молекулалы қосылыстар химиясының негізгі ұғымдары. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Бір химиялық типтегі сызықтық және тығыз торлы полимердің қайсысы ерігенде жеке макромолекулаларға оңай бөлінеді?",
+      "options": [
+        "Екеуі де тізбексіз болғандықтан бірдей",
+        "Полимерлену дәрежесі нөлге тең болғаны",
+        "Сызықтық",
+        "Тығыз торлы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "27",
+        "page": 112,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-repeat-unit-versus-monomer-count",
+      "familyId": "chem-11-repeat-unit-versus-monomer-count",
+      "topic": "17",
+      "objective": "Жоғары молекулалы қосылыстар химиясының негізгі ұғымдары. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Қайталанатын буынның макромолекуладағы рөлі қандай?",
+      "options": [
+        "Тізбек бойында көп рет қайталанады",
+        "Әрқашан тек соңғы ұшта бір рет кездеседі",
+        "Тек өршіткі құрамында болады",
+        "Полимерден тыс жеке еріткіш қана"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "27",
+        "page": 111,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polymer-structure-select-mean",
+      "familyId": "chem-11-polymer-structure-select-mean",
+      "topic": "17",
+      "objective": "Жоғары молекулалы қосылыстар химиясының негізгі ұғымдары. көрнекілікті талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Полимер үлгісі туралы дұрыс екі тұжырымды таңдаңыз.",
+      "options": [
+        "Әр тізбектегі буын саны бірдей болмауы мүмкін",
+        "Кез келген полимер тек газ күйінде болады",
+        "Барлық полимердің тізбегі міндетті түрде торлы",
+        "Буын саны қасиетке еш әсер етпейді",
+        "Полимерлердің барлығы бір элементтен тұрады",
+        "Тармақталу қасиеттерге әсер етеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "27",
+        "page": 112,
+        "url": "https://mektep.kz/6e01",
+        "figure": "28-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ethylene-double-bond-open",
+      "familyId": "chem-11-ethylene-double-bond-open",
+      "topic": "17",
+      "objective": "Полимерлену реакциясы. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Этеннің қосылу полимерленуінде C=C байланысының қай бөлігі жаңа тізбек байланыстарын түзуге қатысады?",
+      "options": [
+        "Сутек ядросы",
+        "Көміртектің ядросы",
+        "Атомның ішкі 1s қабаты",
+        "π бөлігі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "28",
+        "page": 113,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-chain-polymerization-figure-propagation",
+      "familyId": "chem-11-chain-polymerization-figure-propagation",
+      "topic": "17",
+      "objective": "Полимерлену реакциясы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "29-суреттегі тізбекті полимерленуде белсенді ұшқа келесі мономер қосылған сатыны анықтаңыз.",
+      "options": [
+        "Полимердің гидролизі",
+        "Тізбектің өсуі",
+        "Тізбектің үзілуі",
+        "Тұндыру"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "28",
+        "page": 114,
+        "url": "https://mektep.kz/6e01",
+        "figure": "29-сурет",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polymer-pvc-repeat-unit-recognition",
+      "familyId": "chem-11-polymer-pvc-repeat-unit-recognition",
+      "topic": "17",
+      "objective": "Полимерлену реакциясы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "10-кестедегі хлорэтен полимерінің қайталанатын буынында хлор қалай орналасады?",
+      "options": [
+        "Буын құрамына кірмейді",
+        "Әр буындағы бір көміртекке жалғанған",
+        "Бөлек Cl₂ газына толығымен кеткен",
+        "Тізбектегі барлық көміртекті толық алмастырған"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "28",
+        "page": 115,
+        "url": "https://mektep.kz/6e01",
+        "figure": "10-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polymer-ptfe-fluorine-count",
+      "familyId": "chem-11-polymer-ptfe-fluorine-count",
+      "topic": "17",
+      "objective": "Полимерлену реакциясы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Тетрафторэтеннің қосылу полимерінің бес буынында қанша F атомы бар?",
+      "options": [
+        "20",
+        "25",
+        "15",
+        "10"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "28",
+        "page": 116,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polymer-addition-mass-balance",
+      "familyId": "chem-11-polymer-addition-mass-balance",
+      "topic": "17",
+      "objective": "Полимерлену реакциясы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "0,25 моль пропен толық қосылу полимерленді. M=42 г/моль. Қосымша өнім жоқ. Полимер массасы қанша?",
+      "options": [
+        "21,0 г",
+        "5,0 г",
+        "42,0 г",
+        "10,5 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "28",
+        "page": 114,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polymer-termination-why-limits-length",
+      "familyId": "chem-11-polymer-termination-why-limits-length",
+      "topic": "17",
+      "objective": "Полимерлену реакциясы. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Екі белсенді өсу ұшы бірігіп, радикалдық орталықтар жойылды. Бұл жаңа мономер қосылуына қалай әсер етеді?",
+      "options": [
+        "Осы тізбектердің өсуі тоқтайды",
+        "Тізбек міндетті түрде торға айналады",
+        "Полимер түгел мономерге айналады",
+        "Өсу тек екі есе жылдамдайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "28",
+        "page": 117,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polycondensation-functional-groups-count",
+      "familyId": "chem-11-polycondensation-functional-groups-count",
+      "topic": "17",
+      "objective": "Поликонденсация реакциялары. Полиамидтер және полиэфирлер. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Сызықтық поликонденсацияға арналған бір мономерде өзара реакцияға қабілетті топтар нешеу болуы керек?",
+      "options": [
+        "Нөл",
+        "Тек біреу",
+        "Кемінде екеу",
+        "Функционалдық топ емес, тек металл болуы керек"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "29",
+        "page": 118,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polycondensation-diagram-small-product",
+      "familyId": "chem-11-polycondensation-diagram-small-product",
+      "topic": "17",
+      "objective": "Поликонденсация реакциялары. Полиамидтер және полиэфирлер. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "5-сызбанұсқада ұзын тізбектен бөлек шағын бөлшек бөлінеді. Осы белгі қай реакция түріне тән?",
+      "options": [
+        "Металдардың қорытылуына",
+        "Поликонденсацияға",
+        "Физикалық айдауға",
+        "Жалпы қосылу полимерленуіне міндетті түрде"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "29",
+        "page": 118,
+        "url": "https://mektep.kz/6e01",
+        "figure": "5-сызбанұсқа",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polyamide-polyester-linkage-map",
+      "familyId": "chem-11-polyamide-polyester-linkage-map",
+      "topic": "17",
+      "objective": "Поликонденсация реакциялары. Полиамидтер және полиэфирлер. салыстыру.",
+      "type": "match",
+      "level": "B",
+      "prompt": "Полимерлерді тізбектегі жалғаушы байланыспен сәйкестендіріңіз.",
+      "options": [
+        "–S–S– ғана",
+        "Тек иондық Na–Cl",
+        "–CO–NH–",
+        "–CO–O–"
+      ],
+      "rows": [
+        "Полиамид",
+        "Полиэфир"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "29",
+        "page": 119,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polycondensation-water-trimer-count",
+      "familyId": "chem-11-polycondensation-water-trimer-count",
+      "topic": "17",
+      "objective": "Поликонденсация реакциялары. Полиамидтер және полиэфирлер. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Үш бифункционалды молекула сызықтық тример берді. Әр жаңа буынаралық байланысқа бір H₂O бөлінсе, 1 моль тримерге неше моль су сәйкес?",
+      "options": [
+        "3 моль",
+        "1 моль",
+        "2 моль",
+        "4 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "29",
+        "page": 118,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polyester-monomer-end-groups",
+      "familyId": "chem-11-polyester-monomer-end-groups",
+      "topic": "17",
+      "objective": "Поликонденсация реакциялары. Полиамидтер және полиэфирлер. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Полиэфирді диол мен дикарбон қышқылынан алу моделінде қай топтар әрекеттеседі?",
+      "options": [
+        "Екі –NH₂ тобы ғана",
+        "Екі көмірсутек радикалы ғана",
+        "Екі галоген ионы",
+        "Диолдың –OH және дикарбон қышқылының –COOH топтары"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "29",
+        "page": 119,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-polycondensation-mass-loss-model",
+      "familyId": "chem-11-polycondensation-mass-loss-model",
+      "topic": "17",
+      "objective": "Поликонденсация реакциялары. Полиамидтер және полиэфирлер. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Есептік қалыпта 50 г мономерден 9 г су бөлінді, басқа шығын жоқ. Полимер массасы қанша?",
+      "options": [
+        "9 г",
+        "50 г",
+        "41 г",
+        "59 г"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "29",
+        "page": 120,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-thermoplastic-cycle-reversible",
+      "familyId": "chem-11-thermoplastic-cycle-reversible",
+      "topic": "17",
+      "objective": "Пластиктердің қолданылуы және қоршаған ортаға әсері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Термопластты салқындатып қайта қыздырғанда әдетте не болады?",
+      "options": [
+        "Әр жолы суға дейін ыдырайды",
+        "Қайта жұмсарады",
+        "Міндетті түрде коваленттік тор қайта түзіледі",
+        "Тұрақты түрде металлға айналады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "30",
+        "page": 121,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-thermoset-reheat-reason",
+      "familyId": "chem-11-thermoset-reheat-reason",
+      "topic": "17",
+      "objective": "Пластиктердің қолданылуы және қоршаған ортаға әсері. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Термореактивті материалды қайта балқытып қалыптау неге қиын?",
+      "options": [
+        "Барлық полимердің қабаттары еркін сырғанайды",
+        "Өлшемі тек атом нөмірімен анықталады",
+        "Тізбектер көлденең ковалентті байланыстармен торланған",
+        "Онда тізбек мүлдем жоқ"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "30",
+        "page": 122,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plastic-separation-recycling",
+      "familyId": "chem-11-plastic-separation-recycling",
+      "topic": "17",
+      "objective": "Пластиктердің қолданылуы және қоршаған ортаға әсері. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Механикалық қайта өңдеуде пластикті түрі бойынша сұрыптаудың себебі қандай?",
+      "options": [
+        "Әртүрлі пластиктің балқу және өңдеу қасиеттері өзгеше",
+        "Барлық полимердің балқу температурасы бірдей",
+        "Түсі тек ядро зарядына байланысты",
+        "Масса реакция кезінде сақталмайды"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "30",
+        "page": 123,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plastic-waste-material-balance",
+      "familyId": "chem-11-plastic-waste-material-balance",
+      "topic": "17",
+      "objective": "Пластиктердің қолданылуы және қоршаған ортаға әсері. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "200 кг бір типті пластиктің 75%-ы екінші шикізатқа өтті. Қалған массаны табыңыз.",
+      "options": [
+        "125 кг",
+        "50 кг",
+        "150 кг",
+        "75 кг"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "30",
+        "page": 124,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plastic-reuse-vs-downstream",
+      "familyId": "chem-11-plastic-reuse-vs-downstream",
+      "topic": "17",
+      "objective": "Пластиктердің қолданылуы және қоршаған ортаға әсері. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Қай тәсіл пластик қалдығы пайда болмай тұрып оны азайтады?",
+      "options": [
+        "Қаптаманы бірнеше рет қауіпсіз қайта пайдалану",
+        "Суда бөлшектеу",
+        "Қалдықты сұрыптамай полигонға көму",
+        "Қалдықты жай ғана алысырақ тасымалдау"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "30",
+        "page": 124,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-plastic-two-properties-selection",
+      "familyId": "chem-11-plastic-two-properties-selection",
+      "topic": "17",
+      "objective": "Пластиктердің қолданылуы және қоршаған ортаға әсері. бірнеше белгіні талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Бір реттік пластик ыдыстың орнына көп рет қолданылатын ыдыс таңдауда маңызды екі талапты белгілеңіз.",
+      "options": [
+        "Әр жылытқанда химиялық құрамы өзгеруі",
+        "Тек ең жарқын түсі",
+        "Ашық ортада бірден микроқалдыққа айналуы",
+        "Өніммен жанасуға сәйкестігі",
+        "Жуу мен қайта қолдануға төзімділігі",
+        "Өңделетінін білмей таңдау"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "30",
+        "page": 123,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-alcohol-and-phenol-functional-common",
+      "familyId": "chem-11-alcohol-and-phenol-functional-common",
+      "topic": "14",
+      "objective": "Органикалық қосылыстардың негізгі функционалдық топтары. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "11-кесте бойынша спирт пен фенолға ортақ топ қайсы?",
+      "options": [
+        "–NH₂",
+        "–COOH",
+        "–CHO",
+        "–OH"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "31",
+        "page": 130,
+        "url": "https://mektep.kz/6e01",
+        "figure": "11-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-ether-versus-ester-key-sign",
+      "familyId": "chem-11-ether-versus-ester-key-sign",
+      "topic": "14",
+      "objective": "Органикалық қосылыстардың негізгі функционалдық топтары. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Жай эфир мен күрделі эфир арасында негізгі құрылымдық айырмашылық қандай?",
+      "options": [
+        "Күрделі эфирде карбонил бар, жай эфирде жоқ",
+        "Күрделі эфирде оттек болмайды",
+        "Екеуінде де тек екі азот бар",
+        "Жай эфир әрқашан қышқыл болады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "31",
+        "page": 130,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-bifunctional-lactic-acid-group",
+      "familyId": "chem-11-bifunctional-lactic-acid-group",
+      "topic": "14",
+      "objective": "Органикалық қосылыстардың негізгі функционалдық топтары. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Сүт қышқылы CH₃–CH(OH)–COOH молекуласында қандай екі функционалдық топ бар?",
+      "options": [
+        "Кетон және эфир",
+        "Альдегид және амин",
+        "Спирттік гидроксил және карбоксил",
+        "Екі амин"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "31",
+        "page": 131,
+        "url": "https://mektep.kz/6e01",
+        "figure": "11-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-amino-heteroatom-recognition",
+      "familyId": "chem-11-amino-heteroatom-recognition",
+      "topic": "14",
+      "objective": "Органикалық қосылыстардың негізгі функционалдық топтары. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "CH₃NH₂ формуласында функционалдық топты құрайтын көміртектен өзге маңызды атом қайсы?",
+      "options": [
+        "Хлор",
+        "Натрий",
+        "Азот",
+        "Күкірт"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "31",
+        "page": 131,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-functional-class-count-ethyl-lactate",
+      "familyId": "chem-11-functional-class-count-ethyl-lactate",
+      "topic": "14",
+      "objective": "Органикалық қосылыстардың негізгі функционалдық топтары. сандық есеп.",
+      "type": "single",
+      "level": "C",
+      "prompt": "CH₃–CH(OH)–COOCH₂CH₃ құрамында кестедегі қанша түрлі функционалдық топ бар?",
+      "options": [
+        "1",
+        "3",
+        "2",
+        "4"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "31",
+        "page": 132,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-functional-groups-class-match",
+      "familyId": "chem-11-functional-groups-class-match",
+      "topic": "14",
+      "objective": "Органикалық қосылыстардың негізгі функционалдық топтары. көрнекілікті талдау.",
+      "type": "match",
+      "level": "A",
+      "prompt": "Функционалдық топты қосылыс класымен сәйкестендіріңіз.",
+      "options": [
+        "Карбон қышқылы",
+        "Амин",
+        "Жай эфир",
+        "Альдегид"
+      ],
+      "rows": [
+        "–CHO",
+        "–COOH"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "31",
+        "page": 130,
+        "url": "https://mektep.kz/6e01",
+        "figure": "11-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-carbonic-gas-carboxylic-distinguish",
+      "familyId": "chem-11-carbonic-gas-carboxylic-distinguish",
+      "topic": "14",
+      "objective": "Органикалық заттарды танып білу. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "Этанол мен этан қышқылының қайсысы карбонатпен әрекеттесіп CO₂ шығарады?",
+      "options": [
+        "Этанол",
+        "Екеуі де міндетті түрде",
+        "Ешқайсысы",
+        "Этан қышқылы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "32",
+        "page": 134,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-qual-table-ethanal-propanone-contrast",
+      "familyId": "chem-11-qual-table-ethanal-propanone-contrast",
+      "topic": "14",
+      "objective": "Органикалық заттарды танып білу. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "12-кестеге сүйеніп, этанальды пропаноннан ажырататын байқауды таңдаңыз.",
+      "options": [
+        "Екеуі де бірдей крахмал-йод түсін береді",
+        "Пропанон тұз қышқылын бірден бейтараптап CO₂ бөледі",
+        "Тек пропанон Tollens сынағында күміс береді",
+        "Альдегид күміс қабат түзеді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "32",
+        "page": 135,
+        "url": "https://mektep.kz/6e01",
+        "figure": "12-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-qual-table-carbonyl-ketone-negative",
+      "familyId": "chem-11-qual-table-carbonyl-ketone-negative",
+      "topic": "14",
+      "objective": "Органикалық заттарды танып білу. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Белгісіз зат бір кең спектрлі карбонил сынағында оң, бірақ күміс айна бермейді. Екі үміткер альдегид пен кәдімгі кетон. Қайсысы ықтимал?",
+      "options": [
+        "Толық қаныққан алкан",
+        "Кетон",
+        "Карбонат",
+        "Альдегид"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "32",
+        "page": 135,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-qual-negative-control-why",
+      "familyId": "chem-11-qual-negative-control-why",
+      "topic": "14",
+      "objective": "Органикалық заттарды танып білу. ұғымды қолдану.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Жаңа реактивке таза еріткіш қосылған бақылауда тұнба пайда болды. Белгісіз үлгідегі сондай тұнба нені білдіреді?",
+      "options": [
+        "Тұнбаның формуласы автоматты түрде глюкоза",
+        "Бақылау қажет емес",
+        "Бұл тұнба үлгідегі топты дәлелдеуге жеткіліксіз",
+        "Белгісіз үлгі белгілі қышқыл екенін бірден дәлелдейді"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "32",
+        "page": 134,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-qual-two-test-decision",
+      "familyId": "chem-11-qual-two-test-decision",
+      "topic": "14",
+      "objective": "Органикалық заттарды танып білу. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Төрт үміткер: этанол, этаналь, этан қышқылы, этил ацетаты. Карбонатпен газ шығарып, күміс айна бермейтін үлгі қайсы?",
+      "options": [
+        "Этил ацетаты",
+        "Этаналь",
+        "Этанол",
+        "Этан қышқылы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "32",
+        "page": 136,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-qual-table-group-observations-select",
+      "familyId": "chem-11-qual-table-group-observations-select",
+      "topic": "14",
+      "objective": "Органикалық заттарды танып білу. көрнекілікті талдау.",
+      "type": "multi",
+      "level": "B",
+      "prompt": "Сапалық сынақ туралы дұрыс жұптарды таңдаңыз.",
+      "options": [
+        "Этанол — бос хлор газын бөледі",
+        "Крахмал — йодпен көк түс",
+        "Кетон — кез келген жағдайда крахмал түзеді",
+        "Полиэтилен — суда Na⁺ бөледі",
+        "Карбон қышқылы — карбонатпен газ",
+        "Альдегид — күміс айна бере алады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "32",
+        "page": 135,
+        "url": "https://mektep.kz/6e01",
+        "figure": "12-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-genealogy-alkene-to-alcohol",
+      "familyId": "chem-11-genealogy-alkene-to-alcohol",
+      "topic": "14",
+      "objective": "Органикалық заттардың генетикалық байланысы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "6-сызбанұсқаға сүйеніп, этеннен этанолға әкелетін өзгерісті таңдаңыз.",
+      "options": [
+        "Натрий хлоридін айдау",
+        "Этанолдан судың бөлінуі",
+        "Қос байланысқа судың қосылуы",
+        "Тұздың диссоциациялануы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "33",
+        "page": 137,
+        "url": "https://mektep.kz/6e01",
+        "figure": "6-сызбанұсқа",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-genealogy-ethanol-to-acetic-sequence",
+      "familyId": "chem-11-genealogy-ethanol-to-acetic-sequence",
+      "topic": "14",
+      "objective": "Органикалық заттардың генетикалық байланысы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Этанол → X → этан қышқылы тотығу тізбегіндегі X қайсы?",
+      "options": [
+        "Метаналь",
+        "Этаналь",
+        "Пропанон",
+        "Этен"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "33",
+        "page": 138,
+        "url": "https://mektep.kz/6e01",
+        "figure": "6-сызбанұсқа",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-genealogy-dehydration-reverse",
+      "familyId": "chem-11-genealogy-dehydration-reverse",
+      "topic": "14",
+      "objective": "Органикалық заттардың генетикалық байланысы. көрнекілікті талдау.",
+      "type": "single",
+      "level": "B",
+      "prompt": "7-сызбанұсқа бойынша этанолды этенге айналдыру үшін реакцияның қай түрі қажет?",
+      "options": [
+        "Жай еріту",
+        "Дегидратация",
+        "Толық гидрлену",
+        "Бейтараптану"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "33",
+        "page": 139,
+        "url": "https://mektep.kz/6e01",
+        "figure": "7-сызбанұсқа",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-genealogy-more-steps-carboxylic-to-ester",
+      "familyId": "chem-11-genealogy-more-steps-carboxylic-to-ester",
+      "topic": "14",
+      "objective": "Органикалық заттардың генетикалық байланысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Этеннен этил этаноатын алатын сызбада екі аралық өнім қажет. Дұрыс жұпты таңдаңыз.",
+      "options": [
+        "Глицерин мен пропанон",
+        "Хлорэтан мен аммиак",
+        "Метанол мен пропан қышқылы",
+        "Этанол мен этан қышқылы"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "33",
+        "page": 140,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-genealogy-two-stage-material-yield",
+      "familyId": "chem-11-genealogy-two-stage-material-yield",
+      "topic": "14",
+      "objective": "Органикалық заттардың генетикалық байланысы. сандық есеп.",
+      "type": "single",
+      "level": "B",
+      "prompt": "Екі сатының қатынасы 1:1. 1,0 моль бастапқы заттың бірінші шығымы 80%, екіншісі 50%. Соңғы өнім мөлшері?",
+      "options": [
+        "0,50 моль",
+        "0,40 моль",
+        "0,80 моль",
+        "1,30 моль"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "33",
+        "page": 138,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-genealogy-hydrolysis-retains-carbon",
+      "familyId": "chem-11-genealogy-hydrolysis-retains-carbon",
+      "topic": "14",
+      "objective": "Органикалық заттардың генетикалық байланысы. ұғымды қолдану.",
+      "type": "single",
+      "level": "C",
+      "prompt": "Этил этаноаты толық гидролизденгенде төрт көміртек органикалық өнімдерге қалай таралады?",
+      "options": [
+        "Үш және үш",
+        "Төртеу және нөл",
+        "Бір және үш",
+        "Екі және екі"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "33",
+        "page": 141,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-group14-outer-electrons",
+      "familyId": "chem-11-group14-outer-electrons",
+      "topic": "08",
+      "objective": "14 (ІVА) топ элементтері қасиеттерінің өзгеруі. ұғымды қолдану.",
+      "type": "single",
+      "level": "A",
+      "prompt": "14-топтың негізгі топша атомдарында сыртқы электрон саны қанша?",
+      "options": [
+        "5",
+        "4",
+        "2",
+        "6"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "34",
+        "page": 145,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-11-group14-metallicity-direction",
+      "familyId": "chem-11-group14-metallicity-direction",
+      "topic": "08",
+      "objective": "14 (ІVА) топ элементтері қасиеттерінің өзгеруі. көрнекілікті талдау.",
+      "type": "single",
+      "level": "A",
+      "prompt": "13-кестеде C → Si → Ge → Sn → Pb қатары берілген. Төмен қарай металдық сипат қалай өзгереді?",
+      "options": [
+        "Кемиді",
+        "Бірден нөлге түседі",
+        "Жалпы күшейеді",
+        "Тұрақты қалады"
+      ],
+      "status": "ready",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "34",
+        "page": 145,
+        "url": "https://mektep.kz/6e01",
+        "figure": "13-кесте",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
     }
   ],
   "contexts": [
@@ -20591,6 +23540,312 @@
         "chapter": "Тірі организм химиясы",
         "paragraph": "17",
         "page": 72,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-amylopectin",
+      "name": "Амилопектин",
+      "definition": "Крахмалдың глюкоза тізбектері тармақталған құрамтасы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "18",
+        "page": 75,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-beta-glycosidic-cellulose",
+      "name": "β(1→4)-гликозидтік байланыс",
+      "definition": "Целлюлозада бір глюкоза қалдығының аномерлік C1 атомын келесі қалдықтың C4-пен жалғайтын байланыс.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "19",
+        "page": 77,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-protein-tertiary-structure",
+      "name": "Нәруыздың үшінші реттік құрылымы",
+      "definition": "Бір полипептид тізбегінің толық үшөлшемді оралу пішіні.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "20",
+        "page": 80,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-polypeptide-terminal-group",
+      "name": "Пептидтің соңғы топтары",
+      "definition": "Жай сызықты тізбектің бір ұшында бос амин, екінші ұшында бос карбоксил тобы болады.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "21",
+        "page": 82,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-enzyme-substrate",
+      "name": "Фермент субстраты",
+      "definition": "Ферменттің белсенді орталығымен байланысып, реакция кезінде өнімге айналатын зат.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "22",
+        "page": 84,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-nucleoside",
+      "name": "Нуклеозид",
+      "definition": "Азотты негіз бен пентоза қосылған, құрамында фосфат тобы жоқ бөлшек.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "23",
+        "page": 89,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-atp-adenosine-triphosphate",
+      "name": "Аденозинтрифосфат",
+      "definition": "Аденин, рибоза және үш фосфат қалдығы бар, жасушада энергия алмасуына қатысатын нуклеотид.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "24",
+        "page": 94,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-biometal",
+      "name": "Биологиялық маңызды металл",
+      "definition": "Ағзадағы белгілі құрылымдық не биохимиялық қызметке қатысатын металл элементі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "25",
+        "page": 96,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-metal-bioaccumulation",
+      "name": "Биоаккумуляция",
+      "definition": "Заттың ағзадан шығарылуына қарағанда түсуі артық болғанда оның ұлпада жиналуы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Тірі организм химиясы",
+        "paragraph": "26",
+        "page": 100,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-polymer-dispersity",
+      "name": "Полимер тізбектерінің таралуы",
+      "definition": "Полимер үлгісіндегі макромолекулалардың ұзындығы мен молярлық массасының бірдей болмауы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "27",
+        "page": 111,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-chain-propagation",
+      "name": "Тізбектің өсуі",
+      "definition": "Белсенді ұшқа мономерлер біртіндеп қосылып, макромолекула ұзаратын саты.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "28",
+        "page": 113,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-polycondensation-byproduct",
+      "name": "Поликонденсация",
+      "definition": "Функционалдық топтар біртіндеп әрекеттесіп, полимермен бірге су сияқты шағын молекулалар бөлінетін үдеріс.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "29",
+        "page": 118,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-thermoplastic-reprocessing",
+      "name": "Термопласт",
+      "definition": "Қызған кезде жұмсарып, салқындағанда қайта қата алатын полимерлік материал.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Синтетикалық полимерлер",
+        "paragraph": "30",
+        "page": 121,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-functional-group-definition",
+      "name": "Функционалдық топ",
+      "definition": "Органикалық қосылыстардың белгілі класын және оған тән түрленулерді анықтайтын құрылымдық бөлшек.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "31",
+        "page": 130,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-qualitative-selectivity",
+      "name": "Сапалық сынақтың таңдаулылығы",
+      "definition": "Бақыланған белгі белгілі топқа не затқа қаншалықты тән екенін сипаттайтын қасиет.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "32",
+        "page": 134,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-organic-genetic-series",
+      "name": "Органикалық генетикалық байланыс",
+      "definition": "Зат кластарының бірінен екіншісіне бағытталған химиялық түрленулер жүйесі.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "Органикалық синтез",
+        "paragraph": "33",
+        "page": 137,
+        "url": "https://mektep.kz/6e01",
+        "grade": 11,
+        "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
+        "publisher": "Мектеп",
+        "year": 2020,
+        "stream": "ЖМБ"
+      }
+    },
+    {
+      "id": "chem-term-11-group14-valence-configuration",
+      "name": "14-топтың валенттік конфигурациясы",
+      "definition": "Негізгі күйдегі сыртқы электрондық қабаттың жалпы ns²np² жазылуы.",
+      "source": {
+        "bookId": "chem-11-2020-mektep",
+        "part": 1,
+        "chapter": "14 (IVA) топ элементтері",
+        "paragraph": "34",
+        "page": 145,
         "url": "https://mektep.kz/6e01",
         "grade": 11,
         "authors": "М. Оспанова, Қ. Аухадиева, Т. Белоусова",
